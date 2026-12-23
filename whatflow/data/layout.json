@@ -7,6 +7,10 @@
   -90.3,
   257.4
  ],
+ "name:cordelia-schmid-dblpsxcordeliaschmid": [
+  515.5,
+  0.0
+ ],
  "name:deqing-sun-dblpgjxecfa": [
   -17.7,
   -9.7
@@ -47,6 +51,10 @@
   91.8,
   85.5
  ],
+ "name:jitendra-malik-dblpfixcjee": [
+  394.9,
+  331.4
+ ],
  "name:jonas-wulff-dblphjxhaja": [
   -120.0,
   -68.2
@@ -63,6 +71,10 @@
   204.2,
   209.9
  ],
+ "name:kristen-grauman-dblpfhxeffd": [
+  89.5,
+  507.7
+ ],
  "name:laura-sevilla-lara-dblpbbhxeifd": [
   -111.0,
   -18.9
@@ -71,9 +83,17 @@
   229.6,
   369.7
  ],
+ "name:lourdes-agapito-dblphaxdgjh": [
+  -257.7,
+  446.4
+ ],
  "name:mehrtash-harandi-dblpjcxfjcb": [
   256.8,
   31.2
+ ],
+ "name:michael-j-black-dblpbxmichaeljblack": [
+  -484.4,
+  176.3
  ],
  "name:ming-hsuan-yang-dblphjxdhbb": [
   90.1,
@@ -103,9 +123,25 @@
   -251.3,
   300.2
  ],
+ "name:raquel-urtasun-dblpuxraquelurtasun": [
+  -484.4,
+  -176.3
+ ],
+ "name:richard-szeliski-dblpegxcbig": [
+  -257.7,
+  -446.4
+ ],
  "name:silvia-l-pintea-dblpbfaxecdc": [
   72.9,
   436.8
+ ],
+ "name:thomas-brox-dblpjhxefig": [
+  89.5,
+  -507.7
+ ],
+ "name:william-t-freeman-dblpigxggfa": [
+  394.9,
+  -331.4
  ],
  "name:yao-lu-dblpcgxfggc": [
   271.5,

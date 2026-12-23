@@ -12,6 +12,7 @@ info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:aashish-venkatesh-dblpccaxdjgh, dblp: "220/3967"}
   - {id: name:adrian-muscat-dblpbdixcidh, dblp: "138/2837"}
+  - {id: name:aishwarya-agrawal-dblpbgdxcbaj, dblp: "163/2109"}
   - {id: name:albert-gatt-dblpdixddja, dblp: "38/3390"}
   - {id: name:alexander-geenen-dblpcdexccia, dblp: "234/2280"}
   - {id: name:alexander-kuhnle-dblpbiexjabe, dblp: "184/9014"}
@@ -21,6 +22,7 @@ info:
   - {id: name:boeun-kim-dblpbeixdeed, dblp: "148/3443"}
   - {id: name:changhu-wang-dblpdaxddjd, dblp: "30/3393"}
   - {id: name:choong-sang-cho-dblpdixbacad, dblp: "38/10203"}
+  - {id: name:danna-gurari-dblpbbixjgjj, dblp: "118/9699"}
   - {id: name:davide-belli-dblpcchxddid, dblp: "227/3383"}
   - {id: name:dhruv-batra-dblpghxgfig, dblp: "67/6586"}
   - {id: name:dietrich-klakow-dblpaaxbieg, dblp: "00/1846"}
@@ -32,6 +34,7 @@ info:
   - {id: name:kata-naszadi-dblpcdexccfa, dblp: "234/2250"}
   - {id: name:kenneth-p-camilleri-dblpjixbijb, dblp: "98/1891"}
   - {id: name:kushal-kafle-dblpbiixgdii, dblp: "188/6388"}
+  - {id: name:lucia-specia-dblpcdxcjaa, dblp: "23/2900"}
   - {id: name:manuel-martinez-dblpcggxecge, dblp: "266/4264"}
   - {id: name:marc-tanti-dblpbjixbegi, dblp: "198/1468"}
   - {id: name:mehdi-ghanimifard-dblpbhexhcea, dblp: "174/7240"}
@@ -44,6 +47,7 @@ info:
   - {id: name:spandana-gella-dblpbegxdjgi, dblp: "146/3968"}
   - {id: name:stefan-lee-dblpbfixfiaj, dblp: "158/5809"}
   - {id: name:tim-baumgartner-dblpccaxdidf, dblp: "220/3835"}
+  - {id: name:vicente-ordonez-dblphexhfie, dblp: "74/7584"}
   - {id: name:wei-li-dblpgexgacfyie, dblp: "64/6025-84"}
   - {id: name:xiangzhong-fang-dblpcaxffji, dblp: "20/5598"}
   - {id: name:young-han-lee-dblpdgxdgaa, dblp: "36/3600"}

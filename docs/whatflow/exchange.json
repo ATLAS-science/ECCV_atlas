@@ -368,6 +368,114 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+   "name": "Cordelia Schmid",
+   "aliases": [],
+   "dblp": [
+    "s/CordeliaSchmid"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jitendra-malik-dblpfixcjee",
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "dblp": [
+    "58/2944"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kristen-grauman-dblpfhxeffd",
+   "name": "Kristen Grauman",
+   "aliases": [],
+   "dblp": [
+    "57/4553"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lourdes-agapito-dblphaxdgjh",
+   "name": "Lourdes Agapito",
+   "aliases": [],
+   "dblp": [
+    "70/3697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-j-black-dblpbxmichaeljblack",
+   "name": "Michael J. Black",
+   "aliases": [],
+   "dblp": [
+    "b/MichaelJBlack"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+   "name": "Raquel Urtasun",
+   "aliases": [],
+   "dblp": [
+    "u/RaquelUrtasun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:richard-szeliski-dblpegxcbig",
+   "name": "Richard Szeliski",
+   "aliases": [],
+   "dblp": [
+    "46/2186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-brox-dblpjhxefig",
+   "name": "Thomas Brox",
+   "aliases": [],
+   "dblp": [
+    "97/4586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:william-t-freeman-dblpigxggfa",
+   "name": "William T. Freeman",
+   "aliases": [],
+   "dblp": [
+    "86/6650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -566,12 +674,147 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "whatflow2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+     "as_printed": "Cordelia Schmid"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thomas-brox-dblpjhxefig",
+     "as_printed": "Thomas Brox"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-j-black-dblpbxmichaeljblack",
+     "as_printed": "Michael J. Black"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lourdes-agapito-dblphaxdgjh",
+     "as_printed": "Lourdes Agapito"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+     "as_printed": "Raquel Urtasun"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:richard-szeliski-dblpegxcbig",
+     "as_printed": "Richard Szeliski"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kristen-grauman-dblpfhxeffd",
+     "as_printed": "Kristen Grauman"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:015",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jitendra-malik-dblpfixcjee",
+     "as_printed": "Jitendra Malik"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:016",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:william-t-freeman-dblpigxggfa",
+     "as_printed": "William T. Freeman"
+    }
+   ]
+  },
+  {
+   "id": "whatflow2018:017",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "whatflow2018:018",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

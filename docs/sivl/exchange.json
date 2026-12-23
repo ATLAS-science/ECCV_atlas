@@ -430,6 +430,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:aishwarya-agrawal-dblpbgdxcbaj",
+   "name": "Aishwarya Agrawal",
+   "aliases": [],
+   "dblp": [
+    "163/2109"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:danna-gurari-dblpbbixjgjj",
+   "name": "Danna Gurari",
+   "aliases": [],
+   "dblp": [
+    "118/9699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:dhruv-batra-dblpghxgfig",
    "name": "Dhruv Batra",
    "aliases": [],
@@ -447,6 +471,18 @@
    "aliases": [],
    "dblp": [
     "188/6388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lucia-specia-dblpcdxcjaa",
+   "name": "Lucia Specia",
+   "aliases": [],
+   "dblp": [
+    "23/2900"
    ],
    "orcid": "",
    "affiliations": [],
@@ -495,6 +531,18 @@
    "aliases": [],
    "dblp": [
     "158/5809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vicente-ordonez-dblphexhfie",
+   "name": "Vicente Ordonez",
+   "aliases": [],
+   "dblp": [
+    "74/7584"
    ],
    "orcid": "",
    "affiliations": [],
@@ -760,12 +808,77 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "sivl2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:danna-gurari-dblpbbixjgjj",
+     "as_printed": "Danna Gurari"
+    }
+   ]
+  },
+  {
+   "id": "sivl2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aishwarya-agrawal-dblpbgdxcbaj",
+     "as_printed": "Aishwarya Agrawal"
+    }
+   ]
+  },
+  {
+   "id": "sivl2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lucia-specia-dblpcdxcjaa",
+     "as_printed": "Lucia Specia"
+    }
+   ]
+  },
+  {
+   "id": "sivl2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vicente-ordonez-dblphexhfie",
+     "as_printed": "Vicente Ordonez"
+    }
+   ]
+  },
+  {
+   "id": "sivl2018:015",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sivl2018:016",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

@@ -10,5 +10,8 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,Decoding Generic Visual Representations from Human Brain Activity Using Machine Learning,Angeliki Papadimitriou; Nikolaos Passalis; Anastasios Tefas,,,bdcv2018.txt
 1,2018,paper,EmoP3D: A Brain Like Pyramidal Deep Neural Network for Emotion Recognition,Emanuel Di Nardo; Alfredo Petrosino; Ihsan Ullah,,,bdcv2018.txt
 1,2018,paper,Subitizing with Variational Autoencoders,Rijnder Wever; Tom F. H. Runia,,,bdcv2018.txt
+1,2018,session,Talks and panels,,,,bdcv2018.txt
+1,2018,keynote,Keynote,John K. Tsotsos,Talks and panels,,bdcv2018.txt
+1,2018,keynote,Keynote,Concetto Spampinato,Talks and panels,,bdcv2018.txt
 1,2018,session,Organizers,,,,bdcv2018.txt
 1,2018,talk,Organizing committee,Simone Palazzo (organizer); Isaak Kavasidis (organizer); Dimitris Kastaniotis (organizer); Stavros I. Dimitriadis (organizer),Organizers,,bdcv2018.txt

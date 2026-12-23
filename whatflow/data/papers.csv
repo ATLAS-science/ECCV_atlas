@@ -6,5 +6,15 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,Unsupervised Event-Based Optical Flow Using Motion Compensation,Alex Zihao Zhu; Liangzhe Yuan; Kenneth Chaney; Kostas Daniilidis,,,whatflow2018.txt
 1,2018,paper,MoA-Net: Self-supervised Motion Segmentation,Pia Bideau; Rakesh R. Menon; Erik G. Learned-Miller,,,whatflow2018.txt
 1,2018,paper,"""What Is Optical Flow For?"": Workshop Results and Summary",Fatma Güney; Laura Sevilla-Lara; Deqing Sun; Jonas Wulff,,,whatflow2018.txt
+1,2018,session,Talks and panels,,,,whatflow2018.txt
+1,2018,invited,Invited talk,Cordelia Schmid,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,Thomas Brox,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,Michael J. Black,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,Lourdes Agapito,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,Raquel Urtasun,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,Richard Szeliski,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,Kristen Grauman,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,Jitendra Malik,Talks and panels,,whatflow2018.txt
+1,2018,invited,Invited talk,William T. Freeman,Talks and panels,,whatflow2018.txt
 1,2018,session,Organizers,,,,whatflow2018.txt
 1,2018,talk,Organizing committee,Fatma Güney (organizer); Laura Sevilla-Lara (organizer); Deqing Sun (organizer); Jonas Wulff (organizer),Organizers,,whatflow2018.txt

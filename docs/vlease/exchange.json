@@ -154,6 +154,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:abhinav-gupta-dblpdgxhaceyb",
+   "name": "Abhinav Gupta",
+   "aliases": [],
+   "dblp": [
+    "36/7024-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alan-l-yuille-dblpyxalanlyuille",
+   "name": "Alan L. Yuille",
+   "aliases": [],
+   "dblp": [
+    "y/AlanLYuille"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:amir-r-zamir-dblphgxigba",
    "name": "Amir R. Zamir",
    "aliases": [],
@@ -178,6 +202,30 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:anton-van-den-hengel-dblpvxantonvandenhengel",
+   "name": "Anton van den Hengel",
+   "aliases": [],
+   "dblp": [
+    "v/AntonvandenHengel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:boqing-gong-dblpcjxhefh",
+   "name": "Boqing Gong",
+   "aliases": [],
+   "dblp": [
+    "29/7457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:cewu-lu-dblpjgxbafhb",
    "name": "Cewu Lu",
    "aliases": [],
@@ -190,11 +238,47 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:dhruv-batra-dblpghxgfig",
+   "name": "Dhruv Batra",
+   "aliases": [],
+   "dblp": [
+    "67/6586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:hao-su-dblpajxejefyb",
    "name": "Hao Su",
    "aliases": [],
    "dblp": [
     "09/4945-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jitendra-malik-dblpfixcjee",
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "dblp": [
+    "58/2944"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lawson-l-s-wong-dblpdfxcfhd",
+   "name": "Lawson L. S. Wong",
+   "aliases": [],
+   "dblp": [
+    "35/2573"
    ],
    "orcid": "",
    "affiliations": [],
@@ -248,6 +332,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:peter-welinder-dblphgxibah",
+   "name": "Peter Welinder",
+   "aliases": [],
+   "dblp": [
+    "76/8107"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:qixing-huang-dblpicxceb",
    "name": "Qixing Huang",
    "aliases": [],
@@ -260,11 +356,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:raia-hadsell-dblpjixfbdg",
+   "name": "Raia Hadsell",
+   "aliases": [],
+   "dblp": [
+    "98/5136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:samyak-datta-dblpcacxffhd",
    "name": "Samyak Datta",
    "aliases": [],
    "dblp": [
     "202/5573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanja-fidler-dblpaixggah",
+   "name": "Sanja Fidler",
+   "aliases": [],
+   "dblp": [
+    "08/6607"
    ],
    "orcid": "",
    "affiliations": [],
@@ -289,6 +409,18 @@
    "aliases": [],
    "dblp": [
     "158/5809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladlen-koltun-dblpggxfefi",
+   "name": "Vladlen Koltun",
+   "aliases": [],
+   "dblp": [
+    "66/5458"
    ],
    "orcid": "",
    "affiliations": [],
@@ -366,12 +498,175 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "vlease2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:peter-welinder-dblphgxibah",
+     "as_printed": "Peter Welinder"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alan-l-yuille-dblpyxalanlyuille",
+     "as_printed": "Alan L. Yuille"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sanja-fidler-dblpaixggah",
+     "as_printed": "Sanja Fidler"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:boqing-gong-dblpcjxhefh",
+     "as_printed": "Boqing Gong"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lawson-l-s-wong-dblpdfxcfhd",
+     "as_printed": "Lawson L. S. Wong"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:abhinav-gupta-dblpdgxhaceyb",
+     "as_printed": "Abhinav Gupta"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anton-van-den-hengel-dblpvxantonvandenhengel",
+     "as_printed": "Anton van den Hengel"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vladlen-koltun-dblpggxfefi",
+     "as_printed": "Vladlen Koltun"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:raia-hadsell-dblpjixfbdg",
+     "as_printed": "Raia Hadsell"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dhruv-batra-dblpghxgfig",
+     "as_printed": "Dhruv Batra"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jitendra-malik-dblpfixcjee",
+     "as_printed": "Jitendra Malik"
+    }
+   ]
+  },
+  {
+   "id": "vlease2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vlease2018:015",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

@@ -10,12 +10,14 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhinav-gupta-dblpdgxhaceyb, dblp: "36/7024-1"}
   - {id: name:basura-fernando-dblpabxjffi, dblp: "01/9558"}
   - {id: name:bo-zhang-dblpdgxccfjyef, dblp: "36/2259-45"}
   - {id: name:brendan-tran-morris-dblpcbxegeb, dblp: "21/4641"}
   - {id: name:camille-couprie-dblpgjxigfi, dblp: "69/8658"}
   - {id: name:chenyou-fan-dblpbiaxfhhj, dblp: "180/5779"}
   - {id: name:cristian-rodriguez-opazo-dblpcehxfjjj, dblp: "247/5999"}
+  - {id: name:dariu-m-gavrila-dblpgxdariugavrila, dblp: "g/DariuGavrila"}
   - {id: name:fabio-cuzzolin-dblpgaxcjbj, dblp: "60/2919"}
   - {id: name:gurkirt-singh-dblpbffxddab, dblp: "155/3301"}
   - {id: name:hongdong-li-dblpfjxeifj, dblp: "59/4859"}

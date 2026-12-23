@@ -1,11 +1,18 @@
 # ApolloScape 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11021-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Every Pixel Counts: Unsupervised Geometry Learning with Holistic 3D Motion Understanding | Zhenheng Yang {Zhenheng Yang Dblpbigxhibi}; Peng Wang {Peng Wang Dblpjfxeeecyb}; Yang Wang {Yang Wang Dblpwxyangwangeg}; Wei Xu {Wei Xu Dblpdcxbcbdybh}; Ram Nevatia {Ram Nevatia Dblpnxramakantnevatia}
 Localisation via Deep Imagination: Learn the Features Not the Map | Jaime Spencer {Jaime Spencer Dblpcdaxecif}; Oscar Mendez {Oscar Mendez Dblpdajxgiajyb}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}; Simon Hadfield {Simon Hadfield Dblpddxbahhb}
 Interest Point Detectors Stability Evaluation on ApolloScape Dataset | Jacek Komorowski {Jacek Komorowski Dblpghxieie}; Konrad Czarnota {Konrad Czarnota Dblpcchxcjid}; Tomasz Trzcinski {Tomasz Trzcinski Dblpafxbbeai}; Lukasz Dabala {Lukasz Dabala Dblpbehxegdh}; Simon Lynen {Simon Lynen Dblpbbgxgfbf}
 Reliable Multilane Detection and Classification by Utilizing CNN as a Regression Network | Shriyash Chougule {Shriyash Chougule Dblpccixegja}; Nora Kozonek {Nora Kozonek Dblpccixegge}; Asad Ismail {Asad Ismail Dblpbfexhifh}; Ganesh Adam {Ganesh Adam Dblpcdexbgjc}; Vikram Narayan {Vikram Narayan Dblpbibxabbg}; Matthias Schulze {Matthias Schulze Dblpccdxhhch}
+@session Talks and panels |
+@invited Invited talk | Andreas Geiger {Andreas Geiger Dblpeaxficfyb}
+@invited Invited talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@invited Invited talk | Liang Wang {Liang Wang Dblpfgxeejjyc}
+@invited Invited talk | Hao Su {Hao Su Dblpajxejefyb}
+@invited Invited talk | Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
 @session Organizers |
 @talk Organizing committee | Peng Wang {Peng Wang Dblpjfxeeecyb} [organizer]; Ruigang Yang {Ruigang Yang Dblpaixfgja} [organizer]; Andreas Geiger {Andreas Geiger Dblpeaxficfyb} [organizer]; Hongdong Li {Hongdong Li Dblpfjxeifj} [organizer]; Alan Yuille {Alan Yuille Dblpyxalanlyuille} [organizer]

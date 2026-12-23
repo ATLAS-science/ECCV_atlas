@@ -85,6 +85,18 @@
  ],
  "people": [
   {
+   "id": "name:john-p-collomosse-dblphcxefae",
+   "name": "John P. Collomosse",
+   "aliases": [],
+   "dblp": [
+    "72/4504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:andrew-gilbert-dblpgdxdcfh",
    "name": "Andrew Gilbert",
    "aliases": [],
@@ -109,11 +121,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:john-p-collomosse-dblphcxefae",
-   "name": "John P. Collomosse",
+   "id": "name:noa-garcia-dblpcagxggha",
+   "name": "Noa Garcia",
    "aliases": [],
    "dblp": [
-    "72/4504"
+    "206/6670"
    ],
    "orcid": "",
    "affiliations": [],
@@ -121,11 +133,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:noa-garcia-dblpcagxggha",
-   "name": "Noa Garcia",
+   "id": "name:bjorn-ommer-dblpbbxeaji",
+   "name": "Björn Ommer",
    "aliases": [],
    "dblp": [
-    "206/6670"
+    "11/4098"
    ],
    "orcid": "",
    "affiliations": [],
@@ -152,18 +164,6 @@
    "aliases": [],
    "dblp": [
     "z/AndrewZisserman"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:bjorn-ommer-dblpbbxeaji",
-   "name": "Björn Ommer",
-   "aliases": [],
-   "dblp": [
-    "11/4098"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2386,6 +2386,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:matteo-pasquinelli-dblpdajxgidi",
+   "name": "Matteo Pasquinelli",
+   "aliases": [],
+   "dblp": [
+    "309/6838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:nuno-pinho-da-silva-dblpcjxgdd",
    "name": "Nuno Pinho da Silva",
    "aliases": [],
@@ -3476,12 +3488,77 @@
    "edition": 4,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "visart2018:010",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "The Art of Vision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bjorn-ommer-dblpbbxeaji",
+     "as_printed": "Björn Ommer"
+    }
+   ]
+  },
+  {
+   "id": "visart2018:011",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Deep Interdisciplinary Learning: Computer Vision and Art History",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:peter-bell-dblpcfbxedgj",
+     "as_printed": "Peter Bell"
+    }
+   ]
+  },
+  {
+   "id": "visart2018:012",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Sketching with Style: Visual Search with Sketches and Aesthetic Context",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:john-p-collomosse-dblphcxefae",
+     "as_printed": "John P. Collomosse"
+    }
+   ]
+  },
+  {
+   "id": "visart2018:013",
+   "edition": 4,
+   "year": 2018,
+   "kind": "invited",
+   "title": "On the Limits and Potentialities of Deep Learning for Cultural Analysis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matteo-pasquinelli-dblpdajxgidi",
+     "as_printed": "Matteo Pasquinelli"
+    }
+   ]
+  },
+  {
+   "id": "visart2018:014",
+   "edition": 4,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "visart2018:015",
    "edition": 4,
    "year": 2018,
    "kind": "talk",

@@ -1,5 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:bernt-schiele-dblpsxberntschiele,Bernt Schiele,,3,0,0,0,0,2,0,2014,2018,2014 2016 2018,8,0,high,one spelling of the name
+name:bernt-schiele-dblpsxberntschiele,Bernt Schiele,,3,0,0,0,0,3,0,2014,2018,2014 2016 2018,8,0,high,one spelling of the name
 name:fabio-galasso-dblpeixdijh,Fabio Galasso,,2,0,0,0,0,3,0,2014,2018,2014 2016 2018,7,0,high,one spelling of the name
 name:thomas-brox-dblpjhxefig,Thomas Brox,,2,0,0,0,0,3,0,2014,2018,2014 2016 2018,5,0,high,one spelling of the name
 name:anna-khoreva-dblpbfcxfaaf,Anna Khoreva,,2,0,0,0,0,0,0,2016,2018,2016 2018,5,0,high,one spelling of the name
@@ -24,6 +24,10 @@ name:sankaraganesh-jonna-dblpbghxacie,Sankaraganesh Jonna,,1,0,0,0,0,0,0,2016,20
 name:siva-karthik-mustikovela-dblpbiixgbhc,Siva Karthik Mustikovela,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
 name:trevor-darrell-dblpdxtrevordarrell,Trevor Darrell,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
 name:xiao-lin-dblpajxbciayd,Xiao Lin,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:cordelia-schmid-dblpsxcordeliaschmid,Cordelia Schmid,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
+name:daniel-cremers-dblpcxdanielcremers,Daniel Cremers,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
 name:iasonas-kokkinos-dblpcbxejcc,Iasonas Kokkinos,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
+name:jordi-pont-tuset-dblpbexgggb,Jordi Pont-Tuset,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
 name:katerina-fragkiadaki-dblpcbxihia,Katerina Fragkiadaki,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
 name:pablo-arbelaez-dblpebxgdj,Pablo Arbelaez,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
+name:vladlen-koltun-dblpggxfefi,Vladlen Koltun,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
