@@ -1,8 +1,9 @@
 # What Is Optical Flow for? 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11024-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Devon: Deformable Volume Network for Learning Optical Flow | Yao Lu {Yao Lu Dblpcgxfggc}; Jack Valmadre {Jack Valmadre Dblpfaxifdf}; Heng Wang {Heng Wang Dblpgbxfgbi}; Juho Kannala {Juho Kannala Dblpehxegfg}; Mehrtash Harandi {Mehrtash Harandi Dblpjcxfjcb}; Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}
 Using Phase Instead of Optical Flow for Action Recognition | Omar Hommos {Omar Hommos Dblpcchxcaje}; Silvia L. Pintea {Silvia L. Pintea Dblpbfaxecdc}; Pascal S. M. Mettes {Pascal S. M. Mettes Dblpbehxeaai}; Jan C. van Gemert {Jan C. van Gemert Dblpcfxdbfd}
 Event Extraction Using Transportation of Temporal Optical Flow Fields | Itaru Gotoh {Itaru Gotoh Dblpcdexbhbg}; Hiroki Hiraoka {Hiroki Hiraoka Dblpcdexbhch}; Atsushi Imiya {Atsushi Imiya Dblpfdxbabb}
@@ -10,5 +11,15 @@ A Simple and Effective Fusion Approach for Multi-frame Optical Flow Estimation |
 Unsupervised Event-Based Optical Flow Using Motion Compensation | Alex Zihao Zhu {Alex Zihao Zhu Dblpcacxcedc}; Liangzhe Yuan {Liangzhe Yuan Dblpcbfxedfg}; Kenneth Chaney {Kenneth Chaney Dblpbghxeecg}; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}
 MoA-Net: Self-supervised Motion Segmentation | Pia Bideau {Pia Bideau Dblpbhjxcgcj}; Rakesh R. Menon {Rakesh R. Menon Dblpcagxgfae}; Erik G. Learned-Miller {Erik G. Learned-Miller Dblplxerikglearnedmiller}
 "What Is Optical Flow For?": Workshop Results and Summary | Fatma Güney {Fatma Güney Dblpchxbbedd}; Laura Sevilla-Lara {Laura Sevilla-Lara Dblpbbhxeifd}; Deqing Sun {Deqing Sun Dblpgjxecfa}; Jonas Wulff {Jonas Wulff Dblphjxhaja}
+@session Talks and panels |
+@invited Invited talk | Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}
+@invited Invited talk | Thomas Brox {Thomas Brox Dblpjhxefig}
+@invited Invited talk | Michael J. Black {Michael J. Black Dblpbxmichaeljblack}
+@invited Invited talk | Lourdes Agapito {Lourdes Agapito Dblphaxdgjh}
+@invited Invited talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@invited Invited talk | Richard Szeliski {Richard Szeliski Dblpegxcbig}
+@invited Invited talk | Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+@invited Invited talk | Jitendra Malik {Jitendra Malik Dblpfixcjee}
+@invited Invited talk | William T. Freeman {William T. Freeman Dblpigxggfa}
 @session Organizers |
 @talk Organizing committee | Fatma Güney {Fatma Güney Dblpchxbbedd} [organizer]; Laura Sevilla-Lara {Laura Sevilla-Lara Dblpbbhxeifd} [organizer]; Deqing Sun {Deqing Sun Dblpgjxecfa} [organizer]; Jonas Wulff {Jonas Wulff Dblphjxhaja} [organizer]

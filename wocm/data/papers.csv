@@ -5,5 +5,9 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,Bidirectional Convolutional LSTM for the Detection of Violence in Videos,Alex Hanson; Koutilya PNVR; Sanjukta Krishnagopal; Larry Davis,,,wocm2018.txt
 1,2018,paper,Are You Tampering with My Data?,Michele Alberti; Vinaychandran Pondenkandath; Marcel Würsch; Manuel Bouillon; Mathias Seuret; Rolf Ingold; Marcus Liwicki,,,wocm2018.txt
 1,2018,paper,Adversarial Examples Detection in Features Distance Spaces,Fabio Carrara; Rudy Becarelli; Roberto Caldelli; Fabrizio Falchi; Giuseppe Amato,,,wocm2018.txt
+1,2018,session,Talks and panels,,,,wocm2018.txt
+1,2018,keynote,Keynote,Michael Zollhöfer,Talks and panels,,wocm2018.txt
+1,2018,keynote,Keynote,Luisa Verdoliva,Talks and panels,,wocm2018.txt
+1,2018,keynote,Keynote,Alexei A. Efros,Talks and panels,,wocm2018.txt
 1,2018,session,Organizers,,,,wocm2018.txt
 1,2018,talk,Organizing committee,Cristian Canton Ferrer (organizer); Matthias Niessner (organizer); Paul Natsev (organizer); Marius Vlad (organizer),Organizers,,wocm2018.txt

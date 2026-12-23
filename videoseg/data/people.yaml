@@ -14,11 +14,14 @@ info:
   - {id: name:anna-rohrbach-dblpbfcxfbbe, dblp: "152/5114"}
   - {id: name:bernt-schiele-dblpsxberntschiele, dblp: "s/BerntSchiele"}
   - {id: name:carsten-rother-dblprxcarstenrother, dblp: "r/CarstenRother"}
+  - {id: name:cordelia-schmid-dblpsxcordeliaschmid, dblp: "s/CordeliaSchmid"}
+  - {id: name:daniel-cremers-dblpcxdanielcremers, dblp: "c/DanielCremers"}
   - {id: name:evan-shelhamer-dblpbfaxgfeb, dblp: "150/6541"}
   - {id: name:fabio-galasso-dblpeixdijh, dblp: "48/3897"}
   - {id: name:fuxin-li-dblpadxchid, dblp: "03/2783"}
   - {id: name:iasonas-kokkinos-dblpcbxejcc, dblp: "21/4922"}
   - {id: name:james-m-rehg-dblprxjmrehg, dblp: "r/JMRehg"}
+  - {id: name:jordi-pont-tuset-dblpbexgggb, dblp: "14/6661"}
   - {id: name:josep-r-casas-dblpdfxgejg, dblp: "35/6496"}
   - {id: name:joseph-e-gonzalez-dblpgbxicgc, dblp: "61/8262"}
   - {id: name:judy-hoffman-dblpefxbaddg, dblp: "45/10336"}
@@ -37,4 +40,5 @@ info:
   - {id: name:siva-karthik-mustikovela-dblpbiixgbhc, dblp: "188/6172"}
   - {id: name:thomas-brox-dblpjhxefig, dblp: "97/4586"}
   - {id: name:trevor-darrell-dblpdxtrevordarrell, dblp: "d/TrevorDarrell"}
+  - {id: name:vladlen-koltun-dblpggxfefi, dblp: "66/5458"}
   - {id: name:xiao-lin-dblpajxbciayd, dblp: "09/1280-3"}

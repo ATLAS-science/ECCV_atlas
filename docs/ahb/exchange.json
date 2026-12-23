@@ -346,6 +346,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:abhinav-gupta-dblpdgxhaceyb",
+   "name": "Abhinav Gupta",
+   "aliases": [],
+   "dblp": [
+    "36/7024-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dariu-m-gavrila-dblpgxdariugavrila",
+   "name": "Dariu M. Gavrila",
+   "aliases": [],
+   "dblp": [
+    "g/DariuGavrila"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:jan-van-gemert-dblpcfxdbfd",
    "name": "Jan van Gemert",
    "aliases": [],
@@ -586,12 +610,49 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "ahb2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:abhinav-gupta-dblpdgxhaceyb",
+     "as_printed": "Abhinav Gupta"
+    }
+   ]
+  },
+  {
+   "id": "ahb2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Vulnerable Road User Path Prediction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dariu-m-gavrila-dblpgxdariugavrila",
+     "as_printed": "Dariu M. Gavrila"
+    }
+   ]
+  },
+  {
+   "id": "ahb2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ahb2018:013",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

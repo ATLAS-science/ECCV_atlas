@@ -10,8 +10,11 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-l-yuille-dblpyxalanlyuille, dblp: "y/AlanLYuille"}
   - {id: name:alessandro-masullo-dblpccaxfehg, dblp: "220/5476"}
   - {id: name:an-chieh-cheng-dblpcaixahhc, dblp: "208/0772"}
+  - {id: name:bernt-schiele-dblpsxberntschiele, dblp: "s/BerntSchiele"}
+  - {id: name:changhu-wang-dblpdaxddjd, dblp: "30/3393"}
   - {id: name:chun-yi-lee-dblpdgxdggi, dblp: "36/3668"}
   - {id: name:dima-damen-dblpjfxdgbi, dblp: "95/3618"}
   - {id: name:fan-yu-dblpcfxeabbyd, dblp: "25/4011-3"}
@@ -19,6 +22,7 @@ info:
   - {id: name:guanghui-ren-dblpecxchah, dblp: "42/2707"}
   - {id: name:hirokatsu-kataoka-dblpbcixhfcc, dblp: "128/7522"}
   - {id: name:hsuan-kung-yang-dblpcbfxdedi, dblp: "215/3438"}
+  - {id: name:jia-deng-dblpahxgfcgyb, dblp: "07/6526-1"}
   - {id: name:jiashi-feng-dblpfgxichi, dblp: "56/8278"}
   - {id: name:jizhong-han-dblphcxgidh, dblp: "72/6837"}
   - {id: name:kenichi-narioka-dblpchxbabh, dblp: "27/1017"}
@@ -27,14 +31,17 @@ info:
   - {id: name:lejian-ren-dblpbjgxhjhe, dblp: "196/7974"}
   - {id: name:majid-mirmehdi-dblphjxcdhf, dblp: "79/2375"}
   - {id: name:masaki-inaba-dblpbccxgaci, dblp: "122/6028"}
+  - {id: name:ming-hsuan-yang-dblphjxdhbb, dblp: "79/3711"}
   - {id: name:shuicheng-yan-dblpyxshuichengyan, dblp: "y/ShuichengYan"}
   - {id: name:sion-l-hannuna-dblpefxebdj, dblp: "45/4139"}
   - {id: name:takahiro-itazuri-dblpcaexeahb, dblp: "204/4071"}
+  - {id: name:tao-mei-dblpbcxfeeeyb, dblp: "12/5444-1"}
   - {id: name:tilo-burghardt-dblpbfhxdgbc, dblp: "157/3612"}
   - {id: name:tomoyuki-suzuki-dblpbcfxiddg, dblp: "125/8336"}
   - {id: name:tongwei-ren-dblpjgxeafa, dblp: "96/4050"}
   - {id: name:tsu-jui-fu-dblpcbixfdgg, dblp: "218/5366"}
   - {id: name:victor-ponce-lopez-dblpbdhxiaji, dblp: "137/8098"}
+  - {id: name:wenjun-zeng-dblpfhxbef, dblp: "57/145"}
   - {id: name:xin-tan-dblpijxgebd, dblp: "89/6413"}
   - {id: name:yao-sun-dblpgcxgiegye, dblp: "62/6846-4"}
   - {id: name:yue-liao-dblpcbaxaadd, dblp: "210/0033"}

@@ -286,11 +286,59 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alan-l-yuille-dblpyxalanlyuille",
+   "name": "Alan L. Yuille",
+   "aliases": [],
+   "dblp": [
+    "y/AlanLYuille"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bernt-schiele-dblpsxberntschiele",
+   "name": "Bernt Schiele",
+   "aliases": [],
+   "dblp": [
+    "s/BerntSchiele"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:changhu-wang-dblpdaxddjd",
+   "name": "Changhu Wang",
+   "aliases": [],
+   "dblp": [
+    "30/3393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:guanghui-ren-dblpecxchah",
    "name": "Guanghui Ren",
    "aliases": [],
    "dblp": [
     "42/2707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jia-deng-dblpahxgfcgyb",
+   "name": "Jia Deng",
+   "aliases": [],
+   "dblp": [
+    "07/6526-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -334,6 +382,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:ming-hsuan-yang-dblphjxdhbb",
+   "name": "Ming-Hsuan Yang",
+   "aliases": [],
+   "dblp": [
+    "79/3711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:shuicheng-yan-dblpyxshuichengyan",
    "name": "Shuicheng Yan",
    "aliases": [],
@@ -350,6 +410,30 @@
    "name": "Si Liu",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tao-mei-dblpbcxfeeeyb",
+   "name": "Tao Mei",
+   "aliases": [],
+   "dblp": [
+    "12/5444-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wenjun-zeng-dblpfhxbef",
+   "name": "Wenjun Zeng",
+   "aliases": [],
+   "dblp": [
+    "57/145"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -532,12 +616,119 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "pic2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele"
+    }
+   ]
+  },
+  {
+   "id": "pic2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ming-hsuan-yang-dblphjxdhbb",
+     "as_printed": "Ming-Hsuan Yang"
+    }
+   ]
+  },
+  {
+   "id": "pic2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alan-l-yuille-dblpyxalanlyuille",
+     "as_printed": "Alan L. Yuille"
+    }
+   ]
+  },
+  {
+   "id": "pic2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jia-deng-dblpahxgfcgyb",
+     "as_printed": "Jia Deng"
+    }
+   ]
+  },
+  {
+   "id": "pic2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:wenjun-zeng-dblpfhxbef",
+     "as_printed": "Wenjun Zeng"
+    }
+   ]
+  },
+  {
+   "id": "pic2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tao-mei-dblpbcxfeeeyb",
+     "as_printed": "Tao Mei"
+    }
+   ]
+  },
+  {
+   "id": "pic2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:changhu-wang-dblpdaxddjd",
+     "as_printed": "Changhu Wang"
+    }
+   ]
+  },
+  {
+   "id": "pic2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "pic2018:014",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

@@ -15,6 +15,14 @@
   143.5,
   11.5
  ],
+ "name:cordelia-schmid-dblpsxcordeliaschmid": [
+  503.5,
+  0.0
+ ],
+ "name:daniel-cremers-dblpcxdanielcremers": [
+  0.0,
+  503.5
+ ],
  "name:evan-shelhamer-dblpbfaxgfeb": [
   280.9,
   73.5
@@ -34,6 +42,10 @@
  "name:james-m-rehg-dblprxjmrehg": [
   -34.0,
   7.9
+ ],
+ "name:jordi-pont-tuset-dblpbexgggb": [
+  -503.5,
+  0.0
  ],
  "name:josep-r-casas-dblpdfxgejg": [
   285.2,
@@ -106,6 +118,10 @@
  "name:trevor-darrell-dblpdxtrevordarrell": [
   348.2,
   -19.1
+ ],
+ "name:vladlen-koltun-dblpggxfefi": [
+  -0.0,
+  -503.5
  ],
  "name:xiao-lin-dblpajxbciayd": [
   189.9,

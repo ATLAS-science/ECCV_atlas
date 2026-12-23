@@ -342,11 +342,47 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+   "name": "Cordelia Schmid",
+   "aliases": [],
+   "dblp": [
+    "s/CordeliaSchmid"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:iasonas-kokkinos-dblpcbxejcc",
    "name": "Iasonas Kokkinos",
    "aliases": [],
    "dblp": [
     "21/4922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jordi-pont-tuset-dblpbexgggb",
+   "name": "Jordi Pont-Tuset",
+   "aliases": [],
+   "dblp": [
+    "14/6661"
    ],
    "orcid": "",
    "affiliations": [],
@@ -371,6 +407,18 @@
    "aliases": [],
    "dblp": [
     "41/639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladlen-koltun-dblpggxfefi",
+   "name": "Vladlen Koltun",
+   "aliases": [],
+   "dblp": [
+    "66/5458"
    ],
    "orcid": "",
    "affiliations": [],
@@ -692,12 +740,91 @@
    "edition": 3,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "videoseg2018:003",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Learning to segment moving objects",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+     "as_printed": "Cordelia Schmid"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:004",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Two years of DAVIS: what we've learnt and what's next in video object segmentation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jordi-pont-tuset-dblpbexgggb",
+     "as_printed": "Jordi Pont-Tuset"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:005",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Inverse Problems in the Age of Deep Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:006",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Video segmentation with less supervision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:007",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vladlen-koltun-dblpggxfefi",
+     "as_printed": "Vladlen Koltun"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:008",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "videoseg2018:009",
    "edition": 3,
    "year": 2018,
    "kind": "talk",

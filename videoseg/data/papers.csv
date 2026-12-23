@@ -12,5 +12,11 @@ edition,year,kind,title,people,session,track,programme
 2,2016,talk,Organizing committee,Thomas Brox (organizer); Katerina Fragkiadaki (organizer); Fabio Galasso (organizer); Fuxin Li (organizer); James M. Rehg (organizer); Bernt Schiele (organizer); Michael Ying Yang (organizer),Organizers,,videoseg2016.txt
 3,2018,paper,Fast Semantic Segmentation on Video Using Block Motion-Based Feature Interpolation,Samvit Jain; Joseph E. Gonzalez,,,videoseg2018.txt
 3,2018,paper,Video Object Segmentation with Referring Expressions,Anna Khoreva; Anna Rohrbach; Bernt Schiele,,,videoseg2018.txt
+3,2018,session,Talks and panels,,,,videoseg2018.txt
+3,2018,invited,Learning to segment moving objects,Cordelia Schmid,Talks and panels,,videoseg2018.txt
+3,2018,invited,Two years of DAVIS: what we've learnt and what's next in video object segmentation,Jordi Pont-Tuset,Talks and panels,,videoseg2018.txt
+3,2018,invited,Inverse Problems in the Age of Deep Learning,Daniel Cremers,Talks and panels,,videoseg2018.txt
+3,2018,invited,Video segmentation with less supervision,Bernt Schiele,Talks and panels,,videoseg2018.txt
+3,2018,invited,Invited talk,Vladlen Koltun,Talks and panels,,videoseg2018.txt
 3,2018,session,Organizers,,,,videoseg2018.txt
 3,2018,talk,Organizing committee,Pablo Arbelaez (organizer); Thomas Brox (organizer); Fabio Galasso (organizer); Iasonas Kokkinos (organizer); Fuxin Li (organizer),Organizers,,videoseg2018.txt

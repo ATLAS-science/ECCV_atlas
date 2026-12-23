@@ -12,6 +12,7 @@ info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:alex-zihao-zhu-dblpcacxcedc, dblp: "202/2432"}
   - {id: name:atsushi-imiya-dblpfdxbabb, dblp: "53/1011"}
+  - {id: name:cordelia-schmid-dblpsxcordeliaschmid, dblp: "s/CordeliaSchmid"}
   - {id: name:deqing-sun-dblpgjxecfa, dblp: "69/4250"}
   - {id: name:erik-b-sudderth-dblpccxdjcd, dblp: "22/3923"}
   - {id: name:erik-g-learned-miller-dblplxerikglearnedmiller, dblp: "l/ErikGLearnedMiller"}
@@ -22,13 +23,17 @@ info:
   - {id: name:jack-valmadre-dblpfaxifdf, dblp: "50/8535"}
   - {id: name:jan-c-van-gemert-dblpcfxdbfd, dblp: "25/3153"}
   - {id: name:jan-kautz-dblpeixgcbe, dblp: "48/6214"}
+  - {id: name:jitendra-malik-dblpfixcjee, dblp: "58/2944"}
   - {id: name:jonas-wulff-dblphjxhaja, dblp: "79/7090"}
   - {id: name:juho-kannala-dblpehxegfg, dblp: "47/4656"}
   - {id: name:kenneth-chaney-dblpbghxeecg, dblp: "167/4426"}
   - {id: name:kostas-daniilidis-dblpdxkostasdaniilidis, dblp: "d/KostasDaniilidis"}
+  - {id: name:kristen-grauman-dblpfhxeffd, dblp: "57/4553"}
   - {id: name:laura-sevilla-lara-dblpbbhxeifd, dblp: "117/4853"}
   - {id: name:liangzhe-yuan-dblpcbfxedfg, dblp: "215/4356"}
+  - {id: name:lourdes-agapito-dblphaxdgjh, dblp: "70/3697"}
   - {id: name:mehrtash-harandi-dblpjcxfjcb, dblp: "92/5921"}
+  - {id: name:michael-j-black-dblpbxmichaeljblack, dblp: "b/MichaelJBlack"}
   - {id: name:ming-hsuan-yang-dblphjxdhbb, dblp: "79/3711"}
   - {id: name:omar-hommos-dblpcchxcaje, dblp: "227/2094"}
   - {id: name:orazio-gallo-dblpjcxdhde, dblp: "92/3734"}
@@ -36,6 +41,10 @@ info:
   - {id: name:philip-h-s-torr-dblptxphiliphstorr, dblp: "t/PhilipHSTorr"}
   - {id: name:pia-bideau-dblpbhjxcgcj, dblp: "179/2629"}
   - {id: name:rakesh-r-menon-dblpcagxgfae, dblp: "206/6504"}
+  - {id: name:raquel-urtasun-dblpuxraquelurtasun, dblp: "u/RaquelUrtasun"}
+  - {id: name:richard-szeliski-dblpegxcbig, dblp: "46/2186"}
   - {id: name:silvia-l-pintea-dblpbfaxecdc, dblp: "150/4232"}
+  - {id: name:thomas-brox-dblpjhxefig, dblp: "97/4586"}
+  - {id: name:william-t-freeman-dblpigxggfa, dblp: "86/6650"}
   - {id: name:yao-lu-dblpcgxfggc, dblp: "26/5662"}
   - {id: name:zhile-ren-dblpbdfxejdh, dblp: "135/4937"}

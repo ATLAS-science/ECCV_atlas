@@ -45,6 +45,11 @@ edition,year,kind,title,people,session,track,programme
 4,2018,paper,How to Read Paintings: Semantic Art Understanding with Multi-modal Retrieval,Noa Garcia; George Vogiatzis,,,visart2018.txt
 4,2018,paper,Weakly Supervised Object Detection in Artworks,Nicolas Gonthier; Yann Gousseau; Saïd Ladjal; Olivier Bonfait,,,visart2018.txt
 4,2018,paper,Images of Image Machines. Visual Interpretability in Computer Vision for Art,Fabian Offert,,,visart2018.txt
+4,2018,session,Talks and panels,,,,visart2018.txt
+4,2018,invited,The Art of Vision,Björn Ommer,Talks and panels,,visart2018.txt
+4,2018,invited,Deep Interdisciplinary Learning: Computer Vision and Art History,Peter Bell,Talks and panels,,visart2018.txt
+4,2018,invited,Sketching with Style: Visual Search with Sketches and Aesthetic Context,John P. Collomosse,Talks and panels,,visart2018.txt
+4,2018,invited,On the Limits and Potentialities of Deep Learning for Cultural Analysis,Matteo Pasquinelli,Talks and panels,,visart2018.txt
 4,2018,session,Organizers,,,,visart2018.txt
 4,2018,talk,Organizing committee,Stuart James (organizer); Leonardo L. Impett (organizer); Peter Hall (organizer); Joao Paulo Costeira (organizer); Peter Bell (organizer); Alessio Del Bue (organizer),Organizers,,visart2018.txt
 5,2020,paper,"Detecting Faces, Visual Medium Types, and Gender in Historical Advertisements, 1950-1995",Melvin Wevers; Thomas Smits,,,visart2020.txt

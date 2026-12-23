@@ -1,8 +1,9 @@
 # Brain-Driven Computer Vision 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11015-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Recent Advances at the Brain-Driven Computer Vision Workshop 2018 | Simone Palazzo {Simone Palazzo Dblpegxbbedb}; Isaak Kavasidis {Isaak Kavasidis Dblpeexjiaj}; Dimitris Kastaniotis {Dimitris Kastaniotis Dblpbcdxijha}; Stavros I. Dimitriadis {Stavros Dimitriadis Dblpiaxiddi}
 CapsuleGAN: Generative Adversarial Capsule Network | Ayush Jaiswal {Ayush Jaiswal Dblpbgaxgaca}; Wael AbdAlmageed {Wael AbdAlmageed Dblpjjxccc}; Yue Wu {Yue Wu Dblpebxfjhjyb}; Premkumar Natarajan {Premkumar Natarajan Dblpeaxcdgc}
 Navigational Affordance Cortical Responses Explained by Scene-Parsing Model | Kshitij Dwivedi {Kshitij Dwivedi Dblpcdexaagf}; Gemma Roig {Gemma Roig Dblpfixjgag}
@@ -14,5 +15,8 @@ Learning Event Representations by Encoding the Temporal Context | Catarina Dias 
 Decoding Generic Visual Representations from Human Brain Activity Using Machine Learning | Angeliki Papadimitriou {Angeliki Papadimitriou Dblpcdaxdhce}; Nikolaos Passalis {Nikolaos Passalis Dblpbggxfbig}; Anastasios Tefas {Anastasios Tefas Dblpccxgjej}
 EmoP3D: A Brain Like Pyramidal Deep Neural Network for Emotion Recognition | Emanuel Di Nardo {Emanuel Di Nardo Dblpbjixjebc}; Alfredo Petrosino {Alfredo Petrosino Dblpcaxdbef}; Ihsan Ullah {Ihsan Ullah Dblpddxheffyc}
 Subitizing with Variational Autoencoders | Rijnder Wever {Rijnder Wever Dblpccfxefab}; Tom F. H. Runia {Tom F. H. Runia Dblpcbfxffbh}
+@session Talks and panels |
+@keynote Keynote | John K. Tsotsos {John K. Tsotsos Dblptxjohnktsotsos}
+@keynote Keynote | Concetto Spampinato {Concetto Spampinato Dblpdcxffed}
 @session Organizers |
 @talk Organizing committee | Simone Palazzo {Simone Palazzo Dblpegxbbedb} [organizer]; Isaak Kavasidis {Isaak Kavasidis Dblpeexjiaj} [organizer]; Dimitris Kastaniotis {Dimitris Kastaniotis Dblpbcdxijha} [organizer]; Stavros Dimitriadis {Stavros Dimitriadis Dblpiaxiddi} [organizer]

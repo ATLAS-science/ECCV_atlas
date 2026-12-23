@@ -262,18 +262,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alan-yuille-dblpyxalanlyuille",
-   "name": "Alan Yuille",
-   "aliases": [],
-   "dblp": [
-    "y/AlanLYuille"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:andreas-geiger-dblpeaxficfyb",
    "name": "Andreas Geiger",
    "aliases": [],
@@ -286,11 +274,71 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:alan-yuille-dblpyxalanlyuille",
+   "name": "Alan Yuille",
+   "aliases": [],
+   "dblp": [
+    "y/AlanLYuille"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hao-su-dblpajxejefyb",
+   "name": "Hao Su",
+   "aliases": [],
+   "dblp": [
+    "09/4945-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:hongdong-li-dblpfjxeifj",
    "name": "Hongdong Li",
    "aliases": [],
    "dblp": [
     "59/4859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:liang-wang-dblpfgxeejjyc",
+   "name": "Liang Wang",
+   "aliases": [],
+   "dblp": [
+    "56/4499-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+   "name": "Marc Pollefeys",
+   "aliases": [],
+   "dblp": [
+    "p/MarcPollefeys"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+   "name": "Raquel Urtasun",
+   "aliases": [],
+   "dblp": [
+    "u/RaquelUrtasun"
    ],
    "orcid": "",
    "affiliations": [],
@@ -436,12 +484,91 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "apolloscape2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andreas-geiger-dblpeaxficfyb",
+     "as_printed": "Andreas Geiger"
+    }
+   ]
+  },
+  {
+   "id": "apolloscape2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+     "as_printed": "Raquel Urtasun"
+    }
+   ]
+  },
+  {
+   "id": "apolloscape2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:liang-wang-dblpfgxeejjyc",
+     "as_printed": "Liang Wang"
+    }
+   ]
+  },
+  {
+   "id": "apolloscape2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hao-su-dblpajxejefyb",
+     "as_printed": "Hao Su"
+    }
+   ]
+  },
+  {
+   "id": "apolloscape2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys"
+    }
+   ]
+  },
+  {
+   "id": "apolloscape2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "apolloscape2018:011",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

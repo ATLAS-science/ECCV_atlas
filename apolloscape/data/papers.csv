@@ -3,5 +3,11 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,Localisation via Deep Imagination: Learn the Features Not the Map,Jaime Spencer; Oscar Mendez; Richard Bowden; Simon Hadfield,,,apolloscape2018.txt
 1,2018,paper,Interest Point Detectors Stability Evaluation on ApolloScape Dataset,Jacek Komorowski; Konrad Czarnota; Tomasz Trzcinski; Lukasz Dabala; Simon Lynen,,,apolloscape2018.txt
 1,2018,paper,Reliable Multilane Detection and Classification by Utilizing CNN as a Regression Network,Shriyash Chougule; Nora Kozonek; Asad Ismail; Ganesh Adam; Vikram Narayan; Matthias Schulze,,,apolloscape2018.txt
+1,2018,session,Talks and panels,,,,apolloscape2018.txt
+1,2018,invited,Invited talk,Andreas Geiger,Talks and panels,,apolloscape2018.txt
+1,2018,invited,Invited talk,Raquel Urtasun,Talks and panels,,apolloscape2018.txt
+1,2018,invited,Invited talk,Liang Wang,Talks and panels,,apolloscape2018.txt
+1,2018,invited,Invited talk,Hao Su,Talks and panels,,apolloscape2018.txt
+1,2018,invited,Invited talk,Marc Pollefeys,Talks and panels,,apolloscape2018.txt
 1,2018,session,Organizers,,,,apolloscape2018.txt
 1,2018,talk,Organizing committee,Peng Wang (organizer); Ruigang Yang (organizer); Andreas Geiger (organizer); Hongdong Li (organizer); Alan Yuille (organizer),Organizers,,apolloscape2018.txt

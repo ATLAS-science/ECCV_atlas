@@ -1,9 +1,16 @@
 # Video Segmentation 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11018-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Fast Semantic Segmentation on Video Using Block Motion-Based Feature Interpolation | Samvit Jain {Samvit Jain Dblpcbhxcddg}; Joseph E. Gonzalez {Joseph E. Gonzalez Dblpgbxicgc}
 Video Object Segmentation with Referring Expressions | Anna Khoreva {Anna Khoreva Dblpbfcxfaaf}; Anna Rohrbach {Anna Rohrbach Dblpbfcxfbbe}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+@session Talks and panels |
+@invited Learning to segment moving objects | Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}
+@invited Two years of DAVIS: what we've learnt and what's next in video object segmentation | Jordi Pont-Tuset {Jordi Pont-Tuset Dblpbexgggb}
+@invited Inverse Problems in the Age of Deep Learning | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+@invited Video segmentation with less supervision | Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+@invited Invited talk | Vladlen Koltun {Vladlen Koltun Dblpggxfefi}
 @session Organizers |
 @talk Organizing committee | Pablo Arbelaez {Pablo Arbelaez Dblpebxgdj} [organizer]; Thomas Brox {Thomas Brox Dblpjhxefig} [organizer]; Fabio Galasso {Fabio Galasso Dblpeixdijh} [organizer]; Iasonas Kokkinos {Iasonas Kokkinos Dblpcbxejcc} [organizer]; Fuxin Li {Fuxin Li Dblpadxchid} [organizer]

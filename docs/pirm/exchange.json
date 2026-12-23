@@ -526,6 +526,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tomer-michaeli-dblphaxdbii",
+   "name": "Tomer Michaeli",
+   "aliases": [],
+   "dblp": [
+    "70/3188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:lihi-zelnik-manor-dblpzxlihizelnikmanor",
    "name": "Lihi Zelnik-Manor",
    "aliases": [],
@@ -543,18 +555,6 @@
    "aliases": [],
    "dblp": [
     "177/2541"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:tomer-michaeli-dblphaxdbii",
-   "name": "Tomer Michaeli",
-   "aliases": [],
-   "dblp": [
-    "70/3188"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1256,6 +1256,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eli-shechtman-dblpfaxbjbi",
+   "name": "Eli Shechtman",
+   "aliases": [],
+   "dblp": [
+    "50/1918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiaya-jia-dblpdbxfgej",
+   "name": "Jiaya Jia",
+   "aliases": [],
+   "dblp": [
+    "31/5649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kavita-bala-dblpbxkavitabala",
+   "name": "Kavita Bala",
+   "aliases": [],
+   "dblp": [
+    "b/KavitaBala"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:william-t-freeman-dblpigxggfa",
+   "name": "William T. Freeman",
+   "aliases": [],
+   "dblp": [
+    "86/6650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -2116,12 +2164,91 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "pirm2018:023",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Two Paths to Image Restoration: Deep Learning and Not Using It",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jiaya-jia-dblpdbxfgej",
+     "as_printed": "Jiaya Jia"
+    }
+   ]
+  },
+  {
+   "id": "pirm2018:024",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Image Manipulation on the Natural Image Manifold",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:eli-shechtman-dblpfaxbjbi",
+     "as_printed": "Eli Shechtman"
+    }
+   ]
+  },
+  {
+   "id": "pirm2018:025",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kavita-bala-dblpbxkavitabala",
+     "as_printed": "Kavita Bala"
+    }
+   ]
+  },
+  {
+   "id": "pirm2018:026",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "The Perception-Distortion Tradeoff",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tomer-michaeli-dblphaxdbii",
+     "as_printed": "Tomer Michaeli"
+    }
+   ]
+  },
+  {
+   "id": "pirm2018:027",
+   "edition": 1,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:william-t-freeman-dblpigxggfa",
+     "as_printed": "William T. Freeman"
+    }
+   ]
+  },
+  {
+   "id": "pirm2018:028",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "pirm2018:029",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

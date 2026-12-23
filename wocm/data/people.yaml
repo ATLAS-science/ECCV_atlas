@@ -11,6 +11,7 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:alex-hanson-dblpbfgxhhcdyc, dblp: "156/7723-2"}
+  - {id: name:alexei-a-efros-dblpeaxgbfi, dblp: "40/6158"}
   - {id: name:bo-liu-dblpfixcghayeh, dblp: "58/2670-47"}
   - {id: name:chi-man-pun-dblppxchimanpun, dblp: "p/ChiManPun"}
   - {id: name:cristian-canton-ferrer-dblpedxjfa, dblp: "43/950"}
@@ -19,12 +20,14 @@ info:
   - {id: name:giuseppe-amato-dblpfexgif, dblp: "54/685"}
   - {id: name:koutilya-pnvr-dblpcdexedfe, dblp: "234/4354"}
   - {id: name:larry-davis-dblpdxlarrysdavis, dblp: "d/LarrySDavis"}
+  - {id: name:luisa-verdoliva-dblpgcxjc, dblp: "62/92"}
   - {id: name:manuel-bouillon-dblpbcexccif, dblp: "124/2285"}
   - {id: name:marcel-wursch-dblpbibxejic, dblp: "181/4982"}
   - {id: name:marcus-liwicki-dblpcixbceh, dblp: "28/1247"}
   - {id: name:marius-vlad-dblpbddxdhcf, dblp: "133/3725"}
   - {id: name:mathias-seuret-dblpbfgxcjif, dblp: "156/2985"}
   - {id: name:matthias-niessner-dblpiexiccb, dblp: "84/8221"}
+  - {id: name:michael-zollhofer-dblpfcxifhd, dblp: "52/8573"}
   - {id: name:michele-alberti-dblpbdhxhifa, dblp: "137/7850"}
   - {id: name:olga-taran-dblpcagxgcch, dblp: "206/6227"}
   - {id: name:paul-natsev-dblpbaxecgh, dblp: "10/4267"}

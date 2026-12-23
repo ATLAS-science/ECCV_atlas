@@ -478,6 +478,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:concetto-spampinato-dblpdcxffed",
+   "name": "Concetto Spampinato",
+   "aliases": [],
+   "dblp": [
+    "32/5543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-k-tsotsos-dblptxjohnktsotsos",
+   "name": "John K. Tsotsos",
+   "aliases": [],
+   "dblp": [
+    "t/JohnKTsotsos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -748,12 +772,49 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "bdcv2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:john-k-tsotsos-dblptxjohnktsotsos",
+     "as_printed": "John K. Tsotsos"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:concetto-spampinato-dblpdcxffed",
+     "as_printed": "Concetto Spampinato"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bdcv2018:015",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

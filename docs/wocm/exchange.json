@@ -286,11 +286,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alexei-a-efros-dblpeaxgbfi",
+   "name": "Alexei A. Efros",
+   "aliases": [],
+   "dblp": [
+    "40/6158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:cristian-canton-ferrer-dblpedxjfa",
    "name": "Cristian Canton Ferrer",
    "aliases": [],
    "dblp": [
     "43/950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luisa-verdoliva-dblpgcxjc",
+   "name": "Luisa Verdoliva",
+   "aliases": [],
+   "dblp": [
+    "62/92"
    ],
    "orcid": "",
    "affiliations": [],
@@ -315,6 +339,18 @@
    "aliases": [],
    "dblp": [
     "84/8221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-zollhofer-dblpfcxifhd",
+   "name": "Michael Zollhöfer",
+   "aliases": [],
+   "dblp": [
+    "52/8573"
    ],
    "orcid": "",
    "affiliations": [],
@@ -492,12 +528,63 @@
    "edition": 1,
    "year": 2018,
    "kind": "session",
-   "title": "Organizers",
+   "title": "Talks and panels",
    "session": "",
    "people": []
   },
   {
    "id": "wocm2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-zollhofer-dblpfcxifhd",
+     "as_printed": "Michael Zollhöfer"
+    }
+   ]
+  },
+  {
+   "id": "wocm2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:luisa-verdoliva-dblpgcxjc",
+     "as_printed": "Luisa Verdoliva"
+    }
+   ]
+  },
+  {
+   "id": "wocm2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alexei-a-efros-dblpeaxgbfi",
+     "as_printed": "Alexei A. Efros"
+    }
+   ]
+  },
+  {
+   "id": "wocm2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wocm2018:011",
    "edition": 1,
    "year": 2018,
    "kind": "talk",

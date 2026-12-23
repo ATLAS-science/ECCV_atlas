@@ -8,5 +8,8 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,Convolutional Neural Network for Trajectory Prediction,Nishant Nikhil; Brendan Tran Morris,,,ahb2018.txt
 1,2018,paper,Action Alignment from Gaze Cues in Human-Human and Human-Robot Interaction,Nuno Ferreira Duarte; Mirko Rakovic; Jorge S. Marques; José Santos-Victor,,,ahb2018.txt
 1,2018,paper,Group LSTM: Group Trajectory Prediction in Crowded Scenarios,Niccolò Bisagno; Bo Zhang; Nicola Conci,,,ahb2018.txt
+1,2018,session,Talks and panels,,,,ahb2018.txt
+1,2018,invited,Invited talk,Abhinav Gupta,Talks and panels,,ahb2018.txt
+1,2018,invited,Vulnerable Road User Path Prediction,Dariu M. Gavrila,Talks and panels,,ahb2018.txt
 1,2018,session,Organizers,,,,ahb2018.txt
 1,2018,talk,Organizing committee,Juergen Gall (organizer); Jan van Gemert (organizer); Kris Kitani (organizer),Organizers,,ahb2018.txt

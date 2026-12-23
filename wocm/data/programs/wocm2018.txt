@@ -1,13 +1,18 @@
 # WOCM 2018, held with ECCV 2018
 # source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11012-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://eccv2018.org/wp-content/uploads/2018/09/ECCV_2018_final.pdf (read 2026-12-23)
 # source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
-# GAP: no sessions, session chairs or invited talks yet.
+# GAP: no sessions of papers and no session chairs.
 Deep Fusion Network for Splicing Forgery Localization | Bo Liu {Bo Liu Dblpfixcghayeh}; Chi-Man Pun {Chi-Man Pun Dblppxchimanpun}
 Image Splicing Localization via Semi-global Network and Fully Connected Conditional Random Fields | Xiaodong Cun {Xiaodong Cun Dblpcbaxaijh}; Chi-Man Pun {Chi-Man Pun Dblppxchimanpun}
 Bridging Machine Learning and Cryptography in Defence Against Adversarial Attacks | Olga Taran {Olga Taran Dblpcagxgcch}; Shideh Rezaeifar {Shideh Rezaeifar Dblpbgbxeehh}; Slava Voloshynovskiy {Slava Voloshynovskiy Dblpfbxggfc}
 Bidirectional Convolutional LSTM for the Detection of Violence in Videos | Alex Hanson {Alex Hanson Dblpbfgxhhcdyc}; Koutilya PNVR {Koutilya PNVR Dblpcdexedfe}; Sanjukta Krishnagopal {Sanjukta Krishnagopal Dblpcdexedei}; Larry Davis {Larry Davis Dblpdxlarrysdavis}
 Are You Tampering with My Data? | Michele Alberti {Michele Alberti Dblpbdhxhifa}; Vinaychandran Pondenkandath {Vinaychandran Pondenkandath Dblpbjexchdd}; Marcel Würsch {Marcel Würsch Dblpbibxejic}; Manuel Bouillon {Manuel Bouillon Dblpbcexccif}; Mathias Seuret {Mathias Seuret Dblpbfgxcjif}; Rolf Ingold {Rolf Ingold Dblpbixcghj}; Marcus Liwicki {Marcus Liwicki Dblpcixbceh}
 Adversarial Examples Detection in Features Distance Spaces | Fabio Carrara {Fabio Carrara Dblpbghxjcjh}; Rudy Becarelli {Rudy Becarelli Dblpaexfcii}; Roberto Caldelli {Roberto Caldelli Dblpfcxfaei}; Fabrizio Falchi {Fabrizio Falchi Dblpdcxegfj}; Giuseppe Amato {Giuseppe Amato Dblpfexgif}
+@session Talks and panels |
+@keynote Keynote | Michael Zollhöfer {Michael Zollhöfer Dblpfcxifhd}
+@keynote Keynote | Luisa Verdoliva {Luisa Verdoliva Dblpgcxjc}
+@keynote Keynote | Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}
 @session Organizers |
 @talk Organizing committee | Cristian Canton Ferrer {Cristian Canton Ferrer Dblpedxjfa} [organizer]; Matthias Niessner {Matthias Niessner Dblpiexiccb} [organizer]; Paul Natsev {Paul Natsev Dblpbaxecgh} [organizer]; Marius Vlad {Marius Vlad Dblpbddxdhcf} [organizer]
