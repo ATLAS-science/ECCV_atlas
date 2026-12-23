@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Learning Implicit Transfer for Person Re-identification,Tamar Avraham; Ilya Gurvich; Michael Lindenbaum; Shaul Markovitch,,,reid2012.txt
+1,2012,paper,Person Re-identification: What Features Are Important?,Chunxiao Liu; Shaogang Gong; Chen Change Loy; Xinggang Lin,,,reid2012.txt
+1,2012,paper,Towards Person Identification and Re-identification with Attributes,Ryan Layne; Timothy M. Hospedales; Shaogang Gong,,,reid2012.txt
+1,2012,paper,Local Descriptors Encoded by Fisher Vectors for Person Re-identification,Bingpeng Ma; Yu Su; Frédéric Jurie,,,reid2012.txt
+1,2012,paper,Re-identification of Pedestrians in Crowds Using Dynamic Time Warping,Damien Simonnet; Michal Lewandowski; Sergio A. Velastin; James Orwell; Esin Turkbeyler,,,reid2012.txt
+1,2012,paper,Re-identification with RGB-D Sensors,Igor Barros Barbosa; Marco Cristani; Alessio Del Bue; Loris Bazzani; Vittorio Murino,,,reid2012.txt
+1,2012,paper,Identity Inference: Generalizing Person Re-identification Scenarios,Svebor Karaman; Andrew D. Bagdanov,,,reid2012.txt
+1,2012,paper,A General Method for Appearance-Based People Search Based on Textual Queries,Riccardo Satta; Giorgio Fumera; Fabio Roli,,,reid2012.txt
+1,2012,session,Organizers,,,,reid2012.txt
+1,2012,talk,Organizing committee,Marco Cristani (organizer); Shaogang Gong (organizer); Yan Shuicheng (organizer),Organizers,,reid2012.txt

@@ -1,0 +1,18 @@
+# SCVMA 2004, held with ECCV 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/11676959 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/11676959 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+2D Motion Description and Contextual Motion Analysis: Issues and New Models | Patrick Bouthemy {Patrick Bouthemy Dblpahxegbg}
+Structure from Periodic Motion | Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}; Josh Wills {Josh Wills Dblpiixbijf}
+3D SSD Tracking from Uncalibrated Video | Dana Cobzas {Dana Cobzas Dblpgaxcgeg}; Martin Jägersand {Martin Jägersand Dblpjxmartinjagersand}
+Comparison of Edge-Driven Algorithms for Model-Based Motion Estimation | Hendrik Dahlkamp {Hendrik Dahlkamp Dblpjgxcja}; Artur Ottlik {Artur Ottlik Dblpdfxeibd}; Hans-Hellmut Nagel {Hans-Hellmut Nagel Dblpebxhda}
+On the Relationship Between Image and Motion Segmentation | Adrian Barbu {Adrian Barbu Dblpfjxdgaa}; Song Chun Zhu {Song Chun Zhu Dblpbaxbadbd}
+Motion Detection Using Wavelet Analysis and Hierarchical Markov Models | Cédric Demonceaux {Cédric Demonceaux Dblpfixbbg}; Djemâa Kachi-Akkouche {Djemâa Kachi-Akkouche Dblpicxfgh}
+Segregation of Moving Objects Using Elastic Matching | Vishal Jain {Vishal Jain Dblpiixdgjgyd}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}; Joseph L. Mundy {Joseph L. Mundy Dblpdcxfcjh}
+Local Descriptors for Spatio-temporal Recognition | Ivan Laptev {Ivan Laptev Dblpebxbife}; Tony Lindeberg {Tony Lindeberg Dblpddxbbbj}
+A Generative Model of Dense Optical Flow in Layers | Anitha Kannan {Anitha Kannan Dblpfixcifi}; Brendan J. Frey {Brendan J. Frey Dblpbfxbbfj}; Nebojsa Jojic {Nebojsa Jojic Dblpcaxbjee}
+Analysis and Interpretation of Multiple Motions Through Surface Saliency | Mircea Nicolescu {Mircea Nicolescu Dblpihxece}; Changki Min {Changki Min Dblpjgxdahb}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Dense Optic Flow with a Bayesian Occlusion Model | Kevin Köser {Kevin Köser Dblpggxgfdi}; Christian Perwass {Christian Perwass Dblpfaxegbi}; Gerald Sommer {Gerald Sommer Dblpfhxghje}
+@session Organizers |
+@talk Organizing committee | W. James MacLean {W. James MacLean Dblpmxwjamesmaclean} [organizer]

@@ -1,0 +1,17 @@
+# FashionAI 2024, held with ECCV 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-91569-7 (read 2026-12-23)
+# The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+# source: https://link.springer.com/book/10.1007/978-3-031-91569-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+ViscoNet: Bridging and Harmonizing Visual and Textual Conditioning for ControlNet | Soon Yau Cheong {Soon Yau Cheong Dblpdbfxehji}; Armin Mustafa {Armin Mustafa Dblpedxbabgj}; Andrew Gilbert {Andrew Gilbert Dblpgdxdcfh}
+Automatic Generation of Fashion Images Using Prompting in Generative Machine Learning Models | Georgia Argyrou {Georgia Argyrou Dblpdidxfibc}; Angeliki Dimitriou {Angeliki Dimitriou Dblpdghxdidh}; Maria Lymperaiou {Maria Lymperaiou Dblpdcjxeffc}; Giorgos Filandrianos {Giorgos Filandrianos Dblpcjaxffdd}; Giorgos Stamou {Giorgos Stamou Dblpsxgbstamou}
+Fashion Attribute Extraction Under an Evolving Ontology | Aditya Kanade {Aditya Kanade Dblpeagxijhh}; Manasi Patwardhan {Manasi Patwardhan Dblpbhhxhdbf}; Mayur Patidar {Mayur Patidar Dblpbjexeghc}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}; Bagyalakshmi Vasudevan {Bagyalakshmi Vasudevan Dblpeagxidda}
+Capturing and Modeling Real Cloth Deformations for Virtual Garment Design | Pietro Musoni {Pietro Musoni Dblpcebxbiii}; Simone Melzi {Simone Melzi Dblpbgaxchha}; Umberto Castellani {Umberto Castellani Dblpcjxggea}
+MDiFF: Exploiting Multimodal Score-Based Diffusion Models for New Fashion Product Performance Forecasting | Andrea Avogaro {Andrea Avogaro Dblpcjfxdjgf}; Luigi Capogrosso {Luigi Capogrosso Dblpdaexjdfd}; Franco Fummi {Franco Fummi Dblpfaxcaij}; Marco Cristani {Marco Cristani Dblpfixcibb}
+Deep Armocromia: A Novel Dataset for Face Seasonal Color Analysis and Classification | Lorenzo Stacchio {Lorenzo Stacchio Dblpciaxaeai}; Marina Paolanti {Marina Paolanti Dblpbibxdaef}; Francesca Spigarelli {Francesca Spigarelli Dblphhxjadi}; Emanuele Frontoni {Emanuele Frontoni Dblpccxfjfh}
+DIVA: Deep Indic Virtual Apparel Try-On | Kuppa Sai Sri Teja {Kuppa Sai Sri Teja Dblpdbcxdcbj}; Hrishit Mitra {Hrishit Mitra Dblpeagxjcfj}; Rongali Simhachala Venkata Girish {Rongali Simhachala Venkata Girish Dblpdidxdfic}; Kaushik Mitra {Kaushik Mitra Dblpcgxdhgh}
+Garment Attribute Manipulation with Multi-level Attention | Vittorio Casula {Vittorio Casula Dblpdihxdghc}; Lorenzo Berlincioni {Lorenzo Berlincioni Dblpccaxfgic}; Luca Cultrera {Luca Cultrera Dblpcggxibjf}; Federico Becattini {Federico Becattini Dblpbidxaajj}; Chiara Pero {Chiara Pero Dblpcfhxcfge}; Carmen Bisogni {Carmen Bisogni Dblpcdbxigje}; Marco Bertini {Marco Bertini Dblphaxbbhdyb}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}
+Machine Learning-Driven Marketing Personas for the Luxury Fashion Market | Rocco Pietrini {Rocco Pietrini Dblpccdxjffc}; Alessandro Galdelli {Alessandro Galdelli Dblpccgxbdbg}; Adriano Mancini {Adriano Mancini Dblpfcxbefe}; Emanuele Frontoni {Emanuele Frontoni Dblpccxfjfh}; Primo Zingaretti {Primo Zingaretti Dblpijxbbhf}
+@session Organizers |
+@talk Organizing committee | Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara} [organizer]; Emanuele Frontoni {Emanuele Frontoni Dblpccxfjfh} [organizer]; Marcella Cornia {Marcella Cornia Dblpbigxibjg} [organizer]; Marina Paolanti {Marina Paolanti Dblpbibxdaef} [organizer]

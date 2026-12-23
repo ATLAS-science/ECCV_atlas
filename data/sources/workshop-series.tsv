@@ -1,0 +1,74 @@
+# The workshops held only with ECCV, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+objrep	Object Representation	International Workshop on Object Representation in Computer Vision	how to describe the shape of an object to a computer
+smile	SMILE	European Workshop on 3D Structure from Multiple Images of Large-Scale Environments	3D models of buildings and streets from many photographs
+bioaw	BioAW	International ECCV Workshop on Biometric Authentication	recognizing a person by the face, a fingerprint, the hand or the walk
+smvp	SMVP	International Workshop on Statistical Methods in Video Processing	statistics for video: tracking, background, motion
+cvamia	CVAMIA	Workshop on Computer Vision Approaches to Medical Image Analysis (joint with MMBIA in 2004)	computer vision for medical pictures
+scvma	SCVMA	International Workshop on Spatial Coherence for Visual Motion Analysis	neighbouring points move alike: how this helps to measure motion
+partsattr	Parts and Attributes	International Workshop on Parts and Attributes	describing an object by its parts and its properties, for example "red, with wheels"
+sga	SGA	International Workshop on Sign, Gesture and Activity	sign languages, gestures and actions of people
+mediaretarget	MRW	Workshop on Media Retargeting	fitting pictures and video to screens of another size
+reid	Re-Id	International Workshop on Re-Identification	recognizing the same person in the pictures of another camera
+bcvi	BCVI	Workshop on Biological and Computer Vision Interfaces	what computer vision and the study of the eye and the brain give each other
+visart	VISART	Workshop on Computer Vision for Art Analysis (Where Computer Vision Meets Art)	computer vision for paintings, sculptures and museums
+flowstereo	Optical Flow and Stereo	Workshop on Unsolved Problems in Optical Flow and Stereo Estimation	what is still hard in measuring motion and depth
+whatsface	What's in a Face	What's in a Face? Workshop	what a face tells: who, how old, which mood
+actionstill	Actions in Still Images	Workshop on Action Recognition and Pose Estimation in Still Images	telling from one photograph what a person is doing
+higherorder	Higher-Order Models	Workshop on Higher-Order Models and Global Constraints in Computer Vision	models in which many pixels depend on each other at once
+infofusion	IFCVCR	Workshop on Information Fusion in Computer Vision for Concept Recognition	joining several sources to tell what is in a picture or a video
+qu3st	QU3ST	QU3ST Workshop: 2.5D Sensing Technologies in Motion, the Quest for 3D	moving cameras that measure depth
+spontface	Spontaneous Facial Behavior	Workshop on Spontaneous Facial Behavior Analysis	natural expressions of a face, not posed ones
+contact	CONTACT	Workshop on Computer Vision and Ontology Applied Cross-Disciplinary Technologies	joining computer vision with formal descriptions of things and their relations
+affordances	Affordances	Workshop on Visual Perception of Affordances and Functional Visual Primitives for Scene Analysis	seeing what an object can be used for: a chair is to sit on
+gmcv	GMCV	Workshop on Graphical Models in Computer Vision	models that join many small guesses into one answer
+softbio	Soft Biometrics	International Workshop on Soft Biometrics	height, age, hair and other signs that help to recognize a person
+videoseg	Video Segmentation	International Workshop on Video Segmentation	cutting a video into objects and parts
+sketches	Visual Analysis of Sketches	Workshop on Visual Analysis of Sketches	understanding drawings made by hand
+localfeat	Local Features	Workshop on Local Features: State of the Art, Open Problems and Performance Evaluation	small characteristic points by which two pictures are matched
+crowdund	Crowd Understanding	Workshop on Crowd Understanding	counting and understanding crowds of people
+varvai	VARVAI	International Workshop on Virtual/Augmented Reality for Visual Artificial Intelligence	artificial worlds for teaching computers to see
+vlease	VLEASE	Workshop on Visual Learning and Embodied Agents in Simulation Environments	agents that learn to see and act in a simulated world
+wocm	WOCM	Workshop on Objectionable Content and Misinformation	finding harmful pictures and false news
+pic	PIC	Person in Context Workshop and Challenge	people and what surrounds them in a picture
+ahb	AHB	Workshop on Anticipating Human Behavior	guessing what a person will do next
+bdcv	Brain-Driven Computer Vision	Workshop on Brain-Driven Computer Vision	signals of the brain that help computer vision
+sivl	SiVL	Workshop on Shortcomings in Vision and Language	what goes wrong when computers join pictures and words
+pirm	PIRM	Workshop and Challenge on Perceptual Image Restoration and Manipulation	repairing pictures so that they look good to people
+apolloscape	ApolloScape	ApolloScape Workshop: Vision-Based Navigation for Autonomous Driving	cars that find their way with cameras
+ialow	IALOW	Workshop on Interactive and Adaptive Learning in an Open World	learning with the help of a person, in a world that always brings something new
+whatflow	What Is Optical Flow for?	Workshop: What Is Optical Flow for?	what the measured motion of pixels is good for
+beeu	BEEU	Workshop on Bodily Expressed Emotion Understanding	reading feelings from the movements of the body
+c4av	C4AV	Workshop on Commands 4 Autonomous Vehicles	telling a car in words what to do
+poses3dw	3DPW	3D Poses in the Wild Challenge Workshop	the 3D pose of people outdoors
+mlad	MLAD	Workshop on Map-Based Localization for Autonomous Driving	finding the place of a car on a map
+vtt	VTT	Video Turing Test Workshop: Toward Human-Level Video Story Understanding	understanding the story of a film as a person does
+beyondmap	Beyond mAP	Workshop Beyond mAP: Reassessing the Evaluation of Object Detection	how to measure fairly which method finds objects better
+imbalance	IPCV	Workshop on Imbalance Problems in Computer Vision	learning when some things are seen often and others rarely
+psgm	PSGM	Workshop on Perception through Structured Generative Models	understanding a picture by building it anew
+sslwin	SSL-WIN	Workshop on Self-Supervised Learning: What Is Next?	learning from pictures without labels
+cmhri	CMHRI	Workshop on Cross-Modal Human-Robot Interaction	robots that understand speech, gestures and looks together
+tie	TiE	Workshop on Text in Everything	reading text in pictures of every kind
+voli	VOLI	Workshop on Visual Object-Oriented Learning Meets Interaction: Discovery, Representations, and Applications	learning about objects by acting on them
+wcpa	WCPA	Workshop and Challenge on People Analysis: From Face, Body and Fashion to 3D Virtual Avatars	making a 3D copy of a person
+ism	ISM	Workshop on In-Vehicle Sensing and Monitorization	cameras that watch the driver and the passengers
+cvcie	CVCIE	Workshop on Computer Vision for Civil and Infrastructure Engineering	cracks in bridges, building sites and roads
+aimia	AIMIA	Workshop on AI-Enabled Medical Image Analysis: Digital Pathology and Radiology/COVID-19	finding illness in pictures of tissue and lungs
+camp	CAMP	International Challenge on Compositional and Multimodal Perception	understanding who does what with which thing
+sfm50	50SfM	Workshop: Half-Century of Structure-from-Motion	3D shape from a moving camera, a problem 50 years old
+fashionai	FashionAI	FashionAI: Exploring the Intersection of Fashion and Artificial Intelligence for Reshaping the Industry	computer vision for clothes and fashion
+ai4dh	AI4DH	Workshop on Artificial Intelligence for Digital Humanities	old books, archives and museums with the help of AI
+roamad	ROAM	Workshop on Robust, Out-of-Distribution and Multi-Modal Models for Autonomous Driving	cars that cope with what they never saw before
+wcoda	W-CODA	Workshop on Multimodal Perception and Comprehension of Corner Cases in Autonomous Driving	rare and strange cases on the road
+maasfm	MAAS	Workshop on Multi-Agent Autonomous Systems Meet Foundation Models: Challenges and Futures	cars and robots that see together
+efmws	EFM	Workshop on Efficient Deep Learning for Foundation Models	making very large neural networks smaller and faster
+human3dfm	HFM	Workshop on Foundation Models for 3D Humans	large models that understand and draw the human body
+expressive	Expressive Encounters	Workshop on Expressive Encounters: Co-Speech Gestures across Cultures in the Wild	gestures that go with speech in different cultures
+ddchallenge	DD Challenge	Workshop: Sometimes Less Is More, the Dataset Distillation Challenge	replacing a big set of pictures by a very small one
+syndata	SD4CV	Workshop on Synthetic Data for Computer Vision	artificial pictures for teaching computers to see
+mmagents	MMA	Multimodal Agents Workshop	agents that see, read and act
+focusfm	FOCUS	Workshop: Foundation Models Creators Meet Users	bringing together those who make large models and those who use them
+twyn	TWYN	Trust What You Learn: Workshop on Trustworthiness in Computer Vision	computer vision that can be trusted
+greenfomo	GreenFOMO	Workshop on Green Foundation Models	large models that use less energy
+mapfree	Map-Free	Workshop on Map-Free Visual Relocalization: Metric Pose Relative to a Single Image	finding where a phone is from just one other picture
+eyewear	ICVSE	Workshop Eyes of the Future: Integrating Computer Vision in Smart Eyewear	glasses with cameras inside

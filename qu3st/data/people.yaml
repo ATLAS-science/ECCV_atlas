@@ -1,0 +1,36 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrien-bartoli-dblpfixcage, dblp: "58/2064"}
+  - {id: name:alain-tremeau-dblpdjxbagh, dblp: "39/1067"}
+  - {id: name:amira-belhedi-dblpbbjxbgai, dblp: "119/1608"}
+  - {id: name:bjorn-e-ottersten-dblpefxcjad, dblp: "45/2903"}
+  - {id: name:bruno-mirbach-dblpbfxdidj, dblp: "15/3839"}
+  - {id: name:david-fofi-dblphexeddc, dblp: "74/4332"}
+  - {id: name:djamila-aouada-dblpcaxhihc, dblp: "20/7872"}
+  - {id: name:frederic-garcia-dblphixiief, dblp: "78/8845"}
+  - {id: name:guillem-palou-dblpafxjihh, dblp: "05/9877"}
+  - {id: name:hashim-kemal-abdella-dblpbbjxbfjb, dblp: "119/1591"}
+  - {id: name:hiroshi-kawasaki-dblpiexefhf, dblp: "84/4575"}
+  - {id: name:hitoshi-masuyama-dblpbbjxbgaf, dblp: "119/1605"}
+  - {id: name:kamel-hamrouni-dblpgixgaic, dblp: "68/6082"}
+  - {id: name:mohamad-motasem-nawaf-dblpbbjxbgcj, dblp: "119/1629"}
+  - {id: name:patrick-sayd-dblpgbxcjad, dblp: "61/2903"}
+  - {id: name:philippe-salembier-dblpsxphilippesalembier, dblp: "s/PhilippeSalembier"}
+  - {id: name:ralph-seulin-dblpbixfgfh, dblp: "18/5657"}
+  - {id: name:ryo-furukawa-dblpbcxbhidyb, dblp: "12/1783-1"}
+  - {id: name:ryusuke-sagawa-dblpffxjic, dblp: "55/982"}
+  - {id: name:souhaiel-khalfaoui-dblpbbjxbfhe, dblp: "119/1574"}
+  - {id: name:steve-bourgeois-dblpdexegcc, dblp: "34/4622"}
+  - {id: name:thomas-solignac-dblpbbjxbgdi, dblp: "119/1638"}
+  - {id: name:vincent-gay-bellile-dblpecxcchg, dblp: "42/2276"}
+  - {id: name:yohan-d-fougerolle-dblpjixgafc, dblp: "98/6052"}

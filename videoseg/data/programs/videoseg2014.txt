@@ -1,0 +1,8 @@
+# Video Segmentation 2014, held with ECCV 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16220-1 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+First International Workshop on Video Segmentation - Panel Discussion | Thomas Brox {Thomas Brox Dblpjhxefig}; Fabio Galasso {Fabio Galasso Dblpeixdijh}; Fuxin Li {Fuxin Li Dblpadxchid}; James Matthew Rehg {James M. Rehg Dblprxjmrehg}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+@session Organizers |
+@talk Organizing committee | Fabio Galasso {Fabio Galasso Dblpeixdijh} [organizer]; Thomas Brox {Thomas Brox Dblpjhxefig} [organizer]; Fuxin Li {Fuxin Li Dblpadxchid} [organizer]; James M. Rehg {James M. Rehg Dblprxjmrehg} [organizer]; Bernt Schiele {Bernt Schiele Dblpsxberntschiele} [organizer]

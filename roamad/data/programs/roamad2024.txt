@@ -1,0 +1,16 @@
+# ROAM 2024, held with ECCV 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-91767-7 (read 2026-12-23)
+# The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+# source: https://link.springer.com/book/10.1007/978-3-031-91569-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Conditional Unscented Autoencoders for Trajectory Prediction | Faris Janjos {Faris Janjos Dblpccexhjeb}; Marcel Hallgarten {Marcel Hallgarten Dblpdeaxdjch}; Anthony Knittel {Anthony Knittel Dblpdfxfagj}; Maxim Dolgov {Maxim Dolgov Dblpbccxdahc}; Andreas Zell {Andreas Zell Dblpafxebjc}; J. Marius Zöllner {J. Marius Zöllner Dblpjhxdefc}
+Uncertainty Estimation and Out-of-Distribution Detection for LiDAR Scene Semantic Segmentation | Hanieh Shojaei Miandashti {Hanieh Shojaei Miandashti Dblpdjgxddai}; Qianqian Zou {Qianqian Zou Dblpcabxijih}; Max Mehltretter {Max Mehltretter Dblpbggxfhhh}
+TrackLidFormer: A Transformer-Based Approach for Occluded Object Tracking | Leon Eisemann {Leon Eisemann Dblpdfcxahjd}; Kushal Narasimha {Kushal Narasimha Dblpeagxeieb}; Johannes Maucher {Johannes Maucher Dblpfcxfjia}
+Good Data Is All Imitation Learning Needs | Amir Samadi {Amir Samadi Dblpbgbxegib}; Konstantinos Koufos {Konstantinos Koufos Dblpgfxicaf}; Kurt Debattista {Kurt Debattista Dblpcjxfjee}; Mehrdad Dianati {Mehrdad Dianati Dblpfbxdfjg}
+What Matters in Autonomous Driving Anomaly Detection: A Weakly Supervised Horizon | Utkarsh Tiwari {Utkarsh Tiwari Dblpbecxeegg}; Snehashis Majhi {Snehashis Majhi Dblpcgbxibbj}; Michal Balazia {Michal Balazia Dblpjfxbbecf}; François Brémond {François Brémond Dblpjaxgebi}
+High Dynamic Range Modulo Imaging for Robust Object Detection in Autonomous Driving | Kebin Contreras {Kebin Contreras Dblpeafxdbje}; Brayan Monroy {Brayan Monroy Dblpdagxjffj}; Jorge Bacca {Jorge Bacca Dblpbcbxedhc}
+RLNet: Adaptive Fusion of 4D Radar and Lidar for 3D Object Detection | Ruoyu Xu {Ruoyu Xu Dblpedxbagch}; Zhiyu Xiang {Zhiyu Xiang Dblpgdxbhfb}
+Improving Online Source-Free Domain Adaptation for Object Detection by Unsupervised Data Acquisition | Xiangyu Shi {Xiangyu Shi Dblpcafxigif}; Yanyuan Qiao {Yanyuan Qiao Dblpccixbdee}; Qi Wu {Qi Wu Dblpjgxdeegyb}; Lingqiao Liu {Lingqiao Liu Dblpefxhhhg}; Feras Dayoub {Feras Dayoub Dblpjixjhi}
+@session Organizers |
+@talk Organizing committee | Marcelo Contreras {Marcelo Contreras Dblpdgjxafib} [organizer]; Dunant Cusipuma {Dunant Cusipuma Dblpeabxjeee} [organizer]; David Ortega {David Ortega Dblpbhixebca} [organizer]; Victor Flores-Benites {Victor Flores-Benites Dblpdajxeeae} [organizer]; Arturo Deza {Arturo Deza Dblpbgaxigag} [organizer]

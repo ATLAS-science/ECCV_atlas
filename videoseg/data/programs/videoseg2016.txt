@@ -1,0 +1,13 @@
+# Video Segmentation 2016, held with ECCV 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-49409-8 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Improved Image Boundaries for Better Video Segmentation | Anna Khoreva {Anna Khoreva Dblpbfcxfaaf}; Rodrigo Benenson {Rodrigo Benenson Dblpijxcabb}; Fabio Galasso {Fabio Galasso Dblpeixdijh}; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+Point-Wise Mutual Information-Based Video Segmentation with High Temporal Consistency | Margret Keuper {Margret Keuper Dblpjfxhfij}; Thomas Brox {Thomas Brox Dblpjhxefig}
+Can Ground Truth Label Propagation from Video Help Semantic Segmentation? | Siva Karthik Mustikovela {Siva Karthik Mustikovela Dblpbiixgbhc}; Michael Ying Yang {Michael Ying Yang Dblpcexhghb}; Carsten Rother {Carsten Rother Dblprxcarstenrother}
+3D Point Cloud Video Segmentation Based on Interaction Analysis | Xiao Lin {Xiao Lin Dblpajxbciayd}; Josep R. Casas {Josep R. Casas Dblpdfxgejg}; Montse Pardàs {Montse Pardàs Dblpfbxfbbh}
+Deep Learning Based Fence Segmentation and Removal from an Image Using a Video Sequence | Sankaraganesh Jonna {Sankaraganesh Jonna Dblpbghxacie}; Krishna K. Nakka {Krishna K. Nakka Dblpbibxeeba}; Rajiv R. Sahay {Rajiv R. Sahay Dblpidxbjid}
+Clockwork Convnets for Video Semantic Segmentation | Evan Shelhamer {Evan Shelhamer Dblpbfaxgfeb}; Kate Rakelly {Kate Rakelly Dblpbhcxbdfd}; Judy Hoffman {Judy Hoffman Dblpefxbaddg}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+@session Organizers |
+@talk Organizing committee | Thomas Brox {Thomas Brox Dblpjhxefig} [organizer]; Katerina Fragkiadaki {Katerina Fragkiadaki Dblpcbxihia} [organizer]; Fabio Galasso {Fabio Galasso Dblpeixdijh} [organizer]; Fuxin Li {Fuxin Li Dblpadxchid} [organizer]; James M. Rehg {James M. Rehg Dblprxjmrehg} [organizer]; Bernt Schiele {Bernt Schiele Dblpsxberntschiele} [organizer]; Michael Ying Yang {Michael Ying Yang Dblpcexhghb} [organizer]

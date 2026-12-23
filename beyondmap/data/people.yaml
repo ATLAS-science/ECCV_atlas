@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aditya-rajguru-dblpcfgxfahb, dblp: "256/5071"}
+  - {id: name:amlan-kar-dblpbjaxhahd, dblp: "190/7073"}
+  - {id: name:byung-cheol-song-dblpggxfdba, dblp: "66/5310"}
+  - {id: name:chunhua-shen-dblpfgxbghd, dblp: "56/1673"}
+  - {id: name:david-hall-dblpidxbcdiyd, dblp: "83/1238-3"}
+  - {id: name:dimity-miller-dblpcahxhech, dblp: "207/7427"}
+  - {id: name:felippe-schmoeller-roza-dblpcicxcaca, dblp: "282/2020"}
+  - {id: name:feras-dayoub-dblpjixjhi, dblp: "98/978"}
+  - {id: name:gustavo-carneiro-dblpfdxdgaj, dblp: "53/3609"}
+  - {id: name:jaewoong-choi-dblpgdxbbeid, dblp: "63/11483"}
+  - {id: name:jesus-romero-dblphfxbbaei, dblp: "75/11048"}
+  - {id: name:jonah-philion-dblpcebxfbfi, dblp: "241/5158"}
+  - {id: name:karsten-roscher-dblpbedxjdaf, dblp: "143/9305"}
+  - {id: name:marco-manfredi-dblpaaxjigj, dblp: "00/9869"}
+  - {id: name:maximilian-henne-dblpcegxccif, dblp: "246/2285"}
+  - {id: name:niko-sunderhauf-dblpfbxehbb, dblp: "51/4711"}
+  - {id: name:nolan-gutierrez-dblpchbxhfjg, dblp: "271/7596"}
+  - {id: name:piero-fraternali-dblpfxpierofraternali, dblp: "f/PieroFraternali"}
+  - {id: name:rocio-nahime-torres-dblpcaaxihfb, dblp: "200/8751"}
+  - {id: name:sanja-fidler-dblpaixggah, dblp: "08/6607"}
+  - {id: name:seunghyun-lee-dblpcdxhheyb, dblp: "23/774-1"}
+  - {id: name:stephan-gunnemann-dblpedxdabb, dblp: "43/3011"}
+  - {id: name:sungwook-lee-dblpccxgbe, dblp: "22/614"}
+  - {id: name:william-j-beksi-dblpbfbxjdhi, dblp: "151/9378"}
+  - {id: name:yu-wang-dblpacxfiijygf, dblp: "02/5889-65"}
+  - {id: name:zongyao-lyu-dblpcicxbgje, dblp: "282/1694"}

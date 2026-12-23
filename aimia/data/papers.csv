@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Harmonization of Diffusion MRI Data Obtained with Multiple Head Coils Using Hybrid CNNs,Leon Weninger; Sandro Romanzetti; Julia Ebert; Kathrin Reetz; Dorit Merhof,,,aimia2022.txt
+1,2022,paper,CCRL: Contrastive Cell Representation Learning,Ramin Nakhli; Amirali Darbandsari; Hossein Farahani; Ali Bashashati,,,aimia2022.txt
+1,2022,paper,Automatic Grading of Cervical Biopsies by Combining Full and Self-supervision,Mélanie Lubrano; Tristan Lazard; Guillaume Balezo; Yaëlle Bellahsen-Harrar; Cécile Badoual; Sylvain Berlemont; Thomas Walter,,,aimia2022.txt
+1,2022,paper,When CNN Meet with ViT: Towards Semi-supervised Learning for Multi-class Medical Image Semantic Segmentation,Ziyang Wang; Tianze Li; Jian-Qing Zheng; Baoru Huang,,,aimia2022.txt
+1,2022,paper,Using Whole Slide Image Representations from Self-supervised Contrastive Learning for Melanoma Concordance Regression,Sean Grullon; Vaughn Spurrier; Jiayi Zhao; Corey Chivers; Yang Jiang; Kiran Motaparthi; Jason B. Lee; Michael J. Bonham; Julianna D. Ianni,,,aimia2022.txt
+1,2022,paper,Explainable Model for Localization of Spiculation in Lung Nodules,Mirtha Lucas; Miguel Lerma; Jacob Furst; Daniela Raicu,,,aimia2022.txt
+1,2022,paper,Self-supervised Pretraining for 2D Medical Image Segmentation,András Kalapos; Bálint Gyires-Tóth,,,aimia2022.txt
+1,2022,paper,CMC_v2: Towards More Accurate COVID-19 Detection with Discriminative Video Priors,Junlin Hou; Jilan Xu; Nan Zhang; Yi Wang; Yuejie Zhang; Xiaobo Zhang; Rui Feng,,,aimia2022.txt
+1,2022,paper,COVID Detection and Severity Prediction with 3D-ConvNeXt and Custom Pretrainings,Daniel Kienzle; Julian Lorenz; Robin Schön; Katja Ludwig; Rainer Lienhart,,,aimia2022.txt
+1,2022,paper,Two-Stage COVID19 Classification Using BERT Features,Weijun Tan; Qi Yao; Jingfeng Liu,,,aimia2022.txt
+1,2022,paper,PVT-COV19D: COVID-19 Detection Through Medical Image Classification Based on Pyramid Vision Transformer,Lilang Zheng; Jiaxuan Fang; Xiaorun Tang; Hanzhang Li; Jiaxin Fan; Tianyi Wang; Rui Zhou; Zhaoyan Yan,,,aimia2022.txt
+1,2022,paper,Boosting COVID-19 Severity Detection with Infection-Aware Contrastive Mixup Classification,Junlin Hou; Jilan Xu; Nan Zhang; Yuejie Zhang; Xiaobo Zhang; Rui Feng,,,aimia2022.txt
+1,2022,paper,Variability Matters: Evaluating Inter-Rater Variability in Histopathology for Robust Cell Detection,Cholmin Kang; Chunggi Lee; Heon Song; Minuk Ma; Sérgio Pereira,,,aimia2022.txt
+1,2022,paper,FUSION: Fully Unsupervised Test-Time Stain Adaptation via Fused Normalization Statistics,Nilanjan Chattopadhyay; Shiv Gehlot; Nitin Singhal,,,aimia2022.txt
+1,2022,paper,Relieving Pixel-Wise Labeling Effort for Pathology Image Segmentation with Self-training,Romain Mormont; Mehdi Testouri; Raphaël Marée; Pierre Geurts,,,aimia2022.txt
+1,2022,paper,CNR-IEMN-CD and CNR-IEMN-CSD Approaches for Covid-19 Detection and Covid-19 Severity Detection from 3D CT-scans,Fares Bougourzi; Cosimo Distante; Fadi Dornaika; Abdelmalik Taleb-Ahmed,,,aimia2022.txt
+1,2022,paper,Representation Learning with Information Theory to Detect COVID-19 and Its Severity,Abel Díaz Berenguer; Tanmoy Mukherjee; Yifei Da; Matías Nicolás Bossa; Maryna Kvasnytsia; Jef Vandemeulebroucke; Nikos Deligiannis; Hichem Sahli,,,aimia2022.txt
+1,2022,paper,Spatial-Slice Feature Learning Using Visual Transformer and Essential Slices Selection Module for COVID-19 Detection of CT Scans in the Wild,Chih-Chung Hsu; Chi-Han Tsai; Guan-Lin Chen; Sin-Di Ma; Shen-Chieh Tai,,,aimia2022.txt
+1,2022,paper,Multi-scale Attention-Based Multiple Instance Learning for Classification of Multi-gigapixel Histology Images,Made Satria Wibawa; Kwok-Wai Lo; Lawrence Young; Nasir M. Rajpoot,,,aimia2022.txt
+1,2022,paper,A Deep Wavelet Network for High-Resolution Microscopy Hyperspectral Image Reconstruction,Qian Wang; Zhao Chen,,,aimia2022.txt
+1,2022,paper,Using a 3D ResNet for Detecting the Presence and Severity of COVID-19 from CT Scans,Robert Turnbull,,,aimia2022.txt
+1,2022,paper,AI-MIA: COVID-19 Detection and Severity Analysis Through Medical Imaging,Dimitrios Kollias; Anastasios Arsenos; Stefanos D. Kollias,,,aimia2022.txt
+1,2022,paper,Medical Image Segmentation: A Review of Modern Architectures,Natalia Salpea; Paraskevi K. Tzouveli; Dimitrios Kollias,,,aimia2022.txt
+1,2022,paper,Medical Image Super Resolution by Preserving Interpretable and Disentangled Features,Dwarikanath Mahapatra; Behzad Bozorgtabar; Mauricio Reyes,,,aimia2022.txt
+1,2022,paper,Multi-label Attention Map Assisted Deep Feature Learning for Medical Image Classification,Dwarikanath Mahapatra; Mauricio Reyes,,,aimia2022.txt
+1,2022,paper,Unsupervised Domain Adaptation Using Feature Disentanglement and GCNs for Medical Image Classification,Dwarikanath Mahapatra; Steven Korevaar; Behzad Bozorgtabar; Ruwan B. Tennakoon,,,aimia2022.txt
+1,2022,session,Organizers,,,,aimia2022.txt
+1,2022,talk,Organizing committee,Jaime S. Cardoso (organizer); Stefanos Kollias (organizer); Sara P. Oliveira (organizer); Mattias Rantalainen (organizer); Jeroen van der Laak (organizer); Cameron Po-Hsuan Chen (organizer); Diana Felizardo (organizer); Ana Monteiro (organizer); Isabel M. Pinto (organizer); Pedro C. Neto (organizer); Xujiong Ye (organizer); Luc Bidaut (organizer); Francesco Rundo (organizer); Dimitrios Kollias (organizer); Giuseppe Banna (organizer),Organizers,,aimia2022.txt

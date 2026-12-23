@@ -1,0 +1,16 @@
+# AHB 2018, held with ECCV 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11015-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Action Anticipation by Predicting Future Dynamic Images | Cristian Rodriguez Opazo {Cristian Rodriguez Opazo Dblpcehxfjjj}; Basura Fernando {Basura Fernando Dblpabxjffi}; Hongdong Li {Hongdong Li Dblpfjxeifj}
+Predicting Action Tubes | Gurkirt Singh {Gurkirt Singh Dblpbffxddab}; Suman Saha {Suman Saha Dblpjgxijdyb}; Fabio Cuzzolin {Fabio Cuzzolin Dblpgaxcjbj}
+Forecasting Hands and Objects in Future Frames | Chenyou Fan {Chenyou Fan Dblpbiaxfhhj}; Jangwon Lee {Jangwon Lee Dblpfcxejbfyc}; Michael S. Ryoo {Michael S. Ryoo Dblprxmichaelsryoo}
+RED: A Simple but Effective Baseline Predictor for the TrajNet Benchmark | Stefan Becker {Stefan Becker Dblpgcxhajb}; Ronny Hug {Ronny Hug Dblpbggxfaec}; Wolfgang Hübner {Wolfgang Hübner Dblpjhxcggiyb}; Michael Arens {Michael Arens Dblpgjxfdjb}
+Joint Future Semantic and Instance Segmentation Prediction | Camille Couprie {Camille Couprie Dblpgjxigfi}; Pauline Luc {Pauline Luc Dblpbjaxhcfg}; Jakob Verbeek {Jakob Verbeek Dblpvxjakobjverbeek}
+Context Graph Based Video Frame Prediction Using Locally Guided Objective | Prateep Bhattacharjee {Prateep Bhattacharjee Dblpcajxbgea}; Sukhendu Das {Sukhendu Das Dblpjgxbcei}
+Convolutional Neural Network for Trajectory Prediction | Nishant Nikhil {Nishant Nikhil Dblpbiixgbej}; Brendan Tran Morris {Brendan Tran Morris Dblpcbxegeb}
+Action Alignment from Gaze Cues in Human-Human and Human-Robot Interaction | Nuno Ferreira Duarte {Nuno Ferreira Duarte Dblpcddxjjha}; Mirko Rakovic {Mirko Rakovic Dblpcgxhdhj}; Jorge S. Marques {Jorge S. Marques Dblpbixdide}; José Santos-Victor {José Santos-Victor Dblpbbxbcgf}
+Group LSTM: Group Trajectory Prediction in Crowded Scenarios | Niccolò Bisagno {Niccolò Bisagno Dblpcahxgcfb}; Bo Zhang {Bo Zhang Dblpdgxccfjyef}; Nicola Conci {Nicola Conci Dblpdcxdgfc}
+@session Organizers |
+@talk Organizing committee | Juergen Gall {Juergen Gall Dblpbdxgjca} [organizer]; Jan van Gemert {Jan van Gemert Dblpcfxdbfd} [organizer]; Kris Kitani {Kris Kitani Dblpecxbgd} [organizer]

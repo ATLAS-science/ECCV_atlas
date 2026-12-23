@@ -1,0 +1,22 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:a-aydin-alatan-dblpaixegdj,A. Aydin Alatan,,1,0,0,0,0,0,0,2020,2020,2020,2,1,high,one spelling of the name
+name:chiu-man-ho-dblpccixidgd,Chiu Man Ho,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:ganesh-ramakrishnan-dblprxganeshramakrishnan,Ganesh Ramakrishnan,,1,0,0,0,0,0,0,2020,2020,2020,4,0,high,one spelling of the name
+name:jenhao-hsiao-dblpbidxaaja,Jenhao Hsiao,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:jiawei-chen-dblpadxbdja,Jiawei Chen,,1,0,0,0,0,0,0,2020,2020,2020,2,2,high,one spelling of the name
+name:m-esat-kalfaoglu-dblpcehxihji,M. Esat Kalfaoglu,,1,0,0,0,0,0,0,2020,2020,2020,2,1,high,one spelling of the name
+name:mohit-agrawal-dblpbfbxaajh,Mohit Agrawal,,1,0,0,0,0,0,0,2020,2020,2020,4,0,high,one spelling of the name
+name:rishabh-k-iyer-dblpdhxbafee,Rishabh K. Iyer,,1,0,0,0,0,0,0,2020,2020,2020,4,0,high,one spelling of the name
+name:saiteja-nalla-dblpciexcfgi,Saiteja Nalla,,1,0,0,0,0,0,0,2020,2020,2020,4,0,high,one spelling of the name
+name:sinan-kalkan-dblpgcxchbe,Sinan Kalkan,,1,0,0,0,0,0,0,2020,2020,2020,2,1,high,one spelling of the name
+name:vishal-kaushal-dblpbhbxdfgi,Vishal Kaushal,,1,0,0,0,0,0,0,2020,2020,2020,4,0,high,one spelling of the name
+name:byoung-tak-zhang-dblpajxfgic,Byoung-Tak Zhang,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:chang-d-yoo-dblpdbxhibj,Chang D. Yoo,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:gunhee-kim-dblpefxbbf,Gunhee Kim,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:kyoung-woon-on-dblpbhfxaihd,Kyoung-Woon On,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:leonid-sigal-dblpajxejjb,Leonid Sigal,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:marcello-pelillo-dblpecxbhef,Marcello Pelillo,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:minsu-lee-dblpccbxhiadyb,Minsu Lee,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:seongho-choi-dblpcadxjaea,Seongho Choi,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:vicente-ordonez-dblphexhfie,Vicente Ordonez,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yu-jung-heo-dblpcbfxdgca,Yu-Jung Heo,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

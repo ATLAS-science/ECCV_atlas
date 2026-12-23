@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,paper,"CUMULI, PANORAMA, and VANGUARD Project Overview",Roger Mohr; R. Buschmann; Lutz Falkenhagen; Luc Van Gool; Reinhard Koch,,,smile1998.txt
+1,1998,paper,Dualizing Scene Reconstruction Algorithms,Richard I. Hartley; Gilles Debunne,,,smile1998.txt
+1,1998,paper,Geometry of Multiple Affine Views,Long Quan; Yuichi Ohta; Roger Mohr,,,smile1998.txt
+1,1998,paper,Tensor Embedding of the Fundamental Matrix,Shai Avidan; Amnon Shashua,,,smile1998.txt
+1,1998,paper,Optimal Estimation of Matching Constraints,Bill Triggs,,,smile1998.txt
+1,1998,paper,Matching and Reconstruction from Widely Separated Views,Philip Pritchett; Andrew Zisserman,,,smile1998.txt
+1,1998,paper,Improving Block-Based Disparity Estimation by Considering the Non-uniform Distribution of the Estimation Error,Lutz Falkenhagen; Thomas Wedi,,,smile1998.txt
+1,1998,paper,Beyond the Epipolar Constraint: Integrating 3D Motion and Structure Estimation,Tomás Brodský; Cornelia Fermüller; Yiannis Aloimonos,,,smile1998.txt
+1,1998,paper,Multi-Camera Acquisitions for High-Accuracy 3D Reconstruction,Federico Pedersini; Augusto Sarti; Stefano Tubaro,,,smile1998.txt
+1,1998,paper,Metric 3D Surface Reconstruction from Uncalibrated Image Sequences,Marc Pollefeys; Reinhard Koch; Maarten Vergauwen; Luc Van Gool,,,smile1998.txt
+1,1998,paper,Automatic 3D Model Construction for Turn-Table Sequences,Andrew W. Fitzgibbon; Geoffrey Cross; Andrew Zisserman,,,smile1998.txt
+1,1998,paper,Geometrically Constrained Structure from Motion: Points on Planes,Richard Szeliski; Philip H. S. Torr,,,smile1998.txt
+1,1998,paper,Euclidean and Affine Structure/Motion for Uncalibrated Cameras from Affine Shape and Subsidiary Information,Gunnar Sparr,,,smile1998.txt
+1,1998,paper,From Ordinal to Euclidean Reconstruction with Partial Scene Calibration,Daphna Weinshall; P. Anandan; Michal Irani,,,smile1998.txt
+1,1998,paper,Imposing Euclidean Constraints During Self-Calibration Processes,Didier Bondyfalat; Sylvain Bougnoux,,,smile1998.txt
+1,1998,paper,Interactive 3D Modeling from Multiple Images Using Scene Regularities,Heung-Yeung Shum; Richard Szeliski; Simon Baker; Mei Han; P. Anandan,,,smile1998.txt
+1,1998,paper,Integration of Multiple Range Maps through Consistency Processing,Philippe Robert; Damien Minaud,,,smile1998.txt
+1,1998,paper,Fitting Geometrical Deformable Models to Registered Range Images,Stefan Großkopf; Peter Johannes Neugebauer,,,smile1998.txt
+1,1998,paper,The Use of Reality Models in Augmented Reality Applications,Gudrun Klinker; Didier Stricker; Dirk Reiners,,,smile1998.txt
+1,1998,paper,Applying Augmented Reality Techniques in the Field of Interactive Collaborative Design,Hagen Schumann; Silviu Burtescu; Frank Siering,,,smile1998.txt
+1,1998,paper,A Guided Tour Through Multiview Relations,Theo Moons,,,smile1998.txt
+1,1998,session,Organizers,,,,smile1998.txt
+1,1998,talk,Organizing committee,Reinhard Koch (organizer); Luc Van Gool (organizer),Organizers,,smile1998.txt
+2,2000,paper,"Pursuing Reality with Image-Based Modeling, Rendering, and Lighting",Paul E. Debevec,,,smile2000.txt
+2,2000,paper,Frame Decimation for Structure and Motion,David Nistér,,,smile2000.txt
+2,2000,paper,Stabilizing Image Mosaicing by Model Selection,Yasushi Kanazawa; Ken-ichi Kanatani,,,smile2000.txt
+2,2000,paper,On Computing Metric Upgrades of Projective Reconstructions Under the Rectangular Pixel Assumption,Jean Ponce,,,smile2000.txt
+2,2000,paper,A Progressive Scheme for Stereo Matching,Zhengyou Zhang; Ying Shan,,,smile2000.txt
+2,2000,paper,Panel Session on Computations and Algorithms,Bill Triggs; David Nistér; Ken-ichi Kanatani; Jean Ponce; Zhengyou Zhang,,,smile2000.txt
+2,2000,paper,Rendering with Non-uniform Approximate Concentric Mosaics,Jinxiang Chai; Sing Bing Kang; Heung-Yeung Shum,,,smile2000.txt
+2,2000,paper,Volumetric Warping for Voxel Coloring on an Infinite Domain,Gregory G. Slabaugh; Thomas Malzbender; W. Bruce Culbertson,,,smile2000.txt
+2,2000,paper,A Compact Model for Viewpoint Dependent Texture Synthesis,Alexey Zalesny; Luc Van Gool,,,smile2000.txt
+2,2000,paper,Augmented Reality Using Uncalibrated Video Sequences,Kurt Cornelis; Marc Pollefeys; Maarten Vergauwen; Luc Van Gool,,,smile2000.txt
+2,2000,paper,Panel Session on Visual Scene Representation,Marc Pollefeys; Sing Bing Kang; Gregory G. Slabaugh; Kurt Cornelis; Paul E. Debevec,,,smile2000.txt
+2,2000,paper,Geometry and Texture from Thousands of Images,John Phillip Mellor,,,smile2000.txt
+2,2000,paper,VideoPlus: A Method for Capturing the Structure and Appearance of Immersive Environments,Camillo J. Taylor,,,smile2000.txt
+2,2000,paper,Eyes from Eyes,Patrick Baker; Robert Pless; Cornelia Fermüller; Yiannis Aloimonos,,,smile2000.txt
+2,2000,paper,Sequential Localisation and Map-Building in Computer Vision and Robotics,Andrew J. Davison; Nobuyuki Kita,,,smile2000.txt
+2,2000,paper,Panel Session on Extended Environments,Tomás Pajdla; J. P. Mellor; Camillo J. Taylor; Tomás Brodský; Andrew J. Davison,,,smile2000.txt
+2,2000,session,Organizers,,,,smile2000.txt
+2,2000,talk,Organizing committee,Marc Pollefeys (organizer); Luc Van Gool (organizer); Andrew Zisserman (organizer); Andrew W. Fitzgibbon (organizer),Organizers,,smile2000.txt

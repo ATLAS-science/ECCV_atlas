@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Lessons from the Primate Visual System,Guy A. Orban,,,bcvi2012.txt
+1,2012,paper,Neural Mechanisms for Form and Motion Detection and Integration: Biology Meets Machine Vision,Heiko Neumann; Florian Raudies,,,bcvi2012.txt
+1,2012,paper,"Neural Fields Models of Visual Areas: Principles, Successes, and Caveats",Olivier D. Faugeras,,,bcvi2012.txt
+1,2012,paper,Visual Cortex as a General-Purpose Information-Processing Device,James A. Bednar,,,bcvi2012.txt
+1,2012,paper,Reading Out the Synaptic Echoes of Low-Level Perception in V1,Yves Frégnac,,,bcvi2012.txt
+1,2012,paper,Learning Invariant Feature Hierarchies,Yann LeCun,,,bcvi2012.txt
+1,2012,paper,Fun with Asynchronous Vision Sensors and Processing,Tobi Delbruck,,,bcvi2012.txt
+1,2012,paper,Spike-Based Image Processing: Can We Reproduce Biological Vision in Hardware?,Simon J. Thorpe,,,bcvi2012.txt
+1,2012,session,Organizers,,,,bcvi2012.txt
+1,2012,talk,Organizing committee,Olivier D. Faugeras (organizer); Pierre Kornprobst (organizer),Organizers,,bcvi2012.txt

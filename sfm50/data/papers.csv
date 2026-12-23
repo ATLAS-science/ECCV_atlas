@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Are Minimal Radial Distortion Solvers Necessary for Relative Pose Estimation?,Charalambos Tzamos; Viktor Kocur; Yaqing Ding; Torsten Sattler; Zuzana Kukelova,,,sfm502024.txt
+1,2024,paper,What's Wrong with the Absolute Trajectory Error?,Seong Hun Lee; Javier Civera,,,sfm502024.txt
+1,2024,paper,MPVO: Motion-Prior Based Visual Odometry for PointGoal Navigation,Sayan Paul; Ruddra Dev Roychoudhury; Brojeshwar Bhowmick,,,sfm502024.txt
+1,2024,paper,KRONC: Keypoint-Based Robust Camera Optimization for 3D Car Reconstruction,Davide Di Nucci; Alessandro Simoni; Matteo Tomei; Luca Ciuffreda; Roberto Vezzani; Rita Cucchiara,,,sfm502024.txt
+1,2024,paper,LVG-SfM: Learning-Based View-Graph Generation for Robust on-the-Fly SfM,Wentian Gan; Yifei Yu; Giulio Perda; Luca Morelli; Rui Xia; Zongqian Zhan; Xin Wang; Fabio Remondino,,,sfm502024.txt
+1,2024,session,Organizers,,,,sfm502024.txt
+1,2024,talk,Organizing committee,Federica Arrigoni (organizer); Javier Civera (organizer); Andrea Fusiello (organizer); Luca Morelli (organizer); Francesco Nex (organizer); Rongjun Qin (organizer); Fabio Remondino (organizer),Organizers,,sfm502024.txt

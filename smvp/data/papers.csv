@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Towards Complete Free-Form Reconstruction of Complex 3D Scenes from an Unordered Set of Uncalibrated Images,Hugo Cornelius; Radim Sára; Daniel Martinec; Tomás Pajdla; Ondrej Chum; Jiri Matas,,,smvp2004.txt
+1,2004,paper,Geometric Structure of Degeneracy for Multi-body Motion Segmentation,Yasuyuki Sugaya; Ken-ichi Kanatani,,,smvp2004.txt
+1,2004,paper,Virtual Visual Hulls: Example-Based 3D Shape Inference from Silhouettes,Kristen Grauman; Gregory Shakhnarovich; Trevor Darrell,,,smvp2004.txt
+1,2004,paper,Unbiased Errors-In-Variables Estimation Using Generalized Eigensystem Analysis,Matthias Mühlich; Rudolf Mester,,,smvp2004.txt
+1,2004,paper,Probabilistic Tracking of the Soccer Ball,Kyuhyoung Choi; Yongduek Seo,,,smvp2004.txt
+1,2004,paper,Multi-model Component-Based Tracking Using Robust Information Fusion,Bogdan Georgescu; Dorin Comaniciu; Tony X. Han; Xiang Sean Zhou,,,smvp2004.txt
+1,2004,paper,A Probabilistic Approach to Large Displacement Optical Flow and Occlusion Detection,Christoph Strecha; Rik Fransens; Luc Van Gool,,,smvp2004.txt
+1,2004,paper,Mean-Shift Blob Tracking with Kernel-Color Distribution Estimate and Adaptive Model Update Criterion,Ningsong Peng; Jie Yang,,,smvp2004.txt
+1,2004,paper,Combining Simple Models to Approximate Complex Dynamics,Leonid Taycher; John W. Fisher III; Trevor Darrell,,,smvp2004.txt
+1,2004,paper,Online Adaptive Gaussian Mixture Learning for Video Applications,Dar-Shyang Lee,,,smvp2004.txt
+1,2004,paper,Novelty Detection in Image Sequences with Dynamic Background,Fredrik Kahl; Richard I. Hartley; Volker Hilsenstein,,,smvp2004.txt
+1,2004,paper,A Framework for Foreground Detection in Complex Environments,Junxian Wang; How-Lung Eng; Alvin Harvey Kam; Wei-Yun Yau,,,smvp2004.txt
+1,2004,paper,A Background Maintenance Model in the Spatial-Range Domain,Daniel Kottow; Mario Köppen; Javier Ruiz-del-Solar,,,smvp2004.txt
+1,2004,paper,A New Robust Technique for Stabilizing Brightness Fluctuations in Image Sequences,François Pitié; Rozenn Dahyot; Francis Kelly; Anil C. Kokaram,,,smvp2004.txt
+1,2004,paper,Factorization of Natural 4×4 Patch Distributions,Kostadin Koroutchev; José R. Dorronsoro,,,smvp2004.txt
+1,2004,paper,Parametric and Non-parametric Methods for Linear Extraction,Benedicte Bascle; Xiang Gao; Visvanathan Ramesh,,,smvp2004.txt
+1,2004,paper,Crowd Segmentation Through Emergent Labeling,Peter H. Tu; Jens Rittscher,,,smvp2004.txt
+1,2004,session,Organizers,,,,smvp2004.txt
+1,2004,talk,Organizing committee,Dorin Comaniciu (organizer); Ken-ichi Kanatani (organizer); Rudolf Mester (organizer); David Suter (organizer),Organizers,,smvp2004.txt

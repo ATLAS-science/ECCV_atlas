@@ -1,0 +1,8 @@
+# CMHRI 2022, held with ECCV 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25069-9 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Distinctive Image Captioning via CLIP Guided Group Optimization | Youyuan Zhang {Youyuan Zhang Dblpcbgxdfdf}; Jiuniu Wang {Jiuniu Wang Dblpccexfecj}; Hao Wu {Hao Wu Dblphcxecfa}; Wenjia Xu {Wenjia Xu Dblpdexjegh}
+@session Organizers |
+@talk Organizing committee | Fengda Zhu {Fengda Zhu Dblpcdjxeifd} [organizer]; Yi Zhu {Yi Zhu Dblpghxejhcye} [organizer]; Xiaodan Liang {Xiaodan Liang Dblpbdgxajaa} [organizer]; Liwei Wang {Liwei Wang Dblpehxbhji} [organizer]; Xiaojun Chang {Xiaojun Chang Dblpbbgxiebc} [organizer]; Nicu Sebe {Nicu Sebe Dblpcaxdfbj} [organizer]

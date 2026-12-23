@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,2D Motion Description and Contextual Motion Analysis: Issues and New Models,Patrick Bouthemy,,,scvma2004.txt
+1,2004,paper,Structure from Periodic Motion,Serge J. Belongie; Josh Wills,,,scvma2004.txt
+1,2004,paper,3D SSD Tracking from Uncalibrated Video,Dana Cobzas; Martin Jägersand,,,scvma2004.txt
+1,2004,paper,Comparison of Edge-Driven Algorithms for Model-Based Motion Estimation,Hendrik Dahlkamp; Artur Ottlik; Hans-Hellmut Nagel,,,scvma2004.txt
+1,2004,paper,On the Relationship Between Image and Motion Segmentation,Adrian Barbu; Song Chun Zhu,,,scvma2004.txt
+1,2004,paper,Motion Detection Using Wavelet Analysis and Hierarchical Markov Models,Cédric Demonceaux; Djemâa Kachi-Akkouche,,,scvma2004.txt
+1,2004,paper,Segregation of Moving Objects Using Elastic Matching,Vishal Jain; Benjamin B. Kimia; Joseph L. Mundy,,,scvma2004.txt
+1,2004,paper,Local Descriptors for Spatio-temporal Recognition,Ivan Laptev; Tony Lindeberg,,,scvma2004.txt
+1,2004,paper,A Generative Model of Dense Optical Flow in Layers,Anitha Kannan; Brendan J. Frey; Nebojsa Jojic,,,scvma2004.txt
+1,2004,paper,Analysis and Interpretation of Multiple Motions Through Surface Saliency,Mircea Nicolescu; Changki Min; Gérard G. Medioni,,,scvma2004.txt
+1,2004,paper,Dense Optic Flow with a Bayesian Occlusion Model,Kevin Köser; Christian Perwass; Gerald Sommer,,,scvma2004.txt
+1,2004,session,Organizers,,,,scvma2004.txt
+1,2004,talk,Organizing committee,W. James MacLean (organizer),Organizers,,scvma2004.txt

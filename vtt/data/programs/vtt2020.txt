@@ -1,0 +1,10 @@
+# VTT 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-68238-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+GCF-Net: Gated Clip Fusion Network for Video Action Recognition | Jenhao Hsiao {Jenhao Hsiao Dblpbidxaaja}; Jiawei Chen {Jiawei Chen Dblpadxbdja}; Chiu Man Ho {Chiu Man Ho Dblpccixidgd}
+Watch Hours in Minutes: Summarizing Videos with User Intent | Saiteja Nalla {Saiteja Nalla Dblpciexcfgi}; Mohit Agrawal {Mohit Agrawal Dblpbfbxaajh}; Vishal Kaushal {Vishal Kaushal Dblpbhbxdfgi}; Ganesh Ramakrishnan {Ganesh Ramakrishnan Dblprxganeshramakrishnan}; Rishabh K. Iyer {Rishabh K. Iyer Dblpdhxbafee}
+Late Temporal Modeling in 3D CNN Architectures with BERT for Action Recognition | M. Esat Kalfaoglu {M. Esat Kalfaoglu Dblpcehxihji}; Sinan Kalkan {Sinan Kalkan Dblpgcxchbe}; A. Aydin Alatan {A. Aydin Alatan Dblpaixegdj}
+@session Organizers |
+@talk Organizing committee | Yu-Jung Heo {Yu-Jung Heo Dblpcbfxdgca} [organizer]; Seongho Choi {Seongho Choi Dblpcadxjaea} [organizer]; Kyoung-Woon On {Kyoung-Woon On Dblpbhfxaihd} [organizer]; Minsu Lee {Minsu Lee Dblpccbxhiadyb} [organizer]; Vicente Ordonez {Vicente Ordonez Dblphexhfie} [organizer]; Leonid Sigal {Leonid Sigal Dblpajxejjb} [organizer]; Chang D. Yoo {Chang D. Yoo Dblpdbxhibj} [organizer]; Gunhee Kim {Gunhee Kim Dblpefxbbf} [organizer]; Marcello Pelillo {Marcello Pelillo Dblpecxbhef} [organizer]; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic} [organizer]

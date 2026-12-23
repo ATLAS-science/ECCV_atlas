@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Practical Dataset Distillation Based on Deep Support Vectors,Hyunho Lee; Junhoo Lee; Nojun Kwak,,,ddchallenge2024.txt
+1,2024,paper,Leveraging FINCH and K-means for Enhanced Cluster-Based Instance Selection,Panagiota Zotou; Konstantinos Bacharidis; Antonis A. Argyros,,,ddchallenge2024.txt
+1,2024,paper,GSTAM: Efficient Graph Distillation with Structural Attention-Matching,Arash Rasti-Meymandi; Ahmad Sajedi; Zhaopan Xu; Konstantinos N. Plataniotis,,,ddchallenge2024.txt
+1,2024,paper,DiM: Distilling Dataset into Generative Model,Kai Wang; Jianyang Gu; Hansong Zhang; Daquan Zhou; Zheng Zhu; Wei Jiang; Yang You,,,ddchallenge2024.txt
+1,2024,paper,Generative Dataset Distillation Using Min-Max Diffusion Model,Junqiao Fan; Yunjiao Zhou; Min Chang Jordan Ren; Jianfei Yang,,,ddchallenge2024.txt
+1,2024,paper,Data-Efficient Generation for Dataset Distillation,Zhe Li; Weitong Zhang; Sarah Cechnicka; Bernhard Kainz,,,ddchallenge2024.txt
+1,2024,paper,Generative Dataset Distillation Based on Diffusion Model,Duo Su; Junjie Hou; Guang Li; Ren Togo; Rui Song; Takahiro Ogawa; Miki Haseyama,,,ddchallenge2024.txt
+1,2024,paper,Optimizing Dataset Distillation Using DATM: Adjusting Learning Rate and Upper Bound,Minjun Kim; Junhee Cho; Junseok Kwon,,,ddchallenge2024.txt
+1,2024,paper,Well Begun is Half Done: The Importance of Initialization in Dataset Distillation,Yiran Guan; Zhu Chen; Xingkui Zhu; Dingkang Liang; Yuliang Liu; Xiang Bai,,,ddchallenge2024.txt
+1,2024,paper,Enhancing Dataset Distillation via Label Inconsistency Elimination and Learning Pattern Refinement,Chuhao Zhou; Chenxi Jiang; Yi Xie; Haozhi Cao; Jianfei Yang,,,ddchallenge2024.txt
+1,2024,session,Organizers,,,,ddchallenge2024.txt
+1,2024,talk,Organizing committee,Kai Wang (organizer); Ahmad Sajedi (organizer); George Cazenavette (organizer); Ziyao Guo (organizer); Samir Khaki (organizer); Yuchen Zhang (organizer); Tongzhou Wang (organizer); Bo Zhao (organizer); Konstantinos N. Plataniotis (organizer); Yang You (organizer); Xiaoxiao Li (organizer); Wei Jin (organizer); Song Liang (organizer); Zhiwei Deng (organizer); Lingjuan Lv (organizer); Laura Sevilla-Lara (organizer); Tianle Zhang (organizer); Yanqing Liu (organizer); Yukun Zhou (organizer); Jiawei Liu (organizer); Junhao Zhang (organizer); Songhua Liu (organizer); Dai Liu (organizer),Organizers,,ddchallenge2024.txt

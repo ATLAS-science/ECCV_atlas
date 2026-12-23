@@ -1,0 +1,10 @@
+# ISM 2022, held with ECCV 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25075-0 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Detecting Driver Drowsiness as an Anomaly Using LSTM Autoencoders | Gülin Tüfekci {Gülin Tüfekci Dblpdcixefeg}; Alper Kayabasi {Alper Kayabasi Dblpdcixfbfc}; Erdem Akagündüz {Erdem Akagündüz Dblpcgxfacf}; Ilkay Ulusoy {Ilkay Ulusoy Dblpgexegif}
+Semi-automatic Pipeline for Large-Scale Dataset Annotation Task: A DMD Application | Teun Urselmann {Teun Urselmann Dblpdeaxfcic}; Paola Natalia Cañas {Paola Natalia Cañas Dblpdcaxefef}; Juan Diego Ortega {Juan Diego Ortega Dblpbdgxihgh}; Marcos Nieto {Marcos Nieto Dblpjixefba}
+Personalization of AI Models Based on Federated Learning for Driver Stress Monitoring | Houda Rafi {Houda Rafi Dblpdeaxfece}; Yannick Benezeth {Yannick Benezeth Dblpcdxedh}; Philippe Reynaud {Philippe Reynaud Dblpdeaxfedc}; Emmanuel Arnoux {Emmanuel Arnoux Dblpdeaxffdf}; Fan Yang {Fan Yang Dblpcjxdaibybj}; Cédric Demonceaux {Cédric Demonceaux Dblpfixbbg}
+@session Organizers |
+@talk Organizing committee | Jaime S. Cardoso {Jaime S. Cardoso Dblpgfxfcdg} [organizer]; Pedro M. Carvalho {Pedro M. Carvalho Dblpbecxiaej} [organizer]; João Ribeiro Pinto {João Ribeiro Pinto Dblpcbaxbbbb} [organizer]; Paula Viana {Paula Viana Dblpddxfaga} [organizer]; Christer Ahlström {Christer Ahlström Dblpbbfxibeh} [organizer]; Carolina Pinto {Carolina Pinto Dblpcigxeeda} [organizer]

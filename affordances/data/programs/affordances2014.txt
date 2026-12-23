@@ -1,0 +1,16 @@
+# Affordances 2014, held with ECCV 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16181-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Affordances in Video Surveillance | Agheleh Yaghoobi {Agheleh Yaghoobi Dblpbgaxdhaa}; Hamed Rezazadegan Tavakoli {Hamed Rezazadegan Tavakoli Dblphgxiagg}; Juha Röning {Juha Röning Dblprxjuharoning}
+Affordance-Based Object Recognition Using Interactions Obtained from a Utility Maximization Principle | Tobias Kluth {Tobias Kluth Dblphhxbahfc}; David Nakath {David Nakath Dblpbcixachd}; Thomas Reineking {Thomas Reineking Dblpdcxgdef}; Christoph Zetzsche {Christoph Zetzsche Dblpcexchde}; Kerstin Schill {Kerstin Schill Dblpabxcife}
+Detecting Fine-Grained Affordances with an Anthropomorphic Agent Model | Viktor Seib {Viktor Seib Dblpbbxjdfj}; Nicolai Wojke {Nicolai Wojke Dblpbbhxcbdf}; Malte Knauf {Malte Knauf Dblpbcjxjfcb}; Dietrich Paulus {Dietrich Paulus Dblppxdietrichpaulus}
+A Bio-Inspired Robot with Visual Perception of Affordances | Oscar Chang {Oscar Chang Dblpefxjie}
+Integrating Object Affordances with Artificial Visual Attention | Jan Tünnermann {Jan Tünnermann Dblpeexheaa}; Christian Born {Christian Born Dblpbdcxcbge}; Bärbel Mertsching {Bärbel Mertsching Dblpihxfaji}
+Modelling Primate Control of Grasping for Robotics Applications | Ashley Kleinhans {Ashley Kleinhans Dblpbffxgfji}; Serge Thill {Serge Thill Dblphfxiffg}; Benjamin Rosman {Benjamin Rosman Dblpefxefjb}; Renaud Detry {Renaud Detry Dblpdbxfjhh}; Bryan P. Tripp {Bryan P. Tripp Dblpfcxihgd}
+OBEliSK: Novel Knowledgebase of Object Features and Exchange Strategies | David Cabañeros Blanco {David Cabañeros Blanco Dblpbgaxdfjf}; Ana Belén Rodríguez Arias {Ana Belén Rodríguez Arias Dblpbgaxdheb}; Víctor Fernández-Carbajales Canete {Víctor Fernández-Carbajales Canete Dblpbbjxific}; Joaquín Canseco Suárez {Joaquín Canseco Suárez Dblpbgaxdgfh}
+How Industrial Robots Benefit from Affordances | Kai Zhou {Kai Zhou Dblpicxbfbc}; Martijn N. Rooker {Martijn N. Rooker Dblpbgxhbe}; Sharath Chandra Akkaladevi {Sharath Chandra Akkaladevi Dblpbecxedda}; Gerald Fritz {Gerald Fritz Dblpibxgbbi}; Andreas Pichler {Andreas Pichler Dblpbcxcba}
+The Aspect Transition Graph: An Affordance-Based Model | Li Yang Ku {Li Yang Ku Dblpbgaxdgcg}; Shiraj Sen {Shiraj Sen Dblpefxfedb}; Erik G. Learned-Miller {Erik G. Learned-Miller Dblplxerikglearnedmiller}; Roderic A. Grupen {Roderic A. Grupen Dblpgxrodericagrupen}
+@session Organizers |
+@talk Organizing committee | Karthik Mahesh Varadarajan {Karthik Mahesh Varadarajan Dblpjaxjjih} [organizer]; Alireza Fathi {Alireza Fathi Dblphaxdiji} [organizer]; Jürgen Gall {Jürgen Gall Dblpbdxgjca} [organizer]; Markus Vincze {Markus Vincze Dblpcdxgafg} [organizer]

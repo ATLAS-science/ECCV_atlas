@@ -1,0 +1,13 @@
+# QU3ST 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33885-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Noise Modelling and Uncertainty Propagation for TOF Sensors | Amira Belhedi {Amira Belhedi Dblpbbjxbgai}; Adrien Bartoli {Adrien Bartoli Dblpfixcage}; Steve Bourgeois {Steve Bourgeois Dblpdexegcc}; Kamel Hamrouni {Kamel Hamrouni Dblpgixgaic}; Patrick Sayd {Patrick Sayd Dblpgbxcjad}; Vincent Gay-Bellile {Vincent Gay-Bellile Dblpecxcchg}
+Single Color One-Shot Scan Using Topology Information | Hiroshi Kawasaki {Hiroshi Kawasaki Dblpiexefhf}; Hitoshi Masuyama {Hitoshi Masuyama Dblpbbjxbgaf}; Ryusuke Sagawa {Ryusuke Sagawa Dblpffxjic}; Ryo Furukawa {Ryo Furukawa Dblpbcxbhidyb}
+View Planning Approach for Automatic 3D Digitization of Unknown Objects | Souhaiel Khalfaoui {Souhaiel Khalfaoui Dblpbbjxbfhe}; Ralph Seulin {Ralph Seulin Dblpbixfgfh}; Yohan D. Fougerolle {Yohan D. Fougerolle Dblpjixgafc}; David Fofi {David Fofi Dblphexeddc}
+Depth Enhancement by Fusion for Passive and Active Sensing | Frederic Garcia {Frederic Garcia Dblphixiief}; Djamila Aouada {Djamila Aouada Dblpcaxhihc}; Hashim Kemal Abdella {Hashim Kemal Abdella Dblpbbjxbfjb}; Thomas Solignac {Thomas Solignac Dblpbbjxbgdi}; Bruno Mirbach {Bruno Mirbach Dblpbfxdidj}; Björn E. Ottersten {Björn E. Ottersten Dblpefxcjad}
+2.1 Depth Estimation of Frames in Image Sequences Using Motion Occlusions | Guillem Palou {Guillem Palou Dblpafxjihh}; Philippe Salembier {Philippe Salembier Dblpsxphilippesalembier}
+Joint Spatio-temporal Depth Features Fusion Framework for 3D Structure Estimation in Urban Environment | Mohamad Motasem Nawaf {Mohamad Motasem Nawaf Dblpbbjxbgcj}; Alain Trémeau {Alain Trémeau Dblpdjxbagh}
+@session Organizers |
+@talk Organizing committee | David Fofi {David Fofi Dblphexeddc} [organizer]; Adrien Bartoli {Adrien Bartoli Dblpfixcage} [organizer]

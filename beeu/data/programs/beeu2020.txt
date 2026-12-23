@@ -1,0 +1,12 @@
+# BEEU 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Panel: Bodily Expressed Emotion Understanding Research: A Multidisciplinary Perspective | James Z. Wang {James Z. Wang Dblpwxjameszewang}; Norman I. Badler {Norman I. Badler Dblpbxnibadler}; Nadia Berthouze {Nadia Berthouze Dblpbxnadiabianchiberthouze}; Rick O. Gilmore {Rick O. Gilmore Dblpbcexacgg}; Kerri L. Johnson {Kerri L. Johnson Dblpcicxfgda}; Àgata Lapedriza {Àgata Lapedriza Dblpiaxciih}; Xin Lu {Xin Lu Dblpbbxbjfcyg}; Nikolaus F. Troje {Nikolaus F. Troje Dblpagxgbed}
+Emotion Understanding in Videos Through Body, Context, and Visual-Semantic Embedding Loss | Panagiotis Paraskevas Filntisis {Panagiotis Paraskevas Filntisis Dblpcbaxbjch}; Niki Efthymiou {Niki Efthymiou Dblpbgexjecc}; Gerasimos Potamianos {Gerasimos Potamianos Dblphixcfbg}; Petros Maragos {Petros Maragos Dblpccxeaad}
+Noisy Student Training Using Body Language Dataset Improves Facial Expression Recognition | Vikas Kumar {Vikas Kumar Dblpcbxbfih}; Shivansh Rao {Shivansh Rao Dblpccixiehh}; Li Yu {Li Yu Dblphaxfjbd}
+Emotion Embedded Pose Generation | Amogh Subbakrishna Adishesha {Amogh Subbakrishna Adishesha Dblpcicxgeec}; Tianxiang Zhao {Tianxiang Zhao Dblpcdcxffgbyb}
+Understanding Political Communication Styles in Televised Debates via Body Movements | Zhiqi Kang {Zhiqi Kang Dblpchhxfcje}; Christina Indudhara {Christina Indudhara Dblpcicxgagg}; Kaushik Mahorker {Kaushik Mahorker Dblpcicxfjbe}; Erik P. Bucy {Erik P. Bucy Dblpijxejia}; Jungseock Joo {Jungseock Joo Dblpbdfxejbf}
+@session Organizers |
+@talk Organizing committee | James Z. Wang {James Z. Wang Dblpwxjameszewang} [organizer]; Reginald B. Adams Jr. {Reginald B. Adams, Jr. Dblpacxicfj} [organizer]; Yelin Kim {Yelin Kim Dblpbdgxejcf} [organizer]

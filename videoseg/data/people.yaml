@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anna-khoreva-dblpbfcxfaaf, dblp: "152/5005"}
+  - {id: name:anna-rohrbach-dblpbfcxfbbe, dblp: "152/5114"}
+  - {id: name:bernt-schiele-dblpsxberntschiele, dblp: "s/BerntSchiele"}
+  - {id: name:carsten-rother-dblprxcarstenrother, dblp: "r/CarstenRother"}
+  - {id: name:evan-shelhamer-dblpbfaxgfeb, dblp: "150/6541"}
+  - {id: name:fabio-galasso-dblpeixdijh, dblp: "48/3897"}
+  - {id: name:fuxin-li-dblpadxchid, dblp: "03/2783"}
+  - {id: name:iasonas-kokkinos-dblpcbxejcc, dblp: "21/4922"}
+  - {id: name:james-m-rehg-dblprxjmrehg, dblp: "r/JMRehg"}
+  - {id: name:josep-r-casas-dblpdfxgejg, dblp: "35/6496"}
+  - {id: name:joseph-e-gonzalez-dblpgbxicgc, dblp: "61/8262"}
+  - {id: name:judy-hoffman-dblpefxbaddg, dblp: "45/10336"}
+  - {id: name:kate-rakelly-dblpbhcxbdfd, dblp: "172/1353"}
+  - {id: name:katerina-fragkiadaki-dblpcbxihia, dblp: "21/8780"}
+  - {id: name:krishna-k-nakka-dblpbibxeeba, dblp: "181/4410"}
+  - {id: name:margret-keuper-dblpjfxhfij, dblp: "95/7589"}
+  - {id: name:matthias-hein-dblpjhxbcbdyb, dblp: "97/1213-1"}
+  - {id: name:michael-ying-yang-dblpcexhghb, dblp: "24/7671"}
+  - {id: name:montse-pardas-dblpfbxfbbh, dblp: "51/5117"}
+  - {id: name:pablo-arbelaez-dblpebxgdj, dblp: "41/639"}
+  - {id: name:rajiv-r-sahay-dblpidxbjid, dblp: "83/1983"}
+  - {id: name:rodrigo-benenson-dblpijxcabb, dblp: "89/2011"}
+  - {id: name:samvit-jain-dblpcbhxcddg, dblp: "217/2336"}
+  - {id: name:sankaraganesh-jonna-dblpbghxacie, dblp: "167/0284"}
+  - {id: name:siva-karthik-mustikovela-dblpbiixgbhc, dblp: "188/6172"}
+  - {id: name:thomas-brox-dblpjhxefig, dblp: "97/4586"}
+  - {id: name:trevor-darrell-dblpdxtrevordarrell, dblp: "d/TrevorDarrell"}
+  - {id: name:xiao-lin-dblpajxbciayd, dblp: "09/1280-3"}

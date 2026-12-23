@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-hilton-dblpgdxde, dblp: "63/34"}
+  - {id: name:adrien-gaidon-dblpagxhfei, dblp: "06/7548"}
+  - {id: name:alan-l-yuille-dblpyxalanlyuille, dblp: "y/AlanLYuille"}
+  - {id: name:ales-leonardis-dblplxalesleonardis, dblp: "l/AlesLeonardis"}
+  - {id: name:andrew-gilbert-dblpgdxdcfh, dblp: "63/3257"}
+  - {id: name:antonio-m-lopez-dblpbbxgaah, dblp: "11/6007"}
+  - {id: name:aura-hernandez-sabate-dblpaaxddaa, dblp: "00/3300"}
+  - {id: name:bogdan-georgescu-dblpjbxbiia, dblp: "91/1880"}
+  - {id: name:christoffer-r-heckman-dblpbhaxifgi, dblp: "170/8568"}
+  - {id: name:david-c-hogg-dblphxdhogg, dblp: "h/DHogg"}
+  - {id: name:david-vazquez-dblpjexigfd, dblp: "94/8653"}
+  - {id: name:derek-r-magee-dblpibxefha, dblp: "81/4570"}
+  - {id: name:elena-sizikova-dblpbcdxgbad, dblp: "123/6103"}
+  - {id: name:eleonora-vig-dblpcdxieig, dblp: "23/8486"}
+  - {id: name:florent-perronnin-dblpfbxbfdh, dblp: "51/1537"}
+  - {id: name:gabe-sibley-dblpbbxgahj, dblp: "11/6079"}
+  - {id: name:german-ros-dblphixjegeyb, dblp: "78/9464-1"}
+  - {id: name:james-charles-dblpjbxhhaf, dblp: "91/7705"}
+  - {id: name:john-p-collomosse-dblphcxefae, dblp: "72/4504"}
+  - {id: name:kai-ma-dblpigxhbbd, dblp: "86/7113"}
+  - {id: name:katerine-diaz-chito-dblpigxfghb, dblp: "86/5671"}
+  - {id: name:klaus-d-mcdonald-maier-dblphixeedd, dblp: "78/4433"}
+  - {id: name:maciej-halber-dblpbidxgfgj, dblp: "183/6569"}
+  - {id: name:matthew-trumble-dblpbcjxjiih, dblp: "129/9887"}
+  - {id: name:mike-kasper-dblpbgbxjdjg, dblp: "161/9396"}
+  - {id: name:nima-keivan-dblpbehxeedc, dblp: "147/4432"}
+  - {id: name:saad-minhas-dblpbjaxcbah, dblp: "190/2107"}
+  - {id: name:shoaib-ehsan-dblpaexhiaf, dblp: "04/7805"}
+  - {id: name:terrence-chen-dblpfbxecec, dblp: "51/4242"}
+  - {id: name:vivek-kumar-singh-dblpaaxgefbye, dblp: "00/6451-4"}
+  - {id: name:weichao-qiu-dblpbcgxajbi, dblp: "126/0918"}

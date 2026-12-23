@@ -1,0 +1,29 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:bernt-schiele-dblpsxberntschiele,Bernt Schiele,,3,0,0,0,0,2,0,2014,2018,2014 2016 2018,8,0,high,one spelling of the name
+name:fabio-galasso-dblpeixdijh,Fabio Galasso,,2,0,0,0,0,3,0,2014,2018,2014 2016 2018,7,0,high,one spelling of the name
+name:thomas-brox-dblpjhxefig,Thomas Brox,,2,0,0,0,0,3,0,2014,2018,2014 2016 2018,5,0,high,one spelling of the name
+name:anna-khoreva-dblpbfcxfaaf,Anna Khoreva,,2,0,0,0,0,0,0,2016,2018,2016 2018,5,0,high,one spelling of the name
+name:fuxin-li-dblpadxchid,Fuxin Li,,1,0,0,0,0,3,0,2014,2018,2014 2016 2018,4,0,high,one spelling of the name
+name:james-m-rehg-dblprxjmrehg,James M. Rehg,James Matthew Rehg,1,0,0,0,0,2,0,2014,2016,2014 2016,4,0,high,one spelling of the name
+name:michael-ying-yang-dblpcexhghb,Michael Ying Yang,,1,0,0,0,0,1,0,2016,2016,2016,2,2,high,one spelling of the name
+name:anna-rohrbach-dblpbfcxfbbe,Anna Rohrbach,,1,0,0,0,0,0,0,2018,2018,2018,2,0,high,one spelling of the name
+name:carsten-rother-dblprxcarstenrother,Carsten Rother,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:evan-shelhamer-dblpbfaxgfeb,Evan Shelhamer,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:josep-r-casas-dblpdfxgejg,Josep R. Casas,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:joseph-e-gonzalez-dblpgbxicgc,Joseph E. Gonzalez,,1,0,0,0,0,0,0,2018,2018,2018,1,5,high,one spelling of the name
+name:judy-hoffman-dblpefxbaddg,Judy Hoffman,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:kate-rakelly-dblpbhcxbdfd,Kate Rakelly,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:krishna-k-nakka-dblpbibxeeba,Krishna K. Nakka,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:margret-keuper-dblpjfxhfij,Margret Keuper,,1,0,0,0,0,0,0,2016,2016,2016,1,0,high,one spelling of the name
+name:matthias-hein-dblpjhxbcbdyb,Matthias Hein,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:montse-pardas-dblpfbxfbbh,Montse Pardàs,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:rajiv-r-sahay-dblpidxbjid,Rajiv R. Sahay,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:rodrigo-benenson-dblpijxcabb,Rodrigo Benenson,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:samvit-jain-dblpcbhxcddg,Samvit Jain,,1,0,0,0,0,0,0,2018,2018,2018,1,5,high,one spelling of the name
+name:sankaraganesh-jonna-dblpbghxacie,Sankaraganesh Jonna,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:siva-karthik-mustikovela-dblpbiixgbhc,Siva Karthik Mustikovela,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:trevor-darrell-dblpdxtrevordarrell,Trevor Darrell,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:xiao-lin-dblpajxbciayd,Xiao Lin,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:iasonas-kokkinos-dblpcbxejcc,Iasonas Kokkinos,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
+name:katerina-fragkiadaki-dblpcbxihia,Katerina Fragkiadaki,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:pablo-arbelaez-dblpebxgdj,Pablo Arbelaez,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"

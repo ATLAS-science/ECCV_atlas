@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alex-zihao-zhu-dblpcacxcedc, dblp: "202/2432"}
+  - {id: name:atsushi-imiya-dblpfdxbabb, dblp: "53/1011"}
+  - {id: name:deqing-sun-dblpgjxecfa, dblp: "69/4250"}
+  - {id: name:erik-b-sudderth-dblpccxdjcd, dblp: "22/3923"}
+  - {id: name:erik-g-learned-miller-dblplxerikglearnedmiller, dblp: "l/ErikGLearnedMiller"}
+  - {id: name:fatma-guney-dblpchxbbedd, dblp: "27/11433"}
+  - {id: name:heng-wang-dblpgbxfgbi, dblp: "61/5618"}
+  - {id: name:hiroki-hiraoka-dblpcdexbhch, dblp: "234/1727"}
+  - {id: name:itaru-gotoh-dblpcdexbhbg, dblp: "234/1716"}
+  - {id: name:jack-valmadre-dblpfaxifdf, dblp: "50/8535"}
+  - {id: name:jan-c-van-gemert-dblpcfxdbfd, dblp: "25/3153"}
+  - {id: name:jan-kautz-dblpeixgcbe, dblp: "48/6214"}
+  - {id: name:jonas-wulff-dblphjxhaja, dblp: "79/7090"}
+  - {id: name:juho-kannala-dblpehxegfg, dblp: "47/4656"}
+  - {id: name:kenneth-chaney-dblpbghxeecg, dblp: "167/4426"}
+  - {id: name:kostas-daniilidis-dblpdxkostasdaniilidis, dblp: "d/KostasDaniilidis"}
+  - {id: name:laura-sevilla-lara-dblpbbhxeifd, dblp: "117/4853"}
+  - {id: name:liangzhe-yuan-dblpcbfxedfg, dblp: "215/4356"}
+  - {id: name:mehrtash-harandi-dblpjcxfjcb, dblp: "92/5921"}
+  - {id: name:ming-hsuan-yang-dblphjxdhbb, dblp: "79/3711"}
+  - {id: name:omar-hommos-dblpcchxcaje, dblp: "227/2094"}
+  - {id: name:orazio-gallo-dblpjcxdhde, dblp: "92/3734"}
+  - {id: name:pascal-s-m-mettes-dblpbehxeaai, dblp: "147/4008"}
+  - {id: name:philip-h-s-torr-dblptxphiliphstorr, dblp: "t/PhilipHSTorr"}
+  - {id: name:pia-bideau-dblpbhjxcgcj, dblp: "179/2629"}
+  - {id: name:rakesh-r-menon-dblpcagxgfae, dblp: "206/6504"}
+  - {id: name:silvia-l-pintea-dblpbfaxecdc, dblp: "150/4232"}
+  - {id: name:yao-lu-dblpcgxfggc, dblp: "26/5662"}
+  - {id: name:zhile-ren-dblpbdfxejdh, dblp: "135/4937"}

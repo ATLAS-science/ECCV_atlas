@@ -1,0 +1,14 @@
+# Local Features 2016, held with ECCV 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-49409-8 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+The CUDA LATCH Binary Descriptor: Because Sometimes Faster Means Better | Christopher Parker {Christopher Parker Dblpeaxbhhc}; Matthew Daiter {Matthew Daiter Dblpbigxhjij}; Kareem Omar {Kareem Omar Dblpbexeccg}; Gil Levi {Gil Levi Dblpbfhxicgc}; Tal Hassner {Tal Hassner Dblpgcxg}
+Sensor Fusion for Sparse SLAM with Descriptor Pooling | Philipp Tiefenbacher {Philipp Tiefenbacher Dblpbbhxicge}; Julian Heuser {Julian Heuser Dblpbjaxcbag}; Timo Schulze {Timo Schulze Dblpefxbbbhe}; Mohammadreza Babaee {Mohammadreza Babaee Dblpbddxcace}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
+An Evaluation of Local Feature Detectors and Descriptors for Infrared Images | Johan Johansson {Johan Johansson Dblpbhxifbf}; Martin Solli {Martin Solli Dblpehxgab}; Atsuto Maki {Atsuto Maki Dblpdgxfeda}
+Evaluating Local Features for Day-Night Matching | Hao Zhou {Hao Zhou Dblpgdxhhiybb}; Torsten Sattler {Torsten Sattler Dblpfbxjafe}; David W. Jacobs {David W. Jacobs Dblpjxdavidwjacobs}
+Image Correspondences Matching Using Multiple Features Fusion | Song Wu {Song Wu Dblpcdxbajcyd}; Michael S. Lew {Michael S. Lew Dblpdbxjjc}
+Learning Local Convolutional Features for Face Recognition with 2D-Warping | Harald Hanselmann {Harald Hanselmann Dblpdjxjfbe}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Improving Performances of MSER Features in Matching and Retrieval Tasks | Andrzej Sluzek {Andrzej Sluzek Dblpbaxdcd}
+@session Organizers |
+@talk Organizing committee | Jiri Matas {Jiri Matas Dblpmxjirimatas} [organizer]; Krystian Mikolajczyk {Krystian Mikolajczyk Dblpjgxedd} [organizer]; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic} [organizer]; Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf} [organizer]; Vassileios Balntas {Vassileios Balntas Dblpbffxdcji} [organizer]; Karel Lenc {Karel Lenc Dblphixbbdeb} [organizer]

@@ -1,0 +1,16 @@
+# TWYN 2024, held with ECCV 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-92648-8 (read 2026-12-23)
+# The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+# source: https://link.springer.com/book/10.1007/978-3-031-91569-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Detect Fake with Fake: Leveraging Synthetic Data-Driven Representation for Synthetic Image Detection | Hina Otake {Hina Otake Dblpdihxdjdj}; Yoshihiro Fukuhara {Yoshihiro Fukuhara Dblpcaexeaih}; Yoshiki Kubotani {Yoshiki Kubotani Dblpcjixhfcd}; Shigeo Morishima {Shigeo Morishima Dblpgaxecfe}
+Incremental and Decremental Continual Learning for Privacy-Preserving Video Recognition | Lorenzo Caselli {Lorenzo Caselli Dblpeagxigbb}; Simone Magistri {Simone Magistri Dblpcidxajca}; Tommaso Bianconcini {Tommaso Bianconcini Dblpbfjxjfej}; Andrea Benericetti {Andrea Benericetti Dblpbgjxdcef}; Douglas Coimbra de Andrade {Douglas Coimbra de Andrade Dblpcafxadfa}; Andrew D. Bagdanov {Andrew D. Bagdanov Dblpgexdjdf}
+Exploring Strengths and Weaknesses of Super-Resolution Attack in Deepfake Detection | Davide Alessandro Coccomini {Davide Alessandro Coccomini Dblpcggxbhid}; Roberto Caldelli {Roberto Caldelli Dblpfcxfaei}; Fabrizio Falchi {Fabrizio Falchi Dblpdcxegfj}; Claudio Gennaro {Claudio Gennaro Dblpgixeejj}; Giuseppe Amato {Giuseppe Amato Dblpfexgif}
+Are CLIP Features All You Need for Universal Synthetic Image Origin Attribution? | Dario Cioni {Dario Cioni Dblpdfexiefi}; Christos Tzelepis {Christos Tzelepis Dblpbdgxajfc}; Lorenzo Seidenari {Lorenzo Seidenari Dblpgdxibai}; Ioannis Patras {Ioannis Patras Dblpbixbffg}
+GLoFool: Global Enhancements and Local Perturbations to Craft Adversarial Images | Mirko Agarla {Mirko Agarla Dblpchdxehhh}; Andrea Cavallaro {Andrea Cavallaro Dblpdgxdgi}
+Evolution of Detection Performance Throughout the Online Lifespan of Synthetic Images | Dimitrios Karageorgiou {Dimitrios Karageorgiou Dblpdhcxedgh}; Quentin Bammey {Quentin Bammey Dblpcccxfheh}; Valentin Porcellini {Valentin Porcellini Dblpdigxaahj}; Bertrand Goupil {Bertrand Goupil Dblpdigxafif}; Denis Teyssou {Denis Teyssou Dblpcbfxccie}; Symeon Papadopoulos {Symeon Papadopoulos Dblpdixdhfe}
+Your Diffusion Model is an Implicit Synthetic Image Detector | Xi Wang {Xi Wang Dblpaixfhgayce}; Vicky Kalogeiton {Vicky Kalogeiton Dblpbfhxiddi}
+The Phantom Menace: Unmasking Privacy Leakages in Vision-Language Models | Simone Caldarella {Simone Caldarella Dblpdeixgebd}; Massimiliano Mancini {Massimiliano Mancini Dblpbjcxcafi}; Elisa Ricci {Elisa Ricci Dblpiixdjh}; Rahaf Aljundi {Rahaf Aljundi Dblpbgjxejha}
+@session Organizers |
+@talk Organizing committee | Jacopo Bonato {Jacopo Bonato Dblpdchxbjdb} [organizer]; Luigi Sabetta {Luigi Sabetta Dblpdfhxbabc} [organizer]; Marco Cotogni {Marco Cotogni Dblpbfdxijfh} [organizer]; Lorenzo Baraldi [organizer]; Samuele Poppi {Samuele Poppi Dblpcjaxhbic} [organizer]; Sara Sarto {Sara Sarto Dblpdcfxegdf} [organizer]

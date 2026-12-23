@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Commands 4 Autonomous Vehicles (C4AV) Workshop Summary,Thierry Deruyttere; Simon Vandenhende; Dusan Grujicic; Yu Liu; Luc Van Gool; Matthew B. Blaschko; Tinne Tuytelaars; Marie-Francine Moens,,,c4av2020.txt
+1,2020,paper,Commands for Autonomous Vehicles by Progressively Stacking Visual-Linguistic Representations,Hang Dai; Shujie Luo; Yong Ding; Ling Shao,,,c4av2020.txt
+1,2020,paper,C4AV: Learning Cross-Modal Representations from Transformers,Shujie Luo; Hang Dai; Ling Shao; Yong Ding,,,c4av2020.txt
+1,2020,paper,Cosine Meets Softmax: A Tough-to-beat Baseline for Visual Grounding,Nivedita Rufus; Unni Krishnan R. Nair; K. Madhava Krishna; Vineet Gandhi,,,c4av2020.txt
+1,2020,paper,Attention Enhanced Single Stage Multimodal Reasoner,Jie Ou; Xinying Zhang,,,c4av2020.txt
+1,2020,paper,AttnGrounder: Talking to Cars with Attention,Vivek Mittal,,,c4av2020.txt
+1,2020,session,Organizers,,,,c4av2020.txt
+1,2020,talk,Organizing committee,Thierry Deruyttere (organizer); Simon Vandenhende (organizer); Luc Van Gool (organizer); Matthew B. Blaschko (organizer); Tinne Tuytelaars (organizer); Marie-Francine Moens (organizer); Yu Liu (organizer); Dusan Grujicic (organizer),Organizers,,c4av2020.txt

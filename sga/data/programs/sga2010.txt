@@ -1,0 +1,21 @@
+# SGA 2010, held with ECCV 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35749-7 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35749-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Retrieving Actions in Group Contexts | Tian Lan {Tian Lan Dblpdbxidyg}; Yang Wang {Yang Wang Dblpwxyangwangd}; Greg Mori {Greg Mori Dblpmxgregmori}; Stephen N. Robinovitch {Stephen N. Robinovitch Dblpbbfxjbef}
+Hough Forest-Based Facial Expression Recognition from Video Sequences | Gabriele Fanelli {Gabriele Fanelli Dblphhxjagf}; Angela Yao {Angela Yao Dblpgexieie}; Pierre-Luc Noel {Pierre-Luc Noel Dblpbccxdfhf}; Juergen Gall {Juergen Gall Dblpbdxgjca}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Spatiotemporal Features for Effective Facial Expression Recognition | Hatice Çinar Akakin {Hatice Çinar Akakin Dblpebxcjcj}; Bülent Sankur {Bülent Sankur Dblpdfxcdfb}
+Human Focused Action Localization in Video | Alexander Kläser {Alexander Kläser Dblpahxccig}; Marcin Marszalek {Marcin Marszalek Dblpbdxdjc}; Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Head Tracking and Hand Segmentation during Hand over Face Occlusion in Sign Language | Matilde Gonzalez {Matilde Gonzalez Dblpiaxbagjj}; Christophe Collet {Christophe Collet Dblpcxchristophecolletc}; Rémi Dubot {Rémi Dubot Dblpbccxdddh}
+Fusion of Human Posture Features for Continuous Action Recognition | Khai N. Tran {Khai N. Tran Dblpcdxbbacj}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}; Shishir K. Shah {Shishir K. Shah Dblpifxigbd}
+Hand Tracking and Affine Shape-Appearance Handshape Sub-units in Continuous Sign Language Recognition | Anastasios Roussos {Anastasios Roussos Dblpbfxcaaa}; Stavros Theodorakis {Stavros Theodorakis Dblpgdxiaff}; Vassilis Pitsikalis {Vassilis Pitsikalis Dblpdbxhafb}; Petros Maragos {Petros Maragos Dblpccxeaad}
+Hand Modeling and Tracking for Video-Based Sign Language Recognition by Robust Principal Component Analysis | Wei Du {Wei Du Dblpgjxihayg}; Justus H. Piater {Justus H. Piater Dblppxjustushpiater}
+Tracking Benchmark Databases for Video-Based Sign Language Recognition | Philippe Dreuw {Philippe Dreuw Dblpfdxgabc}; Jens Forster {Jens Forster Dblpdcxbbbj}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Detecting Regions from Single Scale Edges | Konstantinos Rapantzikos {Konstantinos Rapantzikos Dblpafxffff}; Yannis Avrithis {Yannis Avrithis Dblpaxysavrithis}; Stefanos D. Kollias {Stefanos D. Kollias Dblpkxstefanosdkollias}
+Generalised Pose Estimation Using Depth | Simon Hadfield {Simon Hadfield Dblpddxbahhb}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}
+Invited Talk: Coupling Deformable Models and Learning Methods for Nonverbal Behavior Analysis: Applications to Deception, Multi-cultural Studies and ASL | Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+A Real-Time System for Head Tracking and Pose Estimation | Zengyin Zhang {Zengyin Zhang Dblpbccxdfjg}; Minyoung Kim {Minyoung Kim Dblpdexfhddyb}; Fernando De la Torre {Fernando De la Torre Dblpdxfernandodelatorre}; Wende Zhang {Wende Zhang Dblphdxcjbf}
+A System for Large Vocabulary Sign Search | Haijing Wang {Haijing Wang Dblpdexehbj}; Alexandra Stefan {Alexandra Stefan Dblpbfxcdeg}; Sajjad Moradi {Sajjad Moradi Dblpdcxjdeb}; Vassilis Athitsos {Vassilis Athitsos Dblpbaxcbc}; Carol Neidle {Carol Neidle Dblpjixbdif}; Farhad Kamangar {Farhad Kamangar Dblpkxfakamangar}
+@session Organizers |
+@talk Organizing committee | Richard Bowden {Richard Bowden Dblpbxrichardbowden} [organizer]; Philippe Dreuw {Philippe Dreuw Dblpfdxgabc} [organizer]; Petros Maragos {Petros Maragos Dblpccxeaad} [organizer]; Justus Piater {Justus H. Piater Dblppxjustushpiater} [organizer]

@@ -1,0 +1,11 @@
+# MRW 2010, held with ECCV 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35740-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35740-4 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Saliency Maps of High Dynamic Range Images | Roland Brémond {Roland Brémond Dblpghxfecb}; Josselin Petit {Josselin Petit Dblpbcxhedh}; Jean-Philippe Tarel {Jean-Philippe Tarel Dblpchxedga}
+Visibility Maps for Improving Seam Carving | Alex Mansfield {Alex Mansfield Dblpddxigbb}; Peter V. Gehler {Peter V. Gehler Dblphixbfac}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Carsten Rother {Carsten Rother Dblprxcarstenrother}
+Feedback Retargeting | Eitam Kav-Venaki {Eitam Kav-Venaki Dblpcjxjafe}; Shmuel Peleg {Shmuel Peleg Dblppxshmuelpeleg}
+How to Measure the Relevance of a Retargeting Approach? | Christel Chamaret {Christel Chamaret Dblpebxehia}; Olivier Le Meur {Olivier Le Meur Dblpdfxdedg}; Philippe Guillotel {Philippe Guillotel Dblpggxbaibg}; Jean-Claude Chevet {Jean-Claude Chevet Dblpfcxiief}
+@session Organizers |
+@talk Organizing committee | Thomas Deselaers {Thomas Deselaers Dblpcbxgfcg} [organizer]; Olga Sorkine {Olga Sorkine Dblpsxolgasorkine} [organizer]; Alexander Hornung {Alexander Hornung Dblpegxebec} [organizer]

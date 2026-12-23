@@ -1,0 +1,12 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:cheng-zhang-dblpicxgdieyf,Cheng Zhang,,1,0,0,0,0,0,0,2014,2014,2014,1,2,high,one spelling of the name
+name:christoph-schnorr-dblpfjxfccg,Christoph Schnörr,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:hedvig-kjellstrom-dblpkxhedvigkjellstrom,Hedvig Kjellström,,1,0,0,0,0,0,0,2014,2014,2014,1,2,high,one spelling of the name
+name:jorg-hendrik-kappes-dblpbjxghgc,Jörg Hendrik Kappes,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:larry-s-davis-dblpdxlarrysdavis,Larry S. Davis,,1,0,0,0,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
+name:thorsten-beier-dblpfjxbahhb,Thorsten Beier,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:varun-k-nagaraja-dblpbgaxdgea,Varun K. Nagaraja,,1,0,0,0,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
+name:vlad-i-morariu-dblpchxgghb,Vlad I. Morariu,,1,0,0,0,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
+name:michael-yang-dblpbhxjhh,Michael Yang,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:qinfeng-shi-dblpfbxfiae,Qinfeng (Javen) Shi,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:sebastian-nowozin-dblpbfxcdbc,Sebastian Nowozin,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"

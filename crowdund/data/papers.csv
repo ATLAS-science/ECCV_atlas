@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Multi-person Pose Estimation with Local Joint-to-Person Associations,Umar Iqbal; Juergen Gall,,,crowdund2016.txt
+1,2016,paper,Density-Aware Pedestrian Proposal Networks for Robust People Detection in Crowded Scenes,Sangdoo Yun; Kimin Yun; Jongwon Choi; Jin Young Choi,,,crowdund2016.txt
+1,2016,paper,People Counting in Videos by Fusing Temporal Cues from Spatial Context-Aware Convolutional Neural Networks,Panos Sourtzinos; Sergio A. Velastin; Miguel Jara; Pablo Zegers; Dimitrios Makris,,,crowdund2016.txt
+1,2016,paper,Abnormal Crowd Behavior Detection Based on Gaussian Mixture Model,Oscar Ernesto Rojas; Clésio Luis Tozzi,,,crowdund2016.txt
+1,2016,paper,Unsupervised Deep Domain Adaptation for Pedestrian Detection,Lihang Liu; Weiyao Lin; Lisheng Wu; Yong Yu; Michael Ying Yang,,,crowdund2016.txt
+1,2016,paper,Pixel Level Tracking of Multiple Targets in Crowded Environments,Mohammadreza Babaee; Yue You; Gerhard Rigoll,,,crowdund2016.txt
+1,2016,paper,LCrowdV: Generating Labeled Videos for Simulation-Based Crowd Behavior Learning,Ernest Cheung; Tsan Kwong Wong; Aniket Bera; Xiaogang Wang; Dinesh Manocha,,,crowdund2016.txt
+1,2016,paper,Anomaly Detection and Activity Perception Using Covariance Descriptor for Trajectories,Hamza Ergezer; Kemal Leblebicioglu,,,crowdund2016.txt
+1,2016,paper,Automatic Calibration of Stationary Surveillance Cameras in the Wild,Guido M. Y. E. Brouwers; Matthijs H. Zwemer; Rob G. J. Wijnhoven; Peter H. N. de With,,,crowdund2016.txt
+1,2016,paper,Data-Driven Motion Pattern Segmentation in a Crowded Environments,Jana Trojanova; Karel Krehnác; François Brémond,,,crowdund2016.txt
+1,2016,session,Organizers,,,,crowdund2016.txt
+1,2016,talk,Organizing committee,François Brémond (organizer); Vít Líbal (organizer); Andrea Cavallaro (organizer); Tomas Pajdla (organizer); Petr Palatka (organizer); Jana Trojanova (organizer),Organizers,,crowdund2016.txt

@@ -1,0 +1,17 @@
+# SiVL 2018, held with ECCV 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11018-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Towards a Fair Evaluation of Zero-Shot Action Recognition Using External Data | Alina Roitberg {Alina Roitberg Dblpbfjxjiih}; Manuel Martínez {Manuel Martínez Dblpcggxecge}; Monica Haurilet {Monica Haurilet Dblpbiaxgdig}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}
+MoQA - A Multi-modal Question Answering Architecture | Monica Haurilet {Monica Haurilet Dblpbiaxgdig}; Ziad Al-Halah {Ziad Al-Halah Dblpbehxcgji}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}
+Pre-gen Metrics: Predicting Caption Quality Metrics Without Generating Captions | Marc Tanti {Marc Tanti Dblpbjixbegi}; Albert Gatt {Albert Gatt Dblpdixddja}; Adrian Muscat {Adrian Muscat Dblpbdixcidh}
+Quantifying the Amount of Visual Information Used by Neural Caption Generators | Marc Tanti {Marc Tanti Dblpbjixbegi}; Albert Gatt {Albert Gatt Dblpdixddja}; Kenneth P. Camilleri {Kenneth P. Camilleri Dblpjixbijb}
+Distinctive-Attribute Extraction for Image Captioning | Boeun Kim {Boeun Kim Dblpbeixdeed}; Young Han Lee {Young Han Lee Dblpdgxdgaa}; Hyedong Jung {Hyedong Jung Dblpiexbff}; Choong Sang Cho {Choong Sang Cho Dblpdixbacad}
+Knowing Where to Look? Analysis on Attention of Visual Question Answering System | Wei Li {Wei Li Dblpgexgacfyie}; Zehuan Yuan {Zehuan Yuan Dblpcchxdcji}; Xiangzhong Fang {Xiangzhong Fang Dblpcaxffji}; Changhu Wang {Changhu Wang Dblpdaxddjd}
+Knowing When to Look for What and Where: Evaluating Generation of Spatial Descriptions with Adaptive Attention | Mehdi Ghanimifard {Mehdi Ghanimifard Dblpbhexhcea}; Simon Dobnik {Simon Dobnik Dblpjjxiede}
+How Clever Is the FiLM Model, and How Clever Can it Be? | Alexander Kuhnle {Alexander Kuhnle Dblpbiexjabe}; Huiyuan Xie {Huiyuan Xie Dblpbjdxebee}; Ann A. Copestake {Ann A. Copestake Dblphdxfiab}
+Image-Sensitive Language Modeling for Automatic Speech Recognition | Kata Naszádi {Kata Naszádi Dblpcdexccfa}; Youssef Oualil {Youssef Oualil Dblpbcjxhjji}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}
+Adding Object Detection Skills to Visual Dialogue Agents | Gabriele Bani {Gabriele Bani Dblpcafxeceg}; Davide Belli {Davide Belli Dblpcchxddid}; Gautier Dagan {Gautier Dagan Dblpcdexccgi}; Alexander Geenen {Alexander Geenen Dblpcdexccia}; Andrii Skliar {Andrii Skliar Dblpcdexccfe}; Aashish Venkatesh {Aashish Venkatesh Dblpccaxdjgh}; Tim Baumgärtner {Tim Baumgärtner Dblpccaxdidf}; Elia Bruni {Elia Bruni Dblpbixbbaae}; Raquel Fernández {Raquel Fernández Dblpacxfdie}
+@session Organizers |
+@talk Organizing committee | Dhruv Batra {Dhruv Batra Dblpghxgfig} [organizer]; Raffaella Bernardi {Raffaella Bernardi Dblpbxraffaellabernardi} [organizer]; Raquel Fernández {Raquel Fernández Dblpacxfdie} [organizer]; Spandana Gella {Spandana Gella Dblpbegxdjgi} [organizer]; Kushal Kafle {Kushal Kafle Dblpbiixgdii} [organizer]; Moin Nabi {Moin Nabi Dblpbghxahei} [organizer]; Stefan Lee {Stefan Lee Dblpbfixfiaj} [organizer]

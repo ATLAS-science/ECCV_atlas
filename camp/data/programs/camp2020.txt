@@ -1,0 +1,5 @@
+# CAMP 2020, held with ECCV 2020
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: the pages read here name no papers of this workshop, and no book known here has them.
+@session Organizers |
+@talk Organizing committee | Alec Hodgkinson {Alec Hodgkinson Dblpccfxfcib} [organizer]; Yusuke Urakami {Yusuke Urakami Dblpcegxfagg} [organizer]; Kazuki Kozuka {Kazuki Kozuka Dblpdfxfagc} [organizer]; Ranjay Krishna {Ranjay Krishna Dblpbghxdhif} [organizer]; Olga Russakovsky {Olga Russakovsky Dblpfcxgiid} [organizer]; Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh} [organizer]; Jingwei Ji {Jingwei Ji Dblpjixhhgf} [organizer]; Li Fei-Fei {Li Fei-Fei Dblphjxcfci} [organizer]

@@ -1,0 +1,15 @@
+# BCVI 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Lessons from the Primate Visual System | Guy A. Orban {Guy A. Orban Dblpdaxfdcg}
+Neural Mechanisms for Form and Motion Detection and Integration: Biology Meets Machine Vision | Heiko Neumann {Heiko Neumann Dblpnxheikoneumann}; Florian Raudies {Florian Raudies Dblphixbhcf}
+Neural Fields Models of Visual Areas: Principles, Successes, and Caveats | Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}
+Visual Cortex as a General-Purpose Information-Processing Device | James A. Bednar {James A. Bednar Dblpddxgfag}
+Reading Out the Synaptic Echoes of Low-Level Perception in V1 | Yves Frégnac {Yves Frégnac Dblpibxegfb}
+Learning Invariant Feature Hierarchies | Yann LeCun {Yann LeCun Dblplxyannlecun}
+Fun with Asynchronous Vision Sensors and Processing | Tobi Delbruck {Tobi Delbruck Dblpdxtobidelbruck}
+Spike-Based Image Processing: Can We Reproduce Biological Vision in Hardware? | Simon J. Thorpe {Simon J. Thorpe Dblpgfxfbdf}
+@session Organizers |
+@talk Organizing committee | Olivier Faugeras {Olivier D. Faugeras Dblpeixebed} [organizer]; Pierre Kornprobst {Pierre Kornprobst Dblpjixccih} [organizer]

@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,VRS-NeRF: Visual Relocalization with Sparse Neural Radiance Field,Fei Xue; Ignas Budvytis; Daniel Olmeda Reino; Roberto Cipolla,,,mapfree2024.txt
+1,2024,paper,NeRF-Supervised Feature Point Detection and Description,Ali Youssef; Francisco Vasconcelos,,,mapfree2024.txt
+1,2024,paper,Mismatched: Evaluating the Limits of Image Matching Approaches and Benchmarks,Sierra Bonilla; Chiara Di Vece; Rema Daher; Xinwei Ju; Danail Stoyanov; Francisco Vasconcelos; Sophia Bano,,,mapfree2024.txt
+1,2024,session,Organizers,,,,mapfree2024.txt
+1,2024,talk,Organizing committee,Áron Monszpart (organizer); Eric Brachmann (organizer); Filipe Gaspar (organizer); Guillermo Garcia-Hernando (organizer); Axel Barroso-Laguna (organizer); Daniyar Turmukhambetov (organizer); Gabriel J. Brostow (organizer); Victor Adrian Prisacariu (organizer),Organizers,,mapfree2024.txt

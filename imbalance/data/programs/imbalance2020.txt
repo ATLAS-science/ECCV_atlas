@@ -1,0 +1,14 @@
+# IPCV 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-65414-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+A Machine Learning Approach to Assess Student Group Collaboration Using Individual Level Behavioral Cues | Anirudh Som {Anirudh Som Dblpbiixcjcd}; Sujeong Kim {Sujeong Kim Dblpccxghjc}; Bladimir Lopez-Prado {Bladimir Lopez-Prado Dblphixbagdg}; Svati Dhamija {Svati Dhamija Dblpcafxdjfh}; Nonye Alozie {Nonye Alozie Dblpbjexbcdh}; Amir Tamrakar {Amir Tamrakar Dblpiexddc}
+Remix: Rebalanced Mixup | Hsin-Ping Chou {Hsin-Ping Chou Dblpcfhxijfi}; Shih-Chieh Chang {Shih-Chieh Chang Dblpfhxcddbyb}; Jia-Yu Pan {Jia-Yu Pan Dblpbexebah}; Wei Wei {Wei Wei Dblpcexebafybj}; Da-Cheng Juan {Da-Cheng Juan Dblpehxbfge}
+Generalized Many-Way Few-Shot Video Classification | Yongqin Xian {Yongqin Xian Dblpbhhxjdbd}; Bruno Korbar {Bruno Korbar Dblpbiexcdig}; Matthijs Douze {Matthijs Douze Dblpgexfiab}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}; Zeynep Akata {Zeynep Akata Dblpbbhxeidi}; Lorenzo Torresani {Lorenzo Torresani Dblphfxcife}
+GAN-Based Anomaly Detection In Imbalance Problems | Junbong Kim {Junbong Kim Dblpcdexccfb}; Kwanghee Jeong {Kwanghee Jeong Dblpcicxbihg}; Hyomin Choi {Hyomin Choi Dblpbeaxfeig}; Kisung Seo {Kisung Seo Dblpecxbjhd}
+Active Class Incremental Learning for Imbalanced Datasets | Eden Belouadah {Eden Belouadah Dblpccfxfefa}; Adrian Popescu {Adrian Popescu Dblpeexfhjiyb}; Umang Aggarwal {Umang Aggarwal Dblpbifxihii}; Léo Saci {Léo Saci Dblpchdxedbh}
+Knowledge Distillation for Multi-task Learning | Wei-Hong Li {Wei-Hong Li Dblpcffxffjayb}; Hakan Bilen {Hakan Bilen Dblpjhxcjjd}
+Mitigating Dataset Imbalance via Joint Generation and Classification | Aadarsh Sahoo {Aadarsh Sahoo Dblpchcxfcif}; Ankit Singh {Ankit Singh Dblpfdxjjch}; Rameswar Panda {Rameswar Panda Dblpbcgxajig}; Rogério Schmidt Feris {Rogério Schmidt Feris Dblpfxrogerioschmidtferis}; Abir Das {Abir Das Dblpbebxbdbb}
+@session Organizers |
+@talk Organizing committee | Sinan Kalkan {Sinan Kalkan Dblpgcxchbe} [organizer]; Emre Akbas {Emre Akbas Dblphixbbad} [organizer]; Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag} [organizer]; Kemal Oksuz {Kemal Oksuz Dblpcacxhfcc} [organizer]; Baris Can Cam {Baris Can Cam Dblpcaixbbfd} [organizer]

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,BodyShapeGPT: SMPL Body Shape Manipulation with LLMs,Baldomero R. Árbol; Dan Casas,,,human3dfm2024.txt
+1,2024,paper,Photorealistic Text-to-3D Avatar Generation with Constrained Geometry and Appearance,Yuanyou Xu; Zongxin Yang; Yi Yang,,,human3dfm2024.txt
+1,2024,paper,MCRE: Multimodal Conditional Representation and Editing for Text-Motion Generation,Tengjiao Sun; Xiang Li; Tianyu Shi; Jiahui Peng; Sheng Zheng; Hansung Kim,,,human3dfm2024.txt
+1,2024,paper,Towards Motion from Video Diffusion Models,Paul Janson; Tiberiu Popa; Eugene Belilovsky,,,human3dfm2024.txt
+1,2024,paper,N Heads Are Better Than One: Exploring Theoretical Performance Bounds of 3D Face Reconstruction Methods,Will Rowan; Patrik Huber; Nick E. Pears; Andrew Keeling,,,human3dfm2024.txt
+1,2024,paper,GECO: GPT-Driven Estimation of 3D Human-Scene Contact in the Wild,Chaehong Lee; Simranjit Singh; Michael Fore; Georgios Pavlakos; Dimitrios Stamoulis,,,human3dfm2024.txt
+1,2024,paper,MI-NeRF: Learning a Single NeRF for Multiple Identities,Aggelina Chatziagapi; Grigorios G. Chrysos; Dimitris Samaras,,,human3dfm2024.txt
+1,2024,session,Organizers,,,,human3dfm2024.txt
+1,2024,talk,Organizing committee,Yao Feng (organizer); Yan Zhang (organizer); Naureen Mahmood (organizer); Yuliang Xiu (organizer); Weiyang Liu (organizer); Rafael Wampfler (organizer); Georgios Pavlakos (organizer); Gül Varol (organizer); Michael J. Black (organizer),Organizers,,human3dfm2024.txt

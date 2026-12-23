@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Towards a Fair Evaluation of Zero-Shot Action Recognition Using External Data,Alina Roitberg; Manuel Martínez; Monica Haurilet; Rainer Stiefelhagen,,,sivl2018.txt
+1,2018,paper,MoQA - A Multi-modal Question Answering Architecture,Monica Haurilet; Ziad Al-Halah; Rainer Stiefelhagen,,,sivl2018.txt
+1,2018,paper,Pre-gen Metrics: Predicting Caption Quality Metrics Without Generating Captions,Marc Tanti; Albert Gatt; Adrian Muscat,,,sivl2018.txt
+1,2018,paper,Quantifying the Amount of Visual Information Used by Neural Caption Generators,Marc Tanti; Albert Gatt; Kenneth P. Camilleri,,,sivl2018.txt
+1,2018,paper,Distinctive-Attribute Extraction for Image Captioning,Boeun Kim; Young Han Lee; Hyedong Jung; Choong Sang Cho,,,sivl2018.txt
+1,2018,paper,Knowing Where to Look? Analysis on Attention of Visual Question Answering System,Wei Li; Zehuan Yuan; Xiangzhong Fang; Changhu Wang,,,sivl2018.txt
+1,2018,paper,Knowing When to Look for What and Where: Evaluating Generation of Spatial Descriptions with Adaptive Attention,Mehdi Ghanimifard; Simon Dobnik,,,sivl2018.txt
+1,2018,paper,"How Clever Is the FiLM Model, and How Clever Can it Be?",Alexander Kuhnle; Huiyuan Xie; Ann A. Copestake,,,sivl2018.txt
+1,2018,paper,Image-Sensitive Language Modeling for Automatic Speech Recognition,Kata Naszádi; Youssef Oualil; Dietrich Klakow,,,sivl2018.txt
+1,2018,paper,Adding Object Detection Skills to Visual Dialogue Agents,Gabriele Bani; Davide Belli; Gautier Dagan; Alexander Geenen; Andrii Skliar; Aashish Venkatesh; Tim Baumgärtner; Elia Bruni; Raquel Fernández,,,sivl2018.txt
+1,2018,session,Organizers,,,,sivl2018.txt
+1,2018,talk,Organizing committee,Dhruv Batra (organizer); Raffaella Bernardi (organizer); Raquel Fernández (organizer); Spandana Gella (organizer); Kushal Kafle (organizer); Moin Nabi (organizer); Stefan Lee (organizer),Organizers,,sivl2018.txt

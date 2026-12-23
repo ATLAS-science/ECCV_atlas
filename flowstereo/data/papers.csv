@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Combining Monocular Geometric Cues with Traditional Stereo Cues for Consumer Camera Stereo,Adarsh Kowdle; Andrew C. Gallagher; Tsuhan Chen,,,flowstereo2012.txt
+1,2012,paper,Quality Assessment of Non-dense Image Correspondences,Anita Sellent; Jochen Wingbermühle,,,flowstereo2012.txt
+1,2012,paper,A Complete Confidence Framework for Optical Flow,Patricia Márquez-Valle; Debora Gil; Aura Hernández-Sabaté,,,flowstereo2012.txt
+1,2012,paper,An Improved Stereo Matching Algorithm with Ground Plane and Temporal Smoothness Constraints,Cevahir Çigla; A. Aydin Alatan,,,flowstereo2012.txt
+1,2012,paper,On the Evaluation of Scene Flow Estimation,Philippos Mordohai,,,flowstereo2012.txt
+1,2012,paper,Analysis of KITTI Data for Stereo Analysis with Stereo Confidence Measures,Ralf Haeusler; Reinhard Klette,,,flowstereo2012.txt
+1,2012,paper,Lessons and Insights from Creating a Synthetic Optical Flow Benchmark,Jonas Wulff; Daniel J. Butler; Garrett B. Stanley; Michael J. Black,,,flowstereo2012.txt
+1,2012,session,Organizers,,,,flowstereo2012.txt
+1,2012,talk,Organizing committee,Daniel Kondermann (organizer); Bernd Jähne (organizer); Daniel Scharstein (organizer),Organizers,,flowstereo2012.txt

@@ -1,0 +1,13 @@
+# VISART 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66096-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Detecting Faces, Visual Medium Types, and Gender in Historical Advertisements, 1950-1995 | Melvin Wevers {Melvin Wevers Dblpbgjxbhjc}; Thomas Smits {Thomas Smits Dblpccbxeijb}
+A Dataset and Baselines for Visual Question Answering on Art | Noa Garcia {Noa Garcia Dblpcagxggha}; Chentao Ye {Chentao Ye Dblpcgdxiejh}; Zihua Liu {Zihua Liu Dblpccixifgh}; Qingtao Hu {Qingtao Hu Dblpbfgxjdce}; Mayu Otani {Mayu Otani Dblphcxbbeic}; Chenhui Chu {Chenhui Chu Dblpbcgxihff}; Yuta Nakashima {Yuta Nakashima Dblpadxcdcdyb}; Teruko Mitamura {Teruko Mitamura Dblpjaxhif}
+Understanding Compositional Structures in Art Historical Images Using Pose and Gaze Priors - Towards Scene Understanding in Digital Art History | Prathmesh Madhu {Prathmesh Madhu Dblpcehxbagc}; Tilman Marquart {Tilman Marquart Dblpchexcadi}; Ronak Kosti {Ronak Kosti Dblpcafxdjie}; Peter Bell {Peter Bell Dblpcfbxedgj}; Andreas K. Maier {Andreas K. Maier Dblpbdbxhbdd}; Vincent Christlein {Vincent Christlein Dblpdixijgf}
+Demographic Influences on Contemporary Art with Unsupervised Style Embeddings | Nikolai Huckle {Nikolai Huckle Dblpchfxibcg}; Noa Garcia {Noa Garcia Dblpcagxggha}; Yuta Nakashima {Yuta Nakashima Dblpadxcdcdyb}
+Geolocating Time: Digitisation and Reverse Engineering of a Roman Sundial | Mara Pistellato {Mara Pistellato Dblpbghxahgf}; Arianna Traviglia {Arianna Traviglia Dblphfxbaefj}; Filippo Bergamasco {Filippo Bergamasco Dblphexjfff}
+Object Retrieval and Localization in Large Art Collections Using Deep Multi-style Feature Fusion and Iterative Voting | Nikolai Ufer {Nikolai Ufer Dblpbbjxbefg}; Sabine Lang {Sabine Lang Dblpcccxeigc}; Björn Ommer {Björn Ommer Dblpbbxeaji}
+@session Organizers |
+@talk Organizing committee | Alessio Del Bue {Alessio Del Bue Dblphdxgbbh} [organizer]; Sebastiano Vascon {Sebastiano Vascon Dblpbddxjfbd} [organizer]; Peter Bell {Peter Bell Dblpcfbxedgj} [organizer]; Leonardo L. Impett {Leonardo Impett Dblpbebxgaeh} [organizer]; Stuart James {Stuart James Dblpbjxbaghd} [organizer]

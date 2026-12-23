@@ -1,0 +1,14 @@
+# Beyond mAP 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-65414-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Assessing Box Merging Strategies and Uncertainty Estimation Methods in Multimodel Object Detection | Felippe Schmoeller Roza {Felippe Schmoeller Roza Dblpcicxcaca}; Maximilian Henne {Maximilian Henne Dblpcegxccif}; Karsten Roscher {Karsten Roscher Dblpbedxjdaf}; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}
+Implementing Planning KL-Divergence | Jonah Philion {Jonah Philion Dblpcebxfbfi}; Amlan Kar {Amlan Kar Dblpbjaxhahd}; Sanja Fidler {Sanja Fidler Dblpaixggah}
+ODIN: An Object Detection and Instance Segmentation Diagnosis Framework | Rocio Nahime Torres {Rocio Nahime Torres Dblpcaaxihfb}; Piero Fraternali {Piero Fraternali Dblpfxpierofraternali}; Jesus Romero {Jesus Romero Dblphfxbbaei}
+Shift Equivariance in Object Detection | Marco Manfredi {Marco Manfredi Dblpaaxjigj}; Yu Wang {Yu Wang Dblpacxfiijygf}
+Probabilistic Object Detection with an Ensemble of Experts | Dimity Miller {Dimity Miller Dblpcahxhech}
+EPrOD: Evolved Probabilistic Object Detector with Diverse Samples | Jaewoong Choi {Jaewoong Choi Dblpgdxbbeid}; Sungwook Lee {Sungwook Lee Dblpccxgbe}; Seunghyun Lee {Seunghyun Lee Dblpcdxhheyb}; Byung Cheol Song {Byung Cheol Song Dblpggxfdba}
+Probabilistic Object Detection via Deep Ensembles | Zongyao Lyu {Zongyao Lyu Dblpcicxbgje}; Nolan Gutierrez {Nolan Gutierrez Dblpchbxhfjg}; Aditya Rajguru {Aditya Rajguru Dblpcfgxfahb}; William J. Beksi {William J. Beksi Dblpbfbxjdhi}
+@session Organizers |
+@talk Organizing committee | David Hall {David Hall Dblpidxbcdiyd} [organizer]; Niko Sünderhauf {Niko Sünderhauf Dblpfbxehbb} [organizer]; Feras Dayoub {Feras Dayoub Dblpjixjhi} [organizer]; Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj} [organizer]; Chunhua Shen {Chunhua Shen Dblpfgxbghd} [organizer]

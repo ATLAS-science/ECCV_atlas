@@ -1,0 +1,8 @@
+# VOLI 2022, held with ECCV 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25069-9 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Object Detection in Aerial Images with Uncertainty-Aware Graph Network | Jongha Kim {Jongha Kim Dblpdchxddbj}; Jinheon Baek {Jinheon Baek Dblpcgcxgaad}; Sung Ju Hwang {Sung Ju Hwang Dblpfcxigfd}
+@session Organizers |
+@talk Organizing committee | Kaichun Mo {Kaichun Mo Dblpbhcxbcid} [organizer]; Yanchao Yang {Yanchao Yang Dblpiexigdhyb} [organizer]; Jiayuan Gu {Jiayuan Gu Dblpcbaxcecj} [organizer]; Shubham Tulsiani {Shubham Tulsiani Dblpbdfxggcd} [organizer]; Hongjing Lu {Hongjing Lu Dblpgjxeiic} [organizer]; Leonidas Guibas {Leonidas Guibas Dblpgxleonidasjguibas} [organizer]

@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Tighter Relaxations for Higher-Order Models Based on Generalized Roof Duality,Johan Fredriksson; Carl Olsson; Petter Strandmark; Fredrik Kahl,,,higherorder2012.txt
+1,2012,paper,Approximate Envelope Minimization for Curvature Regularity,Stefan Heber; René Ranftl; Thomas Pock,,,higherorder2012.txt
+1,2012,paper,Relating Things and Stuff by High-Order Potential Modeling,Byung-soo Kim; Min Sun; Pushmeet Kohli; Silvio Savarese,,,higherorder2012.txt
+1,2012,paper,Submodular Relaxation for MRFs with High-Order Potentials,Anton Osokin; Dmitry P. Vetrov,,,higherorder2012.txt
+1,2012,paper,Adjacency Matrix Construction Using Sparse Coding for Label Propagation,Haixia Zheng; Horace H. S. Ip; Liang Tao,,,higherorder2012.txt
+1,2012,paper,Climbing: A Unified Approach for Global Constraints on Hierarchical Segmentation,Bangalore Ravi Kiran; Jean Serra; Jean Cousty,,,higherorder2012.txt
+1,2012,session,Organizers,,,,higherorder2012.txt
+1,2012,talk,Organizing committee,Karteek Alahari (organizer); Dhruv Batra (organizer); Srikumar Ramalingam (organizer); Nikos Paragios (organizer); Rich Zemel (organizer),Organizers,,higherorder2012.txt

@@ -1,0 +1,20 @@
+# VISART 2016, held with ECCV 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+The Art of Detection | Elliot J. Crowley {Elliot J. Crowley Dblpbfhxdgab}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+A Streamlined Photometric Stereo Framework for Cultural Heritage | Chia-Kai Yeh {Chia-Kai Yeh Dblpbifxhihd}; Nathan Matsuda {Nathan Matsuda Dblpbffxfdff}; Xiang Huang {Xiang Huang Dblpbgxbageyg}; Fengqiang Li {Fengqiang Li Dblpbdexjiae}; Marc Walton {Marc Walton Dblpbhjxaehi}; Oliver Cossairt {Oliver Cossairt Dblpdhxdfae}
+Visual Link Retrieval in a Database of Paintings | Benoit Seguin {Benoit Seguin Dblpbifxhjba}; Carlotta Striolo {Carlotta Striolo Dblpbifxhiih}; Isabella diLenardo {Isabella diLenardo Dblpbifxhiee}; Frédéric Kaplan {Frédéric Kaplan Dblpggxddef}
+Hot Tiles: A Heat Diffusion Based Descriptor for Automatic Tile Panel Assembly | Susana Brandão {Susana Brandão Dblpbbhxdcbi}; Manuel Marques {Manuel Marques Dblpacxgfbe}
+Novel Methods for Analysis and Visualization of Saccade Trajectories | Thomas C. Kübler {Thomas C. Kübler Dblpaexbaaea}; Wolfgang Fuhl {Wolfgang Fuhl Dblpbghxcaff}; Raphael Rosenberg {Raphael Rosenberg Dblpbghxighj}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}; Enkelejda Kasneci {Enkelejda Kasneci Dblpaixbgba}
+Adversarial Training for Sketch Retrieval | Antonia Creswell {Antonia Creswell Dblpbidxgghf}; Anil Anthony Bharath {Anil Anthony Bharath Dblphbxedbj}
+Convolutional Sketch Inversion | Yagmur Güçlütürk {Yagmur Güçlütürk Dblpajxihea}; Umut Güçlü {Umut Güçlü Dblpacxihed}; Rob van Lier {Rob van Lier Dblpbicxcbid}; Marcel A. J. van Gerven {Marcel A. J. van Gerven Dblpbcxgfgf}
+Detecting People in Artwork with CNNs | Nicholas Westlake {Nicholas Westlake Dblpbifxhiig}; Hongping Cai {Hongping Cai Dblpbixghag}; Peter Hall {Peter Hall Dblphxpetermhall}
+Transferring Neural Representations for Low-Dimensional Indexing of Maya Hieroglyphic Art | Edgar Roman-Rangel {Edgar Roman-Rangel Dblpbfxjfja}; Gulcan Can {Gulcan Can Dblpbcaxcdbi}; Stéphane Marchand-Maillet {Stéphane Marchand-Maillet Dblpdcxdicf}; Rui Hu {Rui Hu Dblpaixdhbcyba}; Carlos Pallan Gayol {Carlos Pallan Gayol Dblpiexjfij}; Guido Krempel {Guido Krempel Dblpbfdxcdce}; Jakub Spotak {Jakub Spotak Dblpbgexaghe}; Jean-Marc Odobez {Jean-Marc Odobez Dblpjixbcai}; Daniel Gatica-Perez {Daniel Gatica-Perez Dblpffxbdci}
+Dynamic Narratives for Heritage Tour | Anurag Ghosh {Anurag Ghosh Dblpacxhjii}; Yash Patel {Yash Patel Dblpcbxfjhf}; Mohak Sukhwani {Mohak Sukhwani Dblpbhcxbahi}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}
+Convolutional Neural Networks as a Computational Model for the Underlying Processes of Aesthetics Perception | Joachim Denzler {Joachim Denzler Dblpdxjoachimdenzler}; Erik Rodner {Erik Rodner Dblpjaxfeci}; Marcel Simon {Marcel Simon Dblpbfexghia}
+Pose and Pathosformel in Aby Warburg's Bilderatlas | Leonardo Impett {Leonardo Impett Dblpbebxgaeh}; Sabine Süsstrunk {Sabine Süsstrunk Dblpsxssusstrunk}
+A New Database and Protocol for Image Reuse Detection | Furkan Isikdogan {Furkan Isikdogan Dblpbgexgcdj}; Ilhan Adiyaman {Ilhan Adiyaman Dblpbifxhigf}; Alkim Almila Akdag Salah {Alkim Almila Akdag Salah Dblpjfxhgga}; Albert Ali Salah {Albert Ali Salah Dblphfxeiei}
+@session Organizers |
+@talk Organizing committee | Joao Paulo Costeira {Joao Paulo Costeira Dblpbaxiih} [organizer]; Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj} [organizer]; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh} [organizer]; Ahmed Elgammal {Ahmed Elgammal Dblpexahmedmelgammal} [organizer]; Peter Hall [organizer]; Ann-Sophie Lehmann {Ann-Sophie Lehmann Dblpbddxjhhi} [organizer]; Hans Brandhorst {Hans Brandhorst Dblpccdxahfe} [organizer]; Emily L. Spratt {Emily L. Spratt Dblpbfdxcagj} [organizer]

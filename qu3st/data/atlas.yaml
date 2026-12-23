@@ -1,0 +1,23 @@
+# Settings of the QU3ST atlas. It has no repository of its own: it lives in
+# the folder qu3st/ of the ECCV atlas, and its page is docs/qu3st/
+# (build: ATLAS_SUB=qu3st). Made by tools/import_workshops.py.
+id: qu3st
+short: "QU3ST"
+name: "QU3ST Workshop: 2.5D Sensing Technologies in Motion, the Quest for 3D"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ECCV_atlas
+site: https://atlas-science.github.io/ECCV_atlas/qu3st/
+intro: >-
+  Every circle is a person who took part in QU3ST, the QU3ST Workshop: 2.5D Sensing Technologies in Motion, the Quest for 3D.
+  It is about moving cameras that measure depth.
+  It was held together with ECCV, the European Conference on Computer Vision (2012), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

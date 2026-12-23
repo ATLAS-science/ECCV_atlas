@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,1996,paper,Report on the 1996 International Workshop on Object Representation in Computer Vision,Jean Ponce; Martial Hebert; Andrew Zisserman,,,objrep1996.txt
+1,1996,paper,From an Intensity Image to 3-D Segmented Descriptions,Mourad Zerroug; Ramakant Nevatia,,,objrep1996.txt
+1,1996,paper,Recovering Generalized Cylinders by Monocular Vision,Patrick Sayd; Michel Dhome; Jean-Marc Lavest,,,objrep1996.txt
+1,1996,paper,Combinatorial Geometry for Shape Representation and Indexing,Stefan Carlsson,,,objrep1996.txt
+1,1996,paper,Representing Objects Using Topology,Charlie Rothwell; Joseph L. Mundy; Bill Hoffman,,,objrep1996.txt
+1,1996,paper,Curvature Based Signatures for Object Description and Recognition,Elli Angelopoulou; James P. Williams; Lawrence B. Wolff,,,objrep1996.txt
+1,1996,paper,On 3D Shape Synthesis,Heung-Yeung Shum; Martial Hebert; Katsushi Ikeuchi,,,objrep1996.txt
+1,1996,paper,Shape Constancy in Pictorial Relief,Jan J. Koenderink; Andrea J. van Doorn; Chris Christou; Joseph S. Lappin,,,objrep1996.txt
+1,1996,paper,Dimensionality of Illumination Manifolds in Appearance Matching,Shree K. Nayar; Hiroshi Murase,,,objrep1996.txt
+1,1996,paper,Learning Object Representation form Lighting Variations,Russell Epstein; Alan L. Yuille; Peter N. Belhumeur,,,objrep1996.txt
+1,1996,paper,Learning Appearance Models for Object Recognition,Arthur R. Pope; David G. Lowe,,,objrep1996.txt
+1,1996,paper,An Image Oriented CAD Approach,Cordelia Schmid; Philippe Bobet; Bart Lamiroy; Roger Mohr,,,objrep1996.txt
+1,1996,paper,An Experimental Comparison of Appearance and Geometric Model Based Recognition,Joseph L. Mundy; A. Liu; Nic Pillow; Andrew Zisserman; S. Abdallah; Sven Utcke; Shree K. Nayar; Charlie Rothwell,,,objrep1996.txt
+1,1996,paper,Virtualized Reality: Being Mobile in a Visual Scene,Takeo Kanade; P. J. Narayanan; Peter Rander,,,objrep1996.txt
+1,1996,paper,Generic Shape Learning and Recognition,Alexandre R. J. François; Gérard G. Medioni,,,objrep1996.txt
+1,1996,paper,A Hybrid Approach to 3D Representation,Nigel Ayoung-Chee; Gregory Dudek; Frank P. Ferrie,,,objrep1996.txt
+1,1996,paper,Finding Pictures of Objects in Large Collections of Images,David A. Forsyth; Jitendra Malik; Margaret M. Fleck; Hayit Greenspan; Thomas K. Leung; Serge J. Belongie; Chad Carson; Christoph Bregler,,,objrep1996.txt
+1,1996,paper,Beyond the Hough Transform: Further Properties of the R-theta Mapping and Their Applications,Mark W. Wright; Andrew W. Fitzgibbon; Peter J. Giblin; Robert B. Fisher,,,objrep1996.txt
+1,1996,paper,Non-Euclidean Object Representations for Calibration-Free Video Overlay,Kiriakos N. Kutulakos; James R. Vallino,,,objrep1996.txt
+1,1996,session,Organizers,,,,objrep1996.txt
+1,1996,talk,Organizing committee,Jean Ponce (organizer); Andrew Zisserman (organizer); Martial Hebert (organizer),Organizers,,objrep1996.txt

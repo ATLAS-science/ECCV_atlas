@@ -1,0 +1,14 @@
+# Optical Flow and Stereo 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33868-7 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Combining Monocular Geometric Cues with Traditional Stereo Cues for Consumer Camera Stereo | Adarsh Kowdle {Adarsh Kowdle Dblpcfxibah}; Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+Quality Assessment of Non-dense Image Correspondences | Anita Sellent {Anita Sellent Dblpibxgdcg}; Jochen Wingbermühle {Jochen Wingbermühle Dblpbfxcbha}
+A Complete Confidence Framework for Optical Flow | Patricia Márquez-Valle {Patricia Márquez-Valle Dblpjbxbahib}; Debora Gil {Debora Gil Dblpcfxbbdi}; Aura Hernández-Sabaté {Aura Hernández-Sabaté Dblpaaxddaa}
+An Improved Stereo Matching Algorithm with Ground Plane and Temporal Smoothness Constraints | Cevahir Çigla {Cevahir Çigla Dblphgxdbea}; A. Aydin Alatan {A. Aydin Alatan Dblpaixegdj}
+On the Evaluation of Scene Flow Estimation | Philippos Mordohai {Philippos Mordohai Dblpbaxgbi}
+Analysis of KITTI Data for Stereo Analysis with Stereo Confidence Measures | Ralf Haeusler {Ralf Haeusler Dblpjixbabh}; Reinhard Klette {Reinhard Klette Dblpkxreinhardklette}
+Lessons and Insights from Creating a Synthetic Optical Flow Benchmark | Jonas Wulff {Jonas Wulff Dblphjxhaja}; Daniel J. Butler {Daniel J. Butler Dblpbbjxbfad}; Garrett B. Stanley {Garrett B. Stanley Dblpdbxbbdc}; Michael J. Black {Michael J. Black Dblpbxmichaeljblack}
+@session Organizers |
+@talk Organizing committee | Daniel Kondermann {Daniel Kondermann Dblpbbxgdha} [organizer]; Bernd Jähne {Bernd Jähne Dblpjhxgbac} [organizer]; Daniel Scharstein {Daniel Scharstein Dblpsxdanielscharstein} [organizer]

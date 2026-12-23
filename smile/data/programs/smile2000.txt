@@ -1,0 +1,23 @@
+# SMILE 2000, held with ECCV 2000
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-45296-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-45296-6 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Pursuing Reality with Image-Based Modeling, Rendering, and Lighting | Paul E. Debevec {Paul E. Debevec Dblpdxpauledebevec}
+Frame Decimation for Structure and Motion | David Nistér {David Nistér Dblpahxbfdd}
+Stabilizing Image Mosaicing by Model Selection | Yasushi Kanazawa {Yasushi Kanazawa Dblpgcxgddj}; Ken-ichi Kanatani {Ken-ichi Kanatani Dblpkxkenichikanatani}
+On Computing Metric Upgrades of Projective Reconstructions Under the Rectangular Pixel Assumption | Jean Ponce {Jean Ponce Dblppxjeanponce}
+A Progressive Scheme for Stereo Matching | Zhengyou Zhang {Zhengyou Zhang Dblphdxfaed}; Ying Shan {Ying Shan Dblpgixfjba}
+Panel Session on Computations and Algorithms | Bill Triggs {Bill Triggs Dblpejxbgcc}; David Nistér {David Nistér Dblpahxbfdd}; Ken-ichi Kanatani {Ken-ichi Kanatani Dblpkxkenichikanatani}; Jean Ponce {Jean Ponce Dblppxjeanponce}; Zhengyou Zhang {Zhengyou Zhang Dblphdxfaed}
+Rendering with Non-uniform Approximate Concentric Mosaics | Jinxiang Chai {Jinxiang Chai Dblpgcxbfig}; Sing Bing Kang {Sing Bing Kang Dblpkxsingbingkang}; Heung-Yeung Shum {Heung-Yeung Shum Dblpsxharryshum}
+Volumetric Warping for Voxel Coloring on an Infinite Domain | Gregory G. Slabaugh {Gregory G. Slabaugh Dblpsxgregorygslabaugh}; Thomas Malzbender {Thomas Malzbender Dblphcxdgie}; W. Bruce Culbertson {W. Bruce Culbertson Dblpgdxbcdb}
+A Compact Model for Viewpoint Dependent Texture Synthesis | Alexey Zalesny {Alexey Zalesny Dblpcgxcgia}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Augmented Reality Using Uncalibrated Video Sequences | Kurt Cornelis {Kurt Cornelis Dblpeexcgcf}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Maarten Vergauwen {Maarten Vergauwen Dblpaixdeji}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Panel Session on Visual Scene Representation | Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Sing Bing Kang {Sing Bing Kang Dblpkxsingbingkang}; Gregory G. Slabaugh {Gregory G. Slabaugh Dblpsxgregorygslabaugh}; Kurt Cornelis {Kurt Cornelis Dblpeexcgcf}; Paul E. Debevec {Paul E. Debevec Dblpdxpauledebevec}
+Geometry and Texture from Thousands of Images | John Phillip Mellor {John Phillip Mellor Dblpbjjxfdgj}
+VideoPlus: A Method for Capturing the Structure and Appearance of Immersive Environments | Camillo J. Taylor {Camillo J. Taylor Dblptxcamillojtaylor}
+Eyes from Eyes | Patrick Baker {Patrick Baker Dblpjbxejdi}; Robert Pless {Robert Pless Dblphgxbjgh}; Cornelia Fermüller {Cornelia Fermüller Dblpfxcorneliafermuller}; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+Sequential Localisation and Map-Building in Computer Vision and Robotics | Andrew J. Davison {Andrew J. Davison Dblpdxandrewjdavison}; Nobuyuki Kita {Nobuyuki Kita Dblpggxfggd}
+Panel Session on Extended Environments | Tomás Pajdla {Tomás Pajdla Dblppxtomaspajdla}; J. P. Mellor {J. P. Mellor Dblpggxbhc}; Camillo J. Taylor {Camillo J. Taylor Dblptxcamillojtaylor}; Tomás Brodský {Tomás Brodský Dblphhxehhf}; Andrew J. Davison {Andrew J. Davison Dblpdxandrewjdavison}
+@session Organizers |
+@talk Organizing committee | Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]; Luc Van Gool {Luc Van Gool Dblpgbxfabh} [organizer]; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman} [organizer]; Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon} [organizer]

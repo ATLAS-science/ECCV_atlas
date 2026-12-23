@@ -1,0 +1,10 @@
+# GMCV 2014, held with ECCV 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16181-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+MAP-Inference on Large Scale Higher-Order Discrete Graphical Models by Fusion Moves | Jörg Hendrik Kappes {Jörg Hendrik Kappes Dblpbjxghgc}; Thorsten Beier {Thorsten Beier Dblpfjxbahhb}; Christoph Schnörr {Christoph Schnörr Dblpfjxfccg}
+Feedback Loop Between High Level Semantics and Low Level Vision | Varun K. Nagaraja {Varun K. Nagaraja Dblpbgaxdgea}; Vlad I. Morariu {Vlad I. Morariu Dblpchxgghb}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+How to Supervise Topic Models | Cheng Zhang {Cheng Zhang Dblpicxgdieyf}; Hedvig Kjellström {Hedvig Kjellström Dblpkxhedvigkjellstrom}
+@session Organizers |
+@talk Organizing committee | Michael Yang {Michael Yang Dblpbhxjhh} [organizer]; Qinfeng (Javen) Shi {Qinfeng (Javen) Shi Dblpfbxfiae} [organizer]; Sebastian Nowozin {Sebastian Nowozin Dblpbfxcdbc} [organizer]

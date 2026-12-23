@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Real-Time 2nd-Order Gaze Metrics,Andrew T. Duchowski; Krzysztof Krejtz; Izabela Krejtz,,,eyewear2024.txt
+1,2024,paper,Normalized Validity Scores for DNNs in Regression Based Eye Feature Extraction and Real-Time Models for the Raspberry Pi,Wolfgang Fuhl,,,eyewear2024.txt
+1,2024,paper,Helios: An Extremely Low Power Event-Based Gesture Recognition for Always-on Smart Eyewear,Prarthana Bhattacharyya; Joshua Mitton; Ryan Page; Owen Morgan; Ben Menzies; Gabriel Homewood; Kemi Jacobs; Paolo Baesso; Dave Trickett; Chris Mair; Taru Muhonen; Rory Clark; Louis Berridge; Richard Vigars; Iain Wallace,,,eyewear2024.txt
+1,2024,paper,CondSeg: Ellipse Estimation of Pupil and Iris via Conditioned Segmentation,Zhuang Jia; Jiangfan Deng; Liying Chi; Xiang Long; Daniel K. Du,,,eyewear2024.txt
+1,2024,paper,Towards Unsupervised Eye-Region Segmentation for Eye Tracking,Jiangfan Deng; Zhuang Jia; Zhaoxue Wang; Xiang Long; Daniel K. Du,,,eyewear2024.txt
+1,2024,paper,"Towards Low-Power, High-Frequency Gaze Direction Tracking with an Event-Camera",Yvonne Vullers; Luna Gava; Arren Glover; Chiara Bartolozzi,,,eyewear2024.txt
+1,2024,paper,Towards Resource-Aware Visual Inertial SLAM,Giovanni Affatato; Marco Paracchini; Francesca Palermo; Diana Trojaniello; Tommaso Ongarello; Marco Marcon; Stefano Tubaro,,,eyewear2024.txt
+1,2024,paper,Evaluating Human Pose Estimation Algorithms for Resource-Constrained Smart Eyewear Device,Hao Quan; Francesca Palermo; Simone Mentasti; Diana Trojaniello; Matteo Matteucci,,,eyewear2024.txt
+1,2024,paper,Ultra-Efficient On-Device Object Detection on AI-Integrated Smart Glasses with TinyissimoYOLO,Julian Moosmann; Pietro Bonazzi; Yawei Li; Sizhen Bian; Philipp Mayer; Luca Benini; Michele Magno,,,eyewear2024.txt
+1,2024,paper,Towards Real-Time Online Egocentric Action Recognition on Smart Eyewear,Riccardo Santambrogio; Federico Caspani; Greta Corti; Francesca Palermo; Simone Mentasti; Diana Trojaniello; Matteo Matteucci,,,eyewear2024.txt
+1,2024,paper,High-Frequency Near-Eye Ground Truth for Event-Based Eye Tracking,Andrea Simpsi; Andrea Aspesi; Simone Mentasti; Luca Merigo; Tommaso Ongarello; Matteo Matteucci,,,eyewear2024.txt
+1,2024,session,Organizers,,,,eyewear2024.txt
+1,2024,talk,Organizing committee,Francesca Palermo (organizer); Giulio Marano (organizer); Luca Merigo (organizer); Diana Trojaniello (organizer); Simone Mentasti (organizer); Matteo Matteucci (organizer),Organizers,,eyewear2024.txt

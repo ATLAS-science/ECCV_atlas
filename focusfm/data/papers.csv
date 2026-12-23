@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,FABRIC: Personalizing Diffusion Models with Iterative Feedback,Dimitri von Rütte; Elisabetta Fedele; Jonathan Thomm; Lukas Wolf,,,focusfm2024.txt
+1,2024,paper,TaskCLIP: Extend Large Vision-Language Model for Task Oriented Object Detection,Hanning Chen; Wenjun Huang; Yang Ni; Sanggeon Yun; Yezi Liu; Fei Wen; Alvaro Velasquez; Hugo Latapie; Mohsen Imani,,,focusfm2024.txt
+1,2024,session,Organizers,,,,focusfm2024.txt
+1,2024,talk,Organizing committee,Antonio Alliegro (organizer); Francesca Pistilli (organizer); Songyou Peng (organizer); Biplab Banerjee (organizer); Gabriela Csurka (organizer); Giuseppe Averta (organizer),Organizers,,focusfm2024.txt

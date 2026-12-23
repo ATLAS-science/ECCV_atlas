@@ -1,0 +1,15 @@
+# Re-Id 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Learning Implicit Transfer for Person Re-identification | Tamar Avraham {Tamar Avraham Dblpjexccca}; Ilya Gurvich {Ilya Gurvich Dblphfxbabag}; Michael Lindenbaum {Michael Lindenbaum Dblpdfxgbic}; Shaul Markovitch {Shaul Markovitch Dblpmxshaulmarkovitch}
+Person Re-identification: What Features Are Important? | Chunxiao Liu {Chunxiao Liu Dblphaxhhc}; Shaogang Gong {Shaogang Gong Dblpbhxedij}; Chen Change Loy {Chen Change Loy Dblpabxfiff}; Xinggang Lin {Xinggang Lin Dblpcgxcbei}
+Towards Person Identification and Re-identification with Attributes | Ryan Layne {Ryan Layne Dblpbbjxbeje}; Timothy M. Hospedales {Timothy M. Hospedales Dblpdcxdfef}; Shaogang Gong {Shaogang Gong Dblpbhxedij}
+Local Descriptors Encoded by Fisher Vectors for Person Re-identification | Bingpeng Ma {Bingpeng Ma Dblpgcxbicc}; Yu Su {Yu Su Dblpdixbahayd}; Frédéric Jurie {Frédéric Jurie Dblpdexeich}
+Re-identification of Pedestrians in Crowds Using Dynamic Time Warping | Damien Simonnet {Damien Simonnet Dblpdcxbaiid}; Michal Lewandowski {Michal Lewandowski Dblpaexggai}; Sergio A. Velastin {Sergio A. Velastin Dblpiexfhgd}; James Orwell {James Orwell Dblpgbxcfji}; Esin Turkbeyler {Esin Turkbeyler Dblpedxbaiid}
+Re-identification with RGB-D Sensors | Igor Barros Barbosa {Igor Barros Barbosa Dblpbbjxbfdg}; Marco Cristani {Marco Cristani Dblpfixcibb}; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh}; Loris Bazzani {Loris Bazzani Dblphgxheae}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Identity Inference: Generalizing Person Re-identification Scenarios | Svebor Karaman {Svebor Karaman Dblphjxidbh}; Andrew D. Bagdanov {Andrew D. Bagdanov Dblpgexdjdf}
+A General Method for Appearance-Based People Search Based on Textual Queries | Riccardo Satta {Riccardo Satta Dblpdixjghc}; Giorgio Fumera {Giorgio Fumera Dblpcjxehhj}; Fabio Roli {Fabio Roli Dblpcixijg}
+@session Organizers |
+@talk Organizing committee | Marco Cristani {Marco Cristani Dblpfixcibb} [organizer]; Shaogang Gong {Shaogang Gong Dblpbhxedij} [organizer]; Yan Shuicheng {Yan Shuicheng Dblpyxshuichengyan} [organizer]

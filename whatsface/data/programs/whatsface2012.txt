@@ -1,0 +1,23 @@
+# What's in a Face 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33868-7 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Modeling and Detection of Wrinkles in Aging Human Faces Using Marked Point Processes | Nazre Batool {Nazre Batool Dblpbbjxbfee}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+How Does Aging Affect Facial Components? | Charles Otto {Charles Otto Dblpjgxdfji}; Hu Han {Hu Han Dblpadxgefbyb}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+Spatio-Temporal Multifeature for Facial Analysis | Zahid Riaz {Zahid Riaz Dblpdaxfdej}; Michael Beetz {Michael Beetz Dblpbxmichaelbeetz}
+The Role of Facial Regions in Evaluating Social Dimensions | David Masip Rodo {David Masip Rodo Dblpaixejbj}; Alexander Todorov {Alexander Todorov Dblpdbxhcch}; Jordi Vitrià Marca {Jordi Vitrià Marca Dblpebxhf}
+Illumination Normalization Using Self-lighting Ratios for 3D2D Face Recognition | Xi Zhao {Xi Zhao Dblpjfxgdccyb}; Shishir K. Shah {Shishir K. Shah Dblpifxigbd}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}
+Robust Learning from Normals for 3D Face Recognition | Ioannis Marras {Ioannis Marras Dblpfdxcjag}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Georgios Tzimiropoulos {Georgios Tzimiropoulos Dblpadxdchd}
+Coupled Marginal Fisher Analysis for Low-Resolution Face Recognition | Stephen Siena {Stephen Siena Dblpbbjxbeej}; Vishnu Naresh Boddeti {Vishnu Naresh Boddeti Dblpffxgjii}; B. V. K. Vijaya Kumar {B. V. K. Vijaya Kumar Dblphexbhjj}
+Exploring Bag of Words Architectures in the Facial Expression Domain | Karan Sikka {Karan Sikka Dblpbbjxbejj}; Tingfan Wu {Tingfan Wu Dblpjixdcde}; Joshua M. Susskind {Joshua M. Susskind Dblpbdcxhhjh}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}
+Kernel Conditional Ordinal Random Fields for Temporal Segmentation of Facial Action Units | Ognjen Rudovic {Ognjen Rudovic Dblpfdxcb}; Vladimir Pavlovic {Vladimir Pavlovic Dblpjixcfag}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Exploring the Facial Expression Perception-Production Link Using Real-Time Automated Facial Expression Recognition | David M. Deriso {David M. Deriso Dblpbbjxbege}; Joshua M. Susskind {Joshua M. Susskind Dblpbdcxhhjh}; Jim Tanaka {Jim Tanaka Dblpbbjxbfbd}; Piotr Winkielman {Piotr Winkielman Dblpgixhcbd}; John D. Herrington {John D. Herrington Dblpcgxbbdie}; Robert T. Schultz {Robert T. Schultz Dblpfjxddef}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}
+Understanding Critical Factors in Appearance-Based Gender Categorization | Enrico Grosso {Enrico Grosso Dblpejxgdei}; Andrea Lagorio {Andrea Lagorio Dblpedxdadg}; Luca Pulina {Luca Pulina Dblpdfxghcj}; Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf}
+Facial Landmarking: Comparing Automatic Landmarking Methods with Applications in Soft Biometrics | Amrutha Sethuram {Amrutha Sethuram Dblphcxcdd}; Karl Ricanek {Karl Ricanek Dblpdjxgaj}; Jason M. Saragih {Jason M. Saragih Dblpcbxdfja}; Chris Boehnen {Chris Boehnen Dblpghxcjfc}
+Gender Recognition Using Cognitive Modeling | Jens Fagertun {Jens Fagertun Dblpbexhdif}; Tobias Andersen {Tobias Andersen Dblpbbjxbfbg}; Rasmus Reinhold Paulsen {Rasmus Reinhold Paulsen Dblphbxhbgh}
+Periocular Recognition Using Retinotopic Sampling and Gabor Decomposition | Fernando Alonso-Fernandez {Fernando Alonso-Fernandez Dblphdxfcgh}; Josef Bigün {Josef Bigün Dblpigxbfai}
+Exploiting Perception for Face Analysis: Image Abstraction for Head Pose Estimation | Anant Vidur Puri {Anant Vidur Puri Dblpbbgxihjg}; Brejesh Lall {Brejesh Lall Dblpehxeica}
+Complex Bingham Distribution for Facial Feature Detection | Eslam A. Mostafa {Eslam A. Mostafa Dblpbbgxihie}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+@session Organizers |
+@talk Organizing committee | Arun Ross {Arun Ross Dblprxarunross} [organizer]; Alice O’Toole {Alice O’Toole Dblpdfxdiih} [organizer]; Maja Pantic {Maja Pantic Dblppxmajapantic} [organizer]; Antitza Dantcheva {Antitza Dantcheva Dblpbdxcjig} [organizer]; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif} [organizer]

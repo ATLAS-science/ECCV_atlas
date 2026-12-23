@@ -1,0 +1,9 @@
+# 3DPW 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66096-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Predicting Camera Viewpoint Improves Cross-Dataset Generalization for 3D Human Pose Estimation | Zhe Wang {Zhe Wang Dblphfxdbfiybd}; Daeyun Shin {Daeyun Shin Dblpbgjxeibc}; Charless C. Fowlkes {Charless C. Fowlkes Dblpjaxebfh}
+Beyond Weak Perspective for Monocular 3D Human Pose Estimation | Imry Kissos {Imry Kissos Dblpbjbxcgab}; Lior Fritz {Lior Fritz Dblpbjixbdba}; Matan Goldman {Matan Goldman Dblpcebxfcec}; Omer Meir {Omer Meir Dblpbhgxbeaj}; Eduard Oks {Eduard Oks Dblpghxjaa}; Mark Kliger {Mark Kliger Dblpcaxcdhd}
+@session Organizers |
+@talk Organizing committee | Gerard Pons-Moll {Gerard Pons-Moll Dblpggxigfc} [organizer]; Angjoo Kanazawa {Angjoo Kanazawa Dblpbbjxbdaf} [organizer]; Michael J. Black {Michael J. Black Dblpbxmichaeljblack} [organizer]; Aymen Mir {Aymen Mir Dblpcgaxabaj} [organizer]

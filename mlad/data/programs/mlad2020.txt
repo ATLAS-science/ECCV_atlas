@@ -1,0 +1,8 @@
+# MLAD 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66096-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Geographically Local Representation Learning with a Spatial Prior for Visual Localization | Zimin Xia {Zimin Xia Dblpcdjxhebe}; Olaf Booij {Olaf Booij Dblpdcxcaab}; Marco Manfredi {Marco Manfredi Dblpaaxjigj}; Julian F. P. Kooij {Julian F. P. Kooij Dblpfgxhbfi}
+@session Organizers |
+@talk Organizing committee | Patrick Wenzel {Patrick Wenzel Dblpccdxeihd} [organizer]; Niclas Zeller {Niclas Zeller Dblpbhcxcbed} [organizer]; Nan Yang {Nan Yang Dblpfbxbgcjyh} [organizer]; Rui Wang {Rui Wang Dblpagxccjdydh} [organizer]; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers} [organizer]

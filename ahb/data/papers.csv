@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Action Anticipation by Predicting Future Dynamic Images,Cristian Rodriguez Opazo; Basura Fernando; Hongdong Li,,,ahb2018.txt
+1,2018,paper,Predicting Action Tubes,Gurkirt Singh; Suman Saha; Fabio Cuzzolin,,,ahb2018.txt
+1,2018,paper,Forecasting Hands and Objects in Future Frames,Chenyou Fan; Jangwon Lee; Michael S. Ryoo,,,ahb2018.txt
+1,2018,paper,RED: A Simple but Effective Baseline Predictor for the TrajNet Benchmark,Stefan Becker; Ronny Hug; Wolfgang Hübner; Michael Arens,,,ahb2018.txt
+1,2018,paper,Joint Future Semantic and Instance Segmentation Prediction,Camille Couprie; Pauline Luc; Jakob Verbeek,,,ahb2018.txt
+1,2018,paper,Context Graph Based Video Frame Prediction Using Locally Guided Objective,Prateep Bhattacharjee; Sukhendu Das,,,ahb2018.txt
+1,2018,paper,Convolutional Neural Network for Trajectory Prediction,Nishant Nikhil; Brendan Tran Morris,,,ahb2018.txt
+1,2018,paper,Action Alignment from Gaze Cues in Human-Human and Human-Robot Interaction,Nuno Ferreira Duarte; Mirko Rakovic; Jorge S. Marques; José Santos-Victor,,,ahb2018.txt
+1,2018,paper,Group LSTM: Group Trajectory Prediction in Crowded Scenarios,Niccolò Bisagno; Bo Zhang; Nicola Conci,,,ahb2018.txt
+1,2018,session,Organizers,,,,ahb2018.txt
+1,2018,talk,Organizing committee,Juergen Gall (organizer); Jan van Gemert (organizer); Kris Kitani (organizer),Organizers,,ahb2018.txt

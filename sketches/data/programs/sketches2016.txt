@@ -1,0 +1,12 @@
+# Visual Analysis of Sketches 2016, held with ECCV 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Face Recognition from Multiple Stylistic Sketches: Scenarios, Datasets, and Evaluation | Chunlei Peng {Chunlei Peng Dblpbeixicgj}; Nannan Wang {Nannan Wang Dblpbaxidfjyb}; Xinbo Gao {Xinbo Gao Dblpjjxefcc}; Jie Li {Jie Li Dblpbhxchadyb}
+Instance-Level Coupled Subspace Learning for Fine-Grained Sketch-Based Image Retrieval | Peng Xu {Peng Xu Dblpiexfigyf}; Qiyue Yin {Qiyue Yin Dblpbfexgedh}; Yonggang Qi {Yonggang Qi Dblpbdjxhaac}; Yi-Zhe Song {Yi-Zhe Song Dblpjixbgie}; Zhanyu Ma {Zhanyu Ma Dblpfgxibah}; Liang Wang {Liang Wang Dblpfgxeejjyb}; Jun Guo {Jun Guo Dblpcaexgcdb}
+IIIT-CFW: A Benchmark Database of Cartoon Faces in the Wild | Ashutosh Mishra {Ashutosh Mishra Dblpfjxgjda}; Shyam Nandan Rai {Shyam Nandan Rai Dblpbifxhieh}; Anand Mishra {Anand Mishra Dblpcgxcfhj}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}
+Identifying Emotions Aroused from Paintings | Xin Lu {Xin Lu Dblpbbxbjfcyg}; Neela Sawant {Neela Sawant Dblpfixgbhh}; Michelle G. Newman {Michelle G. Newman Dblpbcdxciid}; Reginald B. Adams Jr. {Reginald B. Adams Jr. Dblpacxicfj}; James Z. Wang {James Z. Wang Dblpwxjameszewang}; Jia Li {Jia Li Dblpcdxgjfayb}
+Fast Face Sketch Synthesis via KD-Tree Search | Yuqian Zhang {Yuqian Zhang Dblpbbhxjbca}; Nannan Wang {Nannan Wang Dblpbaxidfjyb}; Shengchuan Zhang {Shengchuan Zhang Dblpbgcxbage}; Jie Li {Jie Li Dblpbhxchadyb}; Xinbo Gao {Xinbo Gao Dblpjjxefcc}
+@session Organizers |
+@talk Organizing committee | Yi-Zhe Song {Yi-Zhe Song Dblpjixbgie} [organizer]; John Collomosse {John Collomosse Dblphcxefae} [organizer]; Metin Sezgin {Metin Sezgin Dblpefaxeaai} [organizer]; James Z. Wang {James Z. Wang Dblpwxjameszewang} [organizer]

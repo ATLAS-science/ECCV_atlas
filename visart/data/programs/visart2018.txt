@@ -1,0 +1,16 @@
+# VISART 2018, held with ECCV 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11012-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+What Was Monet Seeing While Painting? Translating Artworks to Photo-Realistic Images | Matteo Tomei {Matteo Tomei Dblpcdaxibei}; Lorenzo Baraldi {Lorenzo Baraldi Dblpbfixfhhf}; Marcella Cornia {Marcella Cornia Dblpbigxibjg}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
+Saliency-Driven Variational Retargeting for Historical Maps | Filippo Bergamasco {Filippo Bergamasco Dblphexjfff}; Arianna Traviglia {Arianna Traviglia Dblphfxbaefj}; Andrea Torsello {Andrea Torsello Dblpbbxcejb}
+Deep Transfer Learning for Art Classification Problems | Matthia Sabatelli {Matthia Sabatelli Dblpbgaxgede}; Mike Kestemont {Mike Kestemont Dblpecxbaahb}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}; Pierre Geurts {Pierre Geurts Dblpgjxebec}
+Reflecting on How Artworks Are Processed and Analyzed by Computer Vision | Sabine Lang {Sabine Lang Dblpcccxeigc}; Björn Ommer {Björn Ommer Dblpbbxeaji}
+Seeing the World Through Machinic Eyes: Reflections on Computer Vision in the Arts | Marijke Goeting {Marijke Goeting Dblpcdexedid}
+A Digital Tool to Understand the Pictorial Procedures of 17th Century Realism | Francesca Di Cicco {Francesca Di Cicco Dblpcdexeeea}; Lisa Wiersma {Lisa Wiersma Dblpcdexedgb}; Maarten W. A. Wijntjes {Maarten W. A. Wijntjes Dblpbcxdfjc}; Joris Dik {Joris Dik Dblpbcbxjcji}; Jeroen Stumpel {Jeroen Stumpel Dblpcdexedjf}; Sylvia C. Pont {Sylvia C. Pont Dblpjjxcgdd}
+How to Read Paintings: Semantic Art Understanding with Multi-modal Retrieval | Noa Garcia {Noa Garcia Dblpcagxggha}; George Vogiatzis {George Vogiatzis Dblpdgxcjij}
+Weakly Supervised Object Detection in Artworks | Nicolas Gonthier {Nicolas Gonthier Dblpccixgjhg}; Yann Gousseau {Yann Gousseau Dblpgfxgffg}; Saïd Ladjal {Saïd Ladjal Dblpiaxcefc}; Olivier Bonfait {Olivier Bonfait Dblpccixggic}
+Images of Image Machines. Visual Interpretability in Computer Vision for Art | Fabian Offert {Fabian Offert Dblpbiaxdhgc}
+@session Organizers |
+@talk Organizing committee | Stuart James {Stuart James Dblpbjxbaghd} [organizer]; Leonardo Impett {Leonardo Impett Dblpbebxgaeh} [organizer]; Peter Hall [organizer]; João Paulo Costeira {Joao Paulo Costeira Dblpbaxiih} [organizer]; Peter Bell {Peter Bell Dblpcfbxedgj} [organizer]; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh} [organizer]

@@ -1,0 +1,11 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:olivier-d-faugeras-dblpeixebed,Olivier D. Faugeras,Olivier Faugeras,1,0,0,0,0,1,0,2012,2012,2012,0,3,high,one spelling of the name
+name:florian-raudies-dblphixbhcf,Florian Raudies,,1,0,0,0,0,0,0,2012,2012,2012,1,0,high,one spelling of the name
+name:guy-a-orban-dblpdaxfdcg,Guy A. Orban,,1,0,0,0,0,0,0,2012,2012,2012,0,1,high,one spelling of the name
+name:heiko-neumann-dblpnxheikoneumann,Heiko Neumann,,1,0,0,0,0,0,0,2012,2012,2012,1,0,high,one spelling of the name
+name:james-a-bednar-dblpddxgfag,James A. Bednar,,1,0,0,0,0,0,0,2012,2012,2012,0,2,high,one spelling of the name
+name:simon-j-thorpe-dblpgfxfbdf,Simon J. Thorpe,,1,0,0,0,0,0,0,2012,2012,2012,0,4,high,one spelling of the name
+name:tobi-delbruck-dblpdxtobidelbruck,Tobi Delbruck,,1,0,0,0,0,0,0,2012,2012,2012,0,5,high,one spelling of the name
+name:yann-lecun-dblplxyannlecun,Yann LeCun,,1,0,0,0,0,0,0,2012,2012,2012,0,6,high,one spelling of the name
+name:yves-fregnac-dblpibxegfb,Yves Frégnac,,1,0,0,0,0,0,0,2012,2012,2012,0,7,high,one spelling of the name
+name:pierre-kornprobst-dblpjixccih,Pierre Kornprobst,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"

@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-vedaldi-dblpjjxcicf, dblp: "99/2825"}
+  - {id: name:andrzej-sluzek-dblpbaxdcd, dblp: "10/323"}
+  - {id: name:atsuto-maki-dblpdgxfeda, dblp: "36/5430"}
+  - {id: name:christopher-parker-dblpeaxbhhc, dblp: "40/1772"}
+  - {id: name:david-w-jacobs-dblpjxdavidwjacobs, dblp: "j/DavidWJacobs"}
+  - {id: name:gerhard-rigoll-dblphixcidf, dblp: "78/2835"}
+  - {id: name:gil-levi-dblpbfhxicgc, dblp: "157/8262"}
+  - {id: name:hao-zhou-dblpgdxhhiybb, dblp: "63/778-11"}
+  - {id: name:harald-hanselmann-dblpdjxjfbe, dblp: "39/9514"}
+  - {id: name:hermann-ney-dblpnxhermannney, dblp: "n/HermannNey"}
+  - {id: name:jiri-matas-dblpmxjirimatas, dblp: "m/JiriMatas"}
+  - {id: name:johan-johansson-dblpbhxifbf, dblp: "17/8515"}
+  - {id: name:julian-heuser-dblpbjaxcbag, dblp: "190/2106"}
+  - {id: name:kareem-omar-dblpbexeccg, dblp: "14/4226"}
+  - {id: name:karel-lenc-dblphixbbdeb, dblp: "78/11341"}
+  - {id: name:krystian-mikolajczyk-dblpjgxedd, dblp: "96/433"}
+  - {id: name:martin-solli-dblpehxgab, dblp: "47/601"}
+  - {id: name:matthew-daiter-dblpbigxhjij, dblp: "186/7989"}
+  - {id: name:michael-s-lew-dblpdbxjjc, dblp: "31/992"}
+  - {id: name:mohammadreza-babaee-dblpbddxcace, dblp: "133/2024"}
+  - {id: name:philipp-tiefenbacher-dblpbbhxicge, dblp: "117/8264"}
+  - {id: name:song-wu-dblpcdxbajcyd, dblp: "23/1092-3"}
+  - {id: name:tal-hassner-dblpgcxg, dblp: "62/6"}
+  - {id: name:timo-schulze-dblpefxbbbhe, dblp: "45/11174"}
+  - {id: name:tinne-tuytelaars-dblphjxcdic, dblp: "79/2382"}
+  - {id: name:torsten-sattler-dblpfbxjafe, dblp: "51/9054"}
+  - {id: name:vassileios-balntas-dblpbffxdcji, dblp: "155/3298"}

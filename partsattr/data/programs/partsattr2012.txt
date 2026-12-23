@@ -1,0 +1,12 @@
+# Parts and Attributes 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33885-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Discovering a Lexicon of Parts and Attributes | Subhransu Maji {Subhransu Maji Dblpjcxgfji}
+How Important Are "Deformable Parts" in the Deformable Parts Model? | Santosh Kumar Divvala {Santosh Kumar Divvala Dblpidxhgfi}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Bounding Part Scores for Rapid Detection with Deformable Part Models | Iasonas Kokkinos {Iasonas Kokkinos Dblpcbxejcc}
+Learning Compact Visual Attributes for Large-Scale Image Classification | Yu Su {Yu Su Dblpdixbahayd}; Frédéric Jurie {Frédéric Jurie Dblpdexeich}
+Unsupervised Learning of Discriminative Relative Visual Attributes | Shugao Ma {Shugao Ma Dblphaxebi}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}; Nazli Ikizler-Cinbis {Nazli Ikizler-Cinbis Dblpagxigbb}
+@session Organizers |
+@talk Organizing committee | Christoph H. Lampert {Christoph H. Lampert Dblpghxcbdg} [organizer]; Rogerio S. Feris {Rogerio S. Feris Dblpfxrogerioschmidtferis} [organizer]

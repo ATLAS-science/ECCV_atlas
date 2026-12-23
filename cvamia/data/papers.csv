@@ -1,0 +1,72 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Ultrasound Stimulated Vibro-acoustography,James F. Greenleaf; Mostafa Fatemi; Marek Belohlavek,,,cvamia2004.txt
+1,2004,paper,CT from an Unmodified Standard Fluoroscopy Machine Using a Non-reproducible Path,Chris L. Baker; Chris Debrunner; Mohamed Mahfouz; William A. Hoff; Jamon Bowen,,,cvamia2004.txt
+1,2004,paper,Three-Dimensional Object Reconstruction from Compton Scattered Gamma-Ray Data,Maï K. Nguyen; Tuong T. Truong; Jean-Luc Delarbre; N. Kitanine,,,cvamia2004.txt
+1,2004,paper,Cone-Beam Image Reconstruction by Moving Frames,Xiaochun Yang; Berthold K. P. Horn,,,cvamia2004.txt
+1,2004,paper,AQUATICS Reconstruction Software: The Design of a Diagnostic Tool Based on Computer Vision Algorithms,Andrea Giachetti; Gianluigi Zanetti,,,cvamia2004.txt
+1,2004,paper,Towards Automatic Selection of the Regularization Parameters in Emission Tomgraphy by Fourier Synthesis,P. Maréchal; Denis Mariano-Goulart; Luc Giraud; Serge Gratton,,,cvamia2004.txt
+1,2004,paper,Extraction of Myocardial Contractility Patterns from Short-Axes MR Images Using Independent Component Analysis,Avan Suinesiaputra; Alejandro F. Frangi; Mehmet Üzümcü; Johan H. C. Reiber; Boudewijn P. F. Lelieveldt,,,cvamia2004.txt
+1,2004,paper,Principal Geodesic Analysis on Symmetric Spaces: Statistics of Diffusion Tensors,P. Thomas Fletcher; Sarang C. Joshi,,,cvamia2004.txt
+1,2004,paper,Symmetric Geodesic Shape Averaging and Shape Interpolation,Brian B. Avants; James C. Gee,,,cvamia2004.txt
+1,2004,paper,Smoothing Impulsive Noise Using Nonlinear Diffusion Filtering,Omer Demirkaya,,,cvamia2004.txt
+1,2004,paper,Level Set and Region Based Surface Propagation for Diffusion Tensor MRI Segmentation,Mikaël Rousson; Christophe Lenglet; Rachid Deriche,,,cvamia2004.txt
+1,2004,paper,The Beltrami Flow over Triangulated Manifolds,Lucero Lopez Perez; Rachid Deriche; Nir A. Sochen,,,cvamia2004.txt
+1,2004,paper,Hierarchical Analysis of Low-Contrast Temporal Images with Linear Scale Space,Tomoya Sakai; Atsushi Imiya,,,cvamia2004.txt
+1,2004,paper,Segmentation of Medical Images with a Shape and Motion Model: A Bayesian Perspective,Julien Sénégas; Thomas Netsch; Chris A. Cocosco; Gunnar Lund; Alexander Stork,,,cvamia2004.txt
+1,2004,paper,A Multi-scale Geometric Flow for Segmenting Vasculature in MRI,Maxime Descoteaux; D. Louis Collins; Kaleem Siddiqi,,,cvamia2004.txt
+1,2004,paper,A 2D Fourier Approach to Deformable Model Segmentation of 3D Medical Images,Eric Berg; Mohamed Mahfouz; Christian Debrunner; William A. Hoff,,,cvamia2004.txt
+1,2004,paper,Automatic Rib Segmentation in CT Data,Joes Staal; Bram van Ginneken; Max A. Viergever,,,cvamia2004.txt
+1,2004,paper,"Efficient Initialization for Constrained Active Surfaces, Applications in 3D Medical Images",Roberto Ardon; Laurent D. Cohen,,,cvamia2004.txt
+1,2004,paper,An Information Fusion Method for the Automatic Delineation of the Bone-Soft Tissues Interface in Ultrasound Images,Vincent Daanen; Jerome Tonetti; Jocelyne Troccaz,,,cvamia2004.txt
+1,2004,paper,Multi-label Image Segmentation for Medical Applications Based on Graph-Theoretic Electrical Potentials,Leo J. Grady; Gareth Funka-Lea,,,cvamia2004.txt
+1,2004,paper,Three-Dimensional Mass Reconstruction in Mammography,Ling Shao; Michael Brady,,,cvamia2004.txt
+1,2004,paper,Segmentation of Abdominal Aortic Aneurysms with a Non-parametric Appearance Model,Sílvia Delgado Olabarriaga; Marcel Breeuwer; Wiro J. Niessen,,,cvamia2004.txt
+1,2004,paper,Probabilistic Spatial-Temporal Segmentation of Multiple Sclerosis Lesions,Allon Shahar; Hayit Greenspan,,,cvamia2004.txt
+1,2004,paper,Segmenting Cell Images: A Deterministic Relaxation Approach,Chee Sun Won; Jae Yeal Nam; Yoonsik Choe,,,cvamia2004.txt
+1,2004,paper,TIGER - A New Model for Spatio-temporal Realignment of FMRI Data,Peter R. Bannister; Michael Brady; Mark Jenkinson,,,cvamia2004.txt
+1,2004,paper,Robust Registration of 3-D Ultrasound Images Based on Gabor Filter and Mean-Shift Method,Feng Cen; Yifeng Jiang; Zhijun Zhang; Hung-Tat Tsui; Tze Kin Lau; Hongning Xie,,,cvamia2004.txt
+1,2004,paper,Deformable Image Registration by Adaptive Gaussian Forces,Vladimir Pekar; Evgeny Gladilin,,,cvamia2004.txt
+1,2004,paper,Statistical Imaging for Modeling and Identification of Bacterial Types,Sigal Trattner; Hayit Greenspan; Gabi Tepper; Shimon Abboud,,,cvamia2004.txt
+1,2004,paper,Assessment of Intrathoracic Airway Trees: Methods and In Vivo Validation,Kálmán Palágyi; Juerg Tschirren; Eric A. Hoffman; Milan Sonka,,,cvamia2004.txt
+1,2004,paper,Computer-Aided Measurement of Solid Breast Tumor Features on Ultrasound Images,Miguel Alemán-Flores; Patricia Alemán-Flores; Luis Álvarez-León; José Manuel Santana-Montesdeoca; Rafael Fuentes-Pavón; Agustín Trujillo-Pino,,,cvamia2004.txt
+1,2004,paper,Can a Continuity Heuristic Be Used to Resolve the Inclination Ambiguity of Polarized Light Imaging?,Luiza Larsen; Lewis D. Griffin,,,cvamia2004.txt
+1,2004,paper,Applications of Image Registration in Human Genome Research,Petr Matula; Michal Kozubek; Pavel Matula,,,cvamia2004.txt
+1,2004,paper,Fast Marching 3D Reconstruction of Interphase Chromosomes,Pavel Matula; Jan Hubený; Michal Kozubek,,,cvamia2004.txt
+1,2004,paper,Robust Extraction of the Optic Nerve Head in Optical Coherence Tomography,Artemas Herzog; Kim L. Boyer; Cynthia Roberts,,,cvamia2004.txt
+1,2004,paper,Scale-Space Diagnostic Criterion for Microscopic Image Analysis,Igor B. Gurevich; Dmitry Murashov,,,cvamia2004.txt
+1,2004,paper,Image Registration Neural System for the Analysis of Fundus Topology,Viktor K. Salakhutdinov; Yuri G. Smetanin; Dmitry Murashov; V. A. Gandurin,,,cvamia2004.txt
+1,2004,paper,Robust Identification of Object Elasticity,Huafeng Liu; Pengcheng Shi,,,cvamia2004.txt
+1,2004,session,Talks and panels,,,,cvamia2004.txt
+1,2004,keynote,Progress in Quantitative Cardiovascular Imaging,Johan H. C. Reiber,Talks and panels,,cvamia2004.txt
+1,2004,invited,"Wavelets, Fractals and Medical Image Analysis",Michael Unser,Talks and panels,,cvamia2004.txt
+1,2004,invited,Inverse Consistent Medical Image Registration,Gary E. Christensen,Talks and panels,,cvamia2004.txt
+1,2004,session,Organizers,,,,cvamia2004.txt
+1,2004,talk,Organizing committee,Milan Sonka (organizer); Ioannis A. Kakadiaris (organizer); Jan Kybic (organizer),Organizers,,cvamia2004.txt
+2,2006,paper,Melanoma Recognition Using Representative and Discriminative Kernel Classifiers,Tatiana Tommasi; Elisabetta La Torre; Barbara Caputo,,,cvamia2006.txt
+2,2006,paper,Detection of Connective Tissue Disorders from 3D Aortic MR Images Using Independent Component Analysis,Michael Sass Hansen; Fei Zhao; Honghai Zhang; Nicholas E. Walker; Andreas Wahle; Thomas D. Scholz; Milan Sonka,,,cvamia2006.txt
+2,2006,paper,Comparing Ensembles of Learners: Detecting Prostate Cancer from High Resolution MRI,Anant Madabhushi; Jianbo Shi; Michael D. Feldman; Mark Rosen; John Tomaszewski,,,cvamia2006.txt
+2,2006,paper,Accurate Measurement of Cartilage Morphology Using a 3D Laser Scanner,Nhon H. Trinh; Jonathan Lester; Braden C. Fleming; Glenn Tung; Benjamin B. Kimia,,,cvamia2006.txt
+2,2006,paper,Quantification of Growth and Motion Using Non-rigid Registration,Daniel Rueckert; Raghavendra Chandrashekara; Paul Aljabar; Kanwal K. Bhatia; James P. Boardman; Latha Srinivasan; Mary A. Rutherford; Leigh Dyet; A. David Edwards; Joseph V. Hajnal; Raad Mohiaddin,,,cvamia2006.txt
+2,2006,paper,Image Registration Accuracy Estimation Without Ground Truth Using Bootstrap,Jan Kybic; Daniel Smutek,,,cvamia2006.txt
+2,2006,paper,SIFT and Shape Context for Feature-Based Nonlinear Registration of Thoracic CT Images,Martin Urschler; Joachim Bauer; Hendrik Ditt; Horst Bischof,,,cvamia2006.txt
+2,2006,paper,Consistent and Elastic Registration of Histological Sections Using Vector-Spline Regularization,Ignacio Arganda-Carreras; Carlos Oscar Sánchez Sorzano; Roberto Marabini; José María Carazo; Carlos Ortiz-de-Solorzano; Jan Kybic,,,cvamia2006.txt
+2,2006,paper,Comparative Analysis of Kernel Methods for Statistical Shape Learning,Yogesh Rathi; Samuel Dambreville; Allen R. Tannenbaum,,,cvamia2006.txt
+2,2006,paper,Segmentation of Dynamic Emission Tomography Data in Projection Space,Evgeny Krestyannikov; Jussi Tohka; Ulla Ruotsalainen,,,cvamia2006.txt
+2,2006,paper,A Framework for Unsupervised Segmentation of Multi-modal Medical Images,Ayman El-Baz; Aly A. Farag; Asem M. Ali; Georgy L. Gimel'farb; Manuel Casanova,,,cvamia2006.txt
+2,2006,paper,An Integrated Algorithm for MRI Brain Images Segmentation,Yinghua Lu; Jianzhong Wang; Jun Kong; Baoxue Zhang; Jingdan Zhang,,,cvamia2006.txt
+2,2006,paper,Spatial Intensity Correction of Fluorescent Confocal Laser Scanning Microscope Images,Sang-Chul Lee; Peter Bajcsy,,,cvamia2006.txt
+2,2006,paper,Quasi-conformal Flat Representation of Triangulated Surfaces for Computerized Tomography,Eli Appleboim; Emil Saucan; Yehoshua Y. Zeevi,,,cvamia2006.txt
+2,2006,paper,Bony Structure Suppression in Chest Radiographs,Marco Loog; Bram van Ginneken,,,cvamia2006.txt
+2,2006,paper,A Minimally-Interactive Watershed Algorithm Designed for Efficient CTA Bone Removal,Horst K. Hahn; Markus T. Wenzel; Olaf Konrad-Verse; Heinz-Otto Peitgen,,,cvamia2006.txt
+2,2006,paper,Automatic Reconstruction of Dendrite Morphology from Optical Section Stacks,S. Urban; Sean M. O'Malley; B. Walsh; Alberto Santamaría-Pang; Peter Saggau; Costa M. Colbert; Ioannis A. Kakadiaris,,,cvamia2006.txt
+2,2006,paper,Modeling the Activity Pattern of the Constellation of Cardiac Chambers in Echocardiogram Videos,Shahram Ebadollahi; Shih-Fu Chang; Henry D. Wu,,,cvamia2006.txt
+2,2006,paper,A Study on the Influence of Image Dynamics and Noise on the JPEG 2000 Compression Performance for Medical Images,Peter Michael Goebel; Ahmed Nabil Belbachir; Michael Truppe,,,cvamia2006.txt
+2,2006,paper,Fast Segmentation of the Mitral Valve Leaflet in Echocardiography,Sébastien Martin; Vincent Daanen; Olivier Chavanon; Jocelyne Troccaz,,,cvamia2006.txt
+2,2006,paper,Three Dimensional Tissue Classifications in MR Brain Images,Runa Parveen; Cliff F. Ruff; Andrew Todd-Pokropek,,,cvamia2006.txt
+2,2006,paper,3-D Ultrasound Probe Calibration for Computer-Guided Diagnosis and Therapy,Michael Baumann; Vincent Daanen; Antoine Leroy; Jocelyne Troccaz,,,cvamia2006.txt
+2,2006,session,Talks and panels,,,,cvamia2006.txt
+2,2006,invited,Multi-Modality Breast CADx,Maryellen L. Giger,Talks and panels,,cvamia2006.txt
+2,2006,invited,Quantification of Growth and Motion Using Non-Rigid Registration,Daniel Rueckert,Talks and panels,,cvamia2006.txt
+2,2006,invited,Trends and Challenges in Medical Image Analysis,Ravikanth Malladi,Talks and panels,,cvamia2006.txt
+2,2006,session,Organizers,,,,cvamia2006.txt
+2,2006,talk,Organizing committee,Reinhard R. Beichel (organizer); Milan Sonka (organizer),Organizers,,cvamia2006.txt

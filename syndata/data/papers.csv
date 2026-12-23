@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,TONO: A Synthetic Dataset for Face Image Compliance to ISO/ICAO Standard,Guido Borghi; Annalisa Franco; Nicolò Di Domenico; Davide Maltoni,,,syndata2024.txt
+1,2024,paper,Improving Post-Earthquake Crack Detection Using Semi-Synthetic Generated Images,Piercarlo Dondi; Alessio Gullotti; Michele Inchingolo; Ilaria Senaldi; Chiara Casarotti; Luca Lombardi; Marco Piastra,,,syndata2024.txt
+1,2024,paper,DiffAugment: Diffusion Based Long-Tailed Visual Relationship Recognition,Parul Gupta; Tuan Nguyen; Abhinav Dhall; Munawar Hayat; Trung Le; Thanh-Toan Do,,,syndata2024.txt
+1,2024,paper,Neural Transcoding Vision Transformers for EEG-to-fMRI Synthesis,Romeo Lanzino; Federico Fontana; Luigi Cinque; Francesco Scarcello; Atsuto Maki,,,syndata2024.txt
+1,2024,paper,RoCOCO: Robustness Benchmark of MS-COCO to Stress-Test Image-Text Matching Models,Seulki Park; Daeho Um; Hajung Yoon; Sanghyuk Chun; Sangdoo Yun,,,syndata2024.txt
+1,2024,paper,NeRFmentation: Improving Monocular Depth Estimation with NeRF-Based Data Augmentation,Casimir Feldmann; Niall Siegenheim; Nikolas Hars; Lovro Rabuzin; Mert Ertugrul; Luca Wolfart; Marc Pollefeys; Zuria Bauer; Martin R. Oswald,,,syndata2024.txt
+1,2024,paper,Synthetic to Authentic: Transferring Realism to 3D Face Renderings for Boosting Face Recognition,Parsa Rahimi; Behrooz Razeghi; Sébastien Marcel,,,syndata2024.txt
+1,2024,paper,Time-Resolved MNIST Dataset for Single-Photon Recognition,Aleksi Suonsivu; Lauri Salmela; Edoardo Peretti; Leevi Uosukainen; Radu Ciprian Bilcu; Giacomo Boracchi,,,syndata2024.txt
+1,2024,paper,NToP: NeRF-Powered Large-Scale Dataset Generation for 2D and 3D Human Pose Estimation in Top-View Fisheye Images,Jingrui Yu; Dipankar Nandi; Roman Seidel; Gangolf Hirtz,,,syndata2024.txt
+1,2024,paper,Training and Benchmarking Leukocyte Sub-Types Classification Methods with Synthetic Images,Luca Zedda; Lorenzo Putzu; Andrea Loddo; Cecilia Di Ruberto,,,syndata2024.txt
+1,2024,paper,DALDA: Data Augmentation Leveraging Diffusion Model and LLM with Adaptive Guidance Scaling,Kyuheon Jung; Yongdeuk Seo; Seongwoo Cho; Jaeyoung Kim; Hyun-seok Min; Sungchul Choi,,,syndata2024.txt
+1,2024,paper,Contextual Knowledge Pursuit for Faithful Visual Synthesis,Jinqi Luo; Kwan Ho Ryan Chan; Dimitris Dimos; René Vidal,,,syndata2024.txt
+1,2024,paper,SurgicaL-CD: Generating Surgical Images via Unpaired Image Translation with Latent Consistency Diffusion Models,Danush Kumar Venkatesh; Dominik Rivoir; Micha Pfeiffer; Stefanie Speidel,,,syndata2024.txt
+1,2024,paper,Diffusion-Based Synthetic Dataset Generation for Egocentric 3D Human Pose Estimation,Kyohei Hayakawa; Dong-Hyun Hwang; Chen-Chieh Liao; Hideki Koike,,,syndata2024.txt
+1,2024,paper,BootPIG: Bootstrapping Zero-Shot Personalized Image Generation Capabilities in Pretrained Diffusion Models,Senthil Purushwalkam; Akash Gokul; Shafiq Joty; Nikhil Naik,,,syndata2024.txt
+1,2024,paper,A CycleGAN Model to Synthesize Missing and Unpaired MRI Sequences for Under-Represented Multiple Sclerosis Lesions,Flavio D' Amato; Alessia Cipriani; Alessandro Di Matteo; Daniele Lozzi; Enrico Mattei; Matteo Polsinelli; Giuseppe Placidi,,,syndata2024.txt
+1,2024,paper,The Impact of Balancing Real and Synthetic Data on Accuracy and Fairness in Face Recognition,Andrea Atzori; Pietro Cosseddu; Gianni Fenu; Mirko Marras,,,syndata2024.txt
+1,2024,paper,DreamTexture: High-Fidelity Synthetic 3D Data Generation Through Decoupled Geometry and Texture Synthesis,Jing Li; Yawei Luo; Ying Li; Xueying Li; Xiaoxue Li; Yuwen Hao; Lijun Wang; Zhengping Li,,,syndata2024.txt
+1,2024,paper,Control+Shift: Generating Controllable Distribution Shifts,Roy Friedman; Rhea Chowers,,,syndata2024.txt
+1,2024,paper,Comparative Analysis of Synthetic and Real Melanoma Images in AI-Driven Diagnosis,Alessia Auriemma Citarella; Fabiola De Marco; Luigi Di Biasi; Genoveffa Tortora,,,syndata2024.txt
+1,2024,paper,How Knowledge Distillation Mitigates the Synthetic Gap in Fair Face Recognition,Pedro C. Neto; Ivona Colakovic; Saso Karakatic; Ana Filipa Sequeira,,,syndata2024.txt
+1,2024,paper,Synthetic Generation of Dermatoscopic Images with GAN and Closed-Form Factorization,Rohan Reddy Mekala; Frederik Pahde; Simon Baur; Sneha Chandrashekar; Madeline Diep; Markus Wenzel; Eric L. Wisotzky; Galip Ümit Yolcu; Sebastian Lapuschkin; Jackie Ma; Peter Eisert; Mikael Lindvall; Adam A. Porter; Wojciech Samek,,,syndata2024.txt
+1,2024,session,Organizers,,,,syndata2024.txt
+1,2024,talk,Organizing committee,Lucia Cascone (organizer); Zilong Huang (organizer); Michele Nappi (organizer); Xinggang Wang (organizer),Organizers,,syndata2024.txt

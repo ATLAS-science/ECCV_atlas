@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdelghani-ghomari-dblpfgxfjji, dblp: "56/5998"}
+  - {id: name:adel-lablack-dblpgixfded, dblp: "68/5343"}
+  - {id: name:alexandros-kitsikidis-dblpbefxddhb, dblp: "145/3371"}
+  - {id: name:amitabha-mukerjee-dblpmxamitabhamukerjee, dblp: "m/AmitabhaMukerjee"}
+  - {id: name:carlos-fernando-crispim-junior-dblpehxbbdbd, dblp: "47/11313"}
+  - {id: name:celine-hudelot-dblpgbxeiec, dblp: "61/4842"}
+  - {id: name:debidatta-dwibedi-dblpbgaxdhdj, dblp: "160/3739"}
+  - {id: name:francois-bremond-dblpjaxgebi, dblp: "90/6418"}
+  - {id: name:giannis-k-chantas-dblpdbxdjdc, dblp: "31/3932"}
+  - {id: name:ilan-kadar-dblpefxedeb, dblp: "45/4341"}
+  - {id: name:ioan-marius-bilasco-dblpbxioanmariusbilasco, dblp: "b/IoanMariusBilasco"}
+  - {id: name:ioannis-kompatsiaris-dblpkxyianniskompatsiaris, dblp: "k/YiannisKompatsiaris"}
+  - {id: name:isabelle-bloch-dblpddxbggi, dblp: "33/1668"}
+  - {id: name:ivan-donadello-dblpbfdxahee, dblp: "153/0744"}
+  - {id: name:jakob-suchan-dblpbcaxcijj, dblp: "120/2899"}
+  - {id: name:jamal-atif-dblpjixghgg, dblp: "98/6766"}
+  - {id: name:jason-corso-dblpgixceeh, dblp: "68/2447"}
+  - {id: name:kosmas-dimitropoulos-dblpigxgbbe, dblp: "86/6114"}
+  - {id: name:luciano-serafini-dblpsxlucianoserafini, dblp: "s/LucianoSerafini"}
+  - {id: name:marco-cristani-dblpfixcibb, dblp: "58/2811"}
+  - {id: name:matteo-cristani-dblpjgxgcha, dblp: "96/6270"}
+  - {id: name:mehul-bhatt-dblpdixgicj, dblp: "38/6829"}
+  - {id: name:mohammed-yassine-kazi-tani-dblpbgaxdgfj, dblp: "160/3659"}
+  - {id: name:nicola-zeni-dblpgbxdaii, dblp: "61/3088"}
+  - {id: name:nikos-grammalidis-dblpgxngrammalidis, dblp: "g/NGrammalidis"}
+  - {id: name:ohad-ben-shahar-dblpfjxdibi, dblp: "59/3818"}
+  - {id: name:paulo-e-santos-dblpddxfccj, dblp: "33/5229"}
+  - {id: name:roberta-ferrario-dblphcxffdi, dblp: "72/5538"}
+  - {id: name:sami-abduljalil-abdulhak-dblpbddxjefg, dblp: "133/9456"}
+  - {id: name:spiros-nikolopoulos-dblpeaxdiag, dblp: "40/3806"}
+  - {id: name:stella-douka-dblpibxjihd, dblp: "81/9873"}
+  - {id: name:walter-riviera-dblpbfexcijg, dblp: "154/2896"}
