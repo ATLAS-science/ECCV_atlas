@@ -1,0 +1,661 @@
+{
+ "year": 2000,
+ "source": "https://link.springer.com/conference/eccv",
+ "read": "2026-12-23",
+ "note": "the names of the sessions are the headings of the books; the books name no session chairs",
+ "sessions": [
+  {
+   "title": "Recognition & Modelling I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Non-linear Bayesian Image Modelling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Learning of Models for Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Over Multiple Temporal Scales in Image Databases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Colour Image Retrieval and Object Recognition Using the Multimodal Neighbourhood Signature",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitioned Sampling, Articulated Objects, and Interface-Quality Hand Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Tracking of Multiple Articulated Structures in Multiple Views",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pedestrian Detection from a Moving Vehicle",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vision-Based Guidance and Control of Robots in Projective Space",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Stereoscopic Vision",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate N-View Stereo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Minimal Set of Constraints for the Trivocal Tensor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intrinsic Images for Dense Stereo Matching with Occlusions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A General Method for Unsupervised Segmentation of Images Using a Multiscale Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image Segmentation by Nonparametric Clustering Based on the Kolmogorov-Smirnov Distance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Euclidean Group Invariant Computation of Stochastic Completion Fields Using Shiftable-Twistable Functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recognition & Modelling / Stereoscopic Vision / Texture, Shading, & Colour",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Local Scale Selection for Gaussian Based Description Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anti-Faces for Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Elastic and Statistical Models of Appearance Variation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Object Recognition Using Coloured Receptive Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Similarity for Texture Image Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parametric View-Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Least Committment Graph Matching by Evolutionary Optimisation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Disparity Windows for Real-Time Stereo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Estimation of the Fundamental Matrix: A Convex Approach to Constrained Least-Squares",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Velocity-Guided Tracking of Deformable Contours in Three Dimensional Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model Based Pose Estimator Using Linear-Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring the Self-Consistency of Stereo Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Log-polar Stereo for Anthropomorphic Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contour-Based Correspondence for Stereo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Color and Scale: The Spatial Structure of Color Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constrained Dichromatic Colour Constancy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Objective Colour from Multispectral Imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Colour by Correlation in a Three-Dimensional Colour Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improvements to Gamut Mapping Colour Constancy Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gray Scale and Rotation Invariant Texture Classification with Local Binary Patterns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adapting Spectral Scale for Shape from Texture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrap Initialization of Nonparametric Texture Models for Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quasi-Random Sampling for Condensation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking Discontinuous Motion Using Bayesian Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direction Control for an Active Docking Behaviour Based on the Rotational Component of Log-Polar Optic Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Construction of 3 Dimensional Models Using an Active Vision System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Significantly Different Textures: A Computational Model of Pre-attentive Texture Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calibrating Parameters of Cost Functionals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coupled Geodesic Active Regions for Image Segmentation: A Level Set Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Level Lines as Global Minimizers of Energy Functionals in Image Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Interpretation of the Saliency Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Layer Extraction with a Bayesian Model of Shapes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-Based Initialisation for Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Foreground Modelling for Object Localisation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nautical Scene Segmentation Using Variable Size Image Windows and Feature Space Reclustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Background Model for Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Performance Characterisation of Image Segmenation Algorithms: A Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Significance as an Aid to System Performance Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New Algorithms for Controlling Active Contours Shape and Topology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Motion Segmentation by Tracking Edge Information over Multiple Frames",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-Driven Extraction of Curved Intersection Lanemarks from Road Traffic Image Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking and Characterization of Highly Deformable Cloud Structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Recognition & Modelling II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to Recognize 3D Objects with SNoW",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Region-Based Object Recognition Using Shape-from-Shading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recognizing Walking People",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Sensor for the Perception and Recognition of Activities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Structure from Motion I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Homography Tensors: On Algebraic Entities that Represent Three Views of Static or Moving Planar Points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Plane+Parallax, Tensors and Factorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Factorization with Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating the Jacobian of the Singular Value Decomposition: Theory and Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Shape",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diffeomorphic Matching Problems in One Dimension: Designing and Minimizing Matching Functionals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Level Sets and Distance Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Divergence-Based Medial Surfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Structure from Motion / Shape / Image Features",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3D Reconstruction from Tangent-of-Sight Measurements of a Moving Object Seen from a Moving Camera",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Six Point Solution for Structure and Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconstruction from Uncalibrated Sequences with a Hierarchy of Trifocal Tensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Depth Distortion due to Calibration Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Calibration and Reconstruction from Planar Curves",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Does CONDENSATION Behave with a Finite Number of Samples?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Structure and Properties of the Quadrifocal Tensor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geotensity Constraint for 3D Surface Reconstruction under Multiple Light Sources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noise-Resistant Affine Skeletons of Planar Curves",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shape and Radiance Estimation from the Information-Divergence of Blurred Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Surface Matching with Large Deformations and Arbitrary Topology: A Geodesic Distance Evolution Scheme on a 3-Manifold",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Duals, Invariants, and the Recognition of Smooth Objects from their Occlucing Contours",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Utilising Template and Feature-Based Correspondence in Multi-view Appearance Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wide Baseline Point Matching Using Affine Invariants Computed from Intensity Profiles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Determining Correspondences for Statistical Models of Appearance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation and Processing of Intensity Images with Dicontinuity-Preserving Adaptive Triangular Meshes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scale Dependent Differential Geometry for the Measurement of Center Line and Diameter in 3D Curvilinear Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Selective Detection of Rotational Symmetries Using Normalized Inhibition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Structure from Motion II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multibody Structure and Motion: 3-D Reconstruction of Independently Moving Objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating Local Affine into Global Projective Images in the Joint Image Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ambiguous Configurations for 3-View Projective Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Reprojection of 3D and 2D Scenes Without Explicit Model Selection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Calibration",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Unifying Theory for Central Panoramic Systems and Practical Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Binocular Self-Alignment and Calibration from Planar Scenes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Role of Self-Calibration in Euclidean Reconstruction from Two Rotating and Zooming Cameras",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hand-Eye Calibration from Image Derivatives",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Medical Image Understanding",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multimodal Elastic Matching of Brain Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Physically-Based Statistical Deformable Model for Brain Image Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimal Paths in 3D Images and Application to Virtual Endoscopy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Calibration / Medical Image Understanding / Visual Motion",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kruppa Equation Revisited: Its Renormalization and Degeneracy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Registration with a Moving Zoom Lens Camera for Augmented Reality Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calibration of a Moving Camera Using a Planar Pattern: Optimal Computation, Relibility Evaluation, and Stabilization by Model Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-view Constraints between Collineations: Application to Self-Calibration from Unknown Planar Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stereo Autocalibration from One Plane",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can We Calibrate a Camera Using an Image of a Flat, Textureless Lambertian Surface?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Underwater Camera Calibration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Weighting and Choosing Constraints for Optimally Reconstructing the Geometry of Image Triplets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computation of the Mid-Sagittal Plane in 3D Medical Images of the Brain",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Tracking of 3D Human Figures Using 2D Image Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monocuolar Perception of Biological Motion - Clutter and Partial Occlusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3-D Motion and Structure from 2-D Motion Causally Integrated over Time: Implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-parametric Model for Background Subtraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Qualitative Spatiotemporal Analysis Using an Oriented Energy Representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regularised Range Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visual Encoding of Tilt from Optic Flow: Psychophysics and Computational Modelling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Visual Motion",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IMPSAC: Synthesis of Importance Sampling and Random Sample Consensus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Egomotion Estimation Using Quadruples of Collinear Image Points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometric Driven Optical Flow Estimation and Segmentation for 3D Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Camera Pose Estimation and Reconstruction from Image Profiles under Circular Motion",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

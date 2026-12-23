@@ -1,10 +1,14 @@
 # ECCV 2016
 # source: https://dblp.org/db/conf/eccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://link.springer.com/conference/eccv (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 415 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the names of the sessions are the headings of the books; the books name no session chairs
+@session Detection, Recognition and Retrieval | 
 CNN Image Retrieval Learns from BoW: Unsupervised Fine-Tuning with Hard Examples | Filip Radenovic {Filip Radenovic Dblpbcixajef}; Giorgos Tolias {Giorgos Tolias Dblpajxegfc}; Ondrej Chum {Ondrej Chum Dblpjgxgd}
 SSD: Single Shot MultiBox Detector | Wei Liu {Wei Liu Dblpejxdcidybf}; Dragomir Anguelov {Dragomir Anguelov Dblpaxdragomiranguelov}; Dumitru Erhan {Dumitru Erhan Dblpjhxcjbe}; Christian Szegedy {Christian Szegedy Dblphixbfdh}; Scott E. Reed {Scott E. Reed Dblpbhixcigb}; Cheng-Yang Fu {Cheng-Yang Fu Dblpccxhefd}; Alexander C. Berg {Alexander C. Berg Dblphdxcdei}
 A Recurrent Encoder-Decoder Network for Sequential Face Alignment | Xi Peng {Xi Peng Dblpbejxhhgcyf}; Rogério Schmidt Feris {Rogério Feris Dblpfxrogerioschmidtferis}; Xiaoyu Wang {Xiaoyu Wang Dblpfixehhfyc}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
 Robust Facial Landmark Detection via Recurrent Attentive-Refinement Networks | Shengtao Xiao {Shengtao Xiao Dblpbcaxiccj}; Jiashi Feng {Jiashi Feng Dblpfgxichi}; Junliang Xing {Junliang Xing Dblpedxhgfj}; Hanjiang Lai {Hanjiang Lai Dblpdbxjjdh}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}; Ashraf A. Kassim {Ashraf A. Kassim Dblpaixgbch}
+@session Poster Session 1 | 
 Learning to Refine Object Segments | Pedro Oliveira Pinheiro {Pedro Oliveira Pinheiro Dblpbdbxggaj}; Tsung-Yi Lin {Tsung-Yi Lin Dblpehxibaf}; Ronan Collobert {Ronan Collobert Dblpadxeadc}; Piotr Dollár {Piotr Dollár Dblpgcxhfa}
 Deep Automatic Portrait Matting | Xiaoyong Shen {Xiaoyong Shen Dblphbxbbebi}; Xin Tao {Xin Tao Dblpjixheedyb}; Hongyun Gao {Hongyun Gao Dblpaexjggcyb}; Chao Zhou {Chao Zhou Dblphcxebieyb}; Jiaya Jia {Jiaya Jia Dblpdbxfgej}
 Segmentation from Natural Language Expressions | Ronghang Hu {Ronghang Hu Dblpbffxbjed}; Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
@@ -48,10 +52,12 @@ Embedding Deep Metric for Person Re-identification: A Study Against Large Variat
 Learning to Track at 100 FPS with Deep Regression Networks | David Held {David Held Dblpccxbbbeh}; Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
 Matching Handwritten Document Images | Praveen Krishnan {Praveen Krishnan Dblpbcexchgj}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}
 Semantic Clustering for Robust Fine-Grained Scene Recognition | Marian George {Marian George Dblpefxbaich}; Mandar Dixit {Mandar Dixit Dblpdhxiagg}; Gábor Zogg {Gábor Zogg Dblpbidxgbfc}; Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag}
+@session Scene Understanding | 
 Ambient Sound Provides Supervision for Visual Learning | Andrew Owens {Andrew Owens Dblpifxcgjh}; Jiajun Wu {Jiajun Wu Dblpbbhxehgi}; Josh H. McDermott {Josh H. McDermott Dblpfjxjihg}; William T. Freeman {William T. Freeman Dblpigxggfa}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
 Grounding of Textual Phrases in Images by Reconstruction | Anna Rohrbach {Anna Rohrbach Dblpbfcxfbbe}; Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}; Ronghang Hu {Ronghang Hu Dblpbffxbjed}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
 Improving Multi-label Learning with Missing Labels by Structured Semantic Correlations | Hao Yang {Hao Yang Dblpfexeaijydd}; Joey Tianyi Zhou {Joey Tianyi Zhou Dblpbcdxfbba}; Jianfei Cai {Jianfei Cai Dblpidxgajg}
 Visual Relationship Detection with Language Priors | Cewu Lu {Cewu Lu Dblpjgxbafhb}; Ranjay Krishna {Ranjay Krishna Dblpbghxdhif}; Michael S. Bernstein {Michael S. Bernstein Dblpeixcfeh}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+@session Poster Session 2 | 
 The Curious Robot: Learning Visual Representations via Physical Interactions | Lerrel Pinto {Lerrel Pinto Dblpbgixidae}; Dhiraj Gandhi {Dhiraj Gandhi Dblpbhjxcebe}; Yuanfeng Han {Yuanfeng Han Dblpbgexibfh}; Yong-Lae Park {Yong-Lae Park Dblpedxfhgh}; Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}
 Image Co-localization by Mimicking a Good Detector's Confidence Score Distribution | Yao Li {Yao Li Dblpjgxbdyd}; Lingqiao Liu {Lingqiao Liu Dblpefxhhhg}; Chunhua Shen {Chunhua Shen Dblpfgxbghd}; Anton van den Hengel {Anton van den Hengel Dblpvxantonvandenhengel}
 Facilitating and Exploring Planar Homogeneous Texture for Indoor Scene Understanding | Shahzor Ahmad {Shahzor Ahmad Dblpbifxhifb}; Loong-Fah Cheong {Loong Fah Cheong Dblpcxloongfahcheong}
@@ -95,10 +101,12 @@ Double-Opponent Vectorial Total Variation | Freddie Åström {Freddie Åström D
 Learning to Count with CNN Boosting | Elad Walach {Elad Walach Dblpbifxhifc}; Lior Wolf {Lior Wolf Dblpidxebad}
 Amodal Instance Segmentation | Ke Li {Ke Li Dblphfxggchybb}; Jitendra Malik {Jitendra Malik Dblpfixcjee}
 Perceptual Losses for Real-Time Style Transfer and Super-Resolution | Justin Johnson {Justin Johnson Dblpaexddjgyb}; Alexandre Alahi {Alexandre Alahi Dblpeixdeff}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+@session Optimization | 
 An Efficient Fusion Move Algorithm for the Minimum Cost Lifted Multicut Problem | Thorsten Beier {Thorsten Beier Dblpfjxbahhb}; Björn Andres {Björn Andres Dblpbfaxdedj}; Ullrich Köthe {Ullrich Köthe Dblpbfxiaj}; Fred A. Hamprecht {Fred A. Hamprecht Dblpbixefcj}
 ℓ ^0 ℓ 0 -Sparse Subspace Clustering | Yingzhen Yang {Yingzhen Yang Dblpggxdidi}; Jiashi Feng {Jiashi Feng Dblpfgxichi}; Nebojsa Jojic {Nebojsa Jojic Dblpcaxbjee}; Jianchao Yang {Jianchao Yang Dblpjgxdidf}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
 Normalized Cut Meets MRF | Meng Tang {Meng Tang Dblpfdxediayb}; Dmitrii Marin {Dmitrii Marin Dblpbgexfgjf}; Ismail Ben Ayed {Ismail Ben Ayed Dblpgixeehi}; Yuri Boykov {Yuri Boykov Dblpbxyuriboykov}
 Fast Global Registration | Qian-Yi Zhou {Qian-Yi Zhou Dblphexgdic}; Jaesik Park {Jaesik Park Dblpaaxbaddg}; Vladlen Koltun {Vladlen Koltun Dblpggxfefi}
+@session Poster Session 3 | 
 Polysemous Codes | Matthijs Douze {Matthijs Douze Dblpgexfiab}; Hervé Jégou {Hervé Jégou Dblpbjxcbbf}; Florent Perronnin {Florent Perronnin Dblpfbxbfdh}
 Binary Hashing with Semidefinite Relaxation and Augmented Lagrangian | Thanh-Toan Do {Thanh-Toan Do Dblpcixigjc}; Anh-Dzung Doan {Anh-Dzung Doan Dblpbghxedda}; Duc Thanh Nguyen {Duc Thanh Nguyen Dblpehxdfei}; Ngai-Man Cheung {Ngai-Man Cheung Dblpicxdgaf}
 Efficient Continuous Relaxations for Dense CRF | Alban Desmaison {Alban Desmaison Dblpbgaxcdbi}; Rudy Bunel {Rudy Bunel Dblpbiaxfebj}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}; Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}; M. Pawan Kumar {M. Pawan Kumar Dblpefxcfch}
@@ -142,10 +150,12 @@ Hand Pose Estimation from Local Surface Normals | Chengde Wan {Chengde Wan Dblpb
 Abundant Inverse Regression Using Sufficient Reduction and Its Applications | Hyunwoo J. Kim {Hyunwoo J. Kim Dblpbfaxecfj}; Brandon M. Smith {Brandon M. Smith Dblpecxhgfjyb}; Nagesh Adluru {Nagesh Adluru Dblpfjxgiaf}; Charles R. Dyer {Charles R. Dyer Dblpdxcharlesrdyer}; Sterling C. Johnson {Sterling C. Johnson Dblpejxichd}; Vikas Singh {Vikas Singh Dblpcgxbiba}
 Learning Diverse Models: The Coulomb Structured Support Vector Machine | Martin Schiegg {Martin Schiegg Dblphfxbbdei}; Ferran Diego {Ferran Diego Dblpbhxghib}; Fred A. Hamprecht {Fred A. Hamprecht Dblpbixefcj}
 Pose Hashing with Microlens Arrays | Ian Schillebeeckx {Ian Schillebeeckx Dblpbffxfdcb}; Robert Pless {Robert Pless Dblphgxbjgh}
+@session Image and Video Processing | 
 The Fast Bilateral Solver | Jonathan T. Barron {Jonathan T. Barron Dblpdaxjjii}; Ben Poole {Ben Poole Dblpbgxbadjh}
 Phase-Based Modification Transfer for Video | Simone Meyer {Simone Meyer Dblpbgjxejdf}; Alexander Sorkine-Hornung {Alexander Sorkine-Hornung Dblpegxebec}; Markus H. Gross {Markus H. Gross Dblpgxmarkushgross}
 Colorful Image Colorization | Richard Zhang {Richard Zhang Dblpbehxcgjjyb}; Phillip Isola {Phillip Isola Dblpdgxjjii}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}
 Focal Flow: Measuring Distance and Velocity with Defocus and Differential Motion | Emma Alexander {Emma Alexander Dblpbfdxacaj}; Qi Guo {Qi Guo Dblpghxdjiyj}; Sanjeev J. Koppal {Sanjeev J. Koppal Dblpigxfebc}; Steven J. Gortler {Steven J. Gortler Dblpigxdheh}; Todd E. Zickler {Todd E. Zickler Dblpddxcchj}
+@session Poster Session 4 | 
 An Evaluation of Computational Imaging Techniques for Heterogeneous Inverse Scattering | Ioannis Gkioulekas {Ioannis Gkioulekas Dblpdgxiief}; Anat Levin {Anat Levin Dblpdfxeffh}; Todd E. Zickler {Todd E. Zickler Dblpddxcchj}
 Precomputed Real-Time Texture Synthesis with Markovian Generative Adversarial Networks | Chuan Li {Chuan Li Dblpccxdidhyb}; Michael Wand {Michael Wand Dblpifxhc}
 Fast Guided Global Interpolation for Depth and Motion | Yu Li {Yu Li Dblpdexcjjhyd}; Dongbo Min {Dongbo Min Dblpeexbbej}; Minh N. Do {Minh N. Do Dblpdxminhndo}; Jiangbo Lu {Jiangbo Lu Dblphhxggjh}
@@ -189,10 +199,12 @@ A Shape-Based Approach for Salient Object Detection Using Deep Learning | Jongpi
 Fast Optical Flow Using Dense Inverse Search | Till Kroeger {Till Kroeger Dblpbfaxecdf}; Radu Timofte {Radu Timofte Dblpcexigbg}; Dengxin Dai {Dengxin Dai Dblpjixigbg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
 Global Registration of 3D Point Sets via LRS Decomposition | Federica Arrigoni {Federica Arrigoni Dblpbfjxbjbb}; Beatrice Rossi {Beatrice Rossi Dblpgexbaiai}; Andrea Fusiello {Andrea Fusiello Dblpfxandreafusiello}
 Recognition from Hand Cameras: A Revisit with Deep Learning | Cheng-Sheng Chan {Cheng-Sheng Chan Dblpbhdxfahg}; Shou-Zhong Chen {Shou-Zhong Chen Dblpbhdxejih}; Pei-Xuan Xie {Pei-Xuan Xie Dblpbfcxhjaf}; Chiung-Chih Chang {Chiung-Chih Chang Dblpbchxehcb}; Min Sun {Min Sun Dblpgcxchfayb}
+@session Learning | 
 XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Networks | Mohammad Rastegari {Mohammad Rastegari Dblpdbxfcci}; Vicente Ordonez {Vicente Ordonez Dblphexhfie}; Joseph Redmon {Joseph Redmon Dblpbfgxabhg}; Ali Farhadi {Ali Farhadi Dblpdhxficg}
 Top-Down Neural Attention by Excitation Backprop | Jianming Zhang {Jianming Zhang Dblpbcxdjddyb}; Zhe Lin {Zhe Lin Dblpecxbgiayb}; Jonathan Brandt {Jonathan Brandt Dblpadxi}; Xiaohui Shen {Xiaohui Shen Dblpiixgfic}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}
 Learning Recursive Filters for Low-Level Vision via a Hybrid Neural Network | Sifei Liu {Sifei Liu Dblpbbixbdab}; Jin-shan Pan {Jinshan Pan Dblpagxbaibg}; Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}
 Learning Representations for Automatic Colorization | Gustav Larsson {Gustav Larsson Dblpbhhxjchb}; Michael Maire {Michael Maire Dblphdxbeji}; Gregory Shakhnarovich {Gregory Shakhnarovich Dblpbhxbjcg}
+@session Poster Session 5 | 
 Deep Reconstruction-Classification Networks for Unsupervised Domain Adaptation | Muhammad Ghifary {Muhammad Ghifary Dblpbeaxhjjg}; W. Bastiaan Kleijn {W. Bastiaan Kleijn Dblpdaxhjh}; Mengjie Zhang {Mengjie Zhang Dblpzxmengjiezhang}; David Balduzzi {David Balduzzi Dblpgdxjghc}; Wen Li {Wen Li Dblpagxhcb}
 Learning Without Forgetting | Zhizhong Li {Zhizhong Li Dblpecxebddyb}; Derek Hoiem {Derek Hoiem Dblpaixgjei}
 Identity Mappings in Deep Residual Networks | Kaiming He {Kaiming He Dblpdexhgfj}; Xiangyu Zhang {Xiangyu Zhang Dblpjfxdhgayf}; Shaoqing Ren {Shaoqing Ren Dblpbehxfbic}; Jian Sun {Jian Sun Dblpgixejecyb}
@@ -236,10 +248,12 @@ Network Flow Formulations for Learning Binary Hashing | Lopamudra Mukherjee {Lop
 SPICE: Semantic Propositional Image Caption Evaluation | Peter Anderson {Peter Anderson Dblpiixdhjcyb}; Basura Fernando {Basura Fernando Dblpabxjffi}; Mark Johnson {Mark Johnson Dblphfxggdcyb}; Stephen Gould {Stephen Gould Dblpijxbfgj}
 Transfer Neural Trees for Heterogeneous Domain Adaptation | Wei-Yu Chen {Wei-Yu Chen Dblpabxeei}; Tzu-Ming Harry Hsu {Tzu-Ming Harry Hsu Dblpbhcxjhdd}; Yao-Hung Hubert Tsai {Yao-Hung Hubert Tsai Dblpbfexdhac}; Yu-Chiang Frank Wang {Yu-Chiang Frank Wang Dblpdaxbgja}; Ming-Syan Chen {Ming-Syan Chen Dblpcxmingsyanchen}
 Tracking Persons-of-Interest via Adaptive Discriminative Features | Shun Zhang {Shun Zhang Dblpgjxddda}; Yihong Gong {Yihong Gong Dblpgcxgfca}; Jia-Bin Huang {Jia-Bin Huang Dblpfbxbibfyb}; Jongwoo Lim {Jongwoo Lim Dblpfexfje}; Jinjun Wang {Jinjun Wang Dblpihxeifi}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}; Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}
+@session Action, Activity and Tracking | 
 Spot On: Action Localization from Pointly-Supervised Proposals | Pascal Mettes {Pascal Mettes Dblpbehxeaai}; Jan C. van Gemert {Jan C. van Gemert Dblpcfxdbfd}; Cees G. M. Snoek {Cees G. M. Snoek Dblpsxceessnoek}
 Detecting Engagement in Egocentric Video | Yu-Chuan Su {Yu-Chuan Su Dblpfdxgcjj}; Kristen Grauman {Kristen Grauman Dblpfhxeffd}
 Beyond Correlation Filters: Learning Continuous Convolution Operators for Visual Tracking | Martin Danelljan {Martin Danelljan Dblpbfbxiiei}; Andreas Robinson {Andreas Robinson Dblpbfixfhig}; Fahad Shahbaz Khan {Fahad Shahbaz Khan Dblpafxigbi}; Michael Felsberg {Michael Felsberg Dblpaaxhi}
 Look-Ahead Before You Leap: End-to-End Active Recognition by Forecasting the Effect of Motion | Dinesh Jayaraman {Dinesh Jayaraman Dblpbefxdiha}; Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+@session Poster Session 6 | 
 General Automatic Human Shape and Motion Capture Using Volumetric Contour Cues | Helge Rhodin {Helge Rhodin Dblpbdaxbibc}; Nadia Robertini {Nadia Robertini Dblpbebxbjib}; Dan Casas {Dan Casas Dblpaaxbadjg}; Christian Richardt {Christian Richardt Dblpjexhjii}; Hans-Peter Seidel {Hans-Peter Seidel Dblpsxhanspeterseidel}; Christian Theobalt {Christian Theobalt Dblpffxddeg}
 Globally Continuous and Non-Markovian Crowd Activity Analysis from Videos | He Wang {He Wang Dblpabxgdgiyc}; Carol O'Sullivan {Carol O'Sullivan Dblpicxbdii}
 Joint Face Alignment and 3D Face Reconstruction | Feng Liu {Feng Liu Dblphhxbdbiydh}; Dan Zeng {Dan Zeng Dblpagxgfhfyc}; Qijun Zhao {Qijun Zhao Dblpcgxfgj}; Xiaoming Liu {Xiaoming Liu Dblplxxiaomingliuaaac}
@@ -283,10 +297,12 @@ Weakly Supervised Learning of Heterogeneous Concepts in Videos | Sohil Shah {Soh
 Learning Semantic Deformation Flows with 3D Convolutional Networks | Mehmet Ersin Yümer {Ersin Yumer Dblpbjbxggib}; Niloy J. Mitra {Niloy J. Mitra Dblpefxbfhf}
 Recurrent Instance Segmentation | Bernardino Romera-Paredes {Bernardino Romera-Paredes Dblpacxjgag}; Philip Hilaire Sean Torr {Philip H. S. Torr Dblptxphiliphstorr}
 Individualness and Determinantal Point Processes for Pedestrian Detection | Donghoon Lee {Donghoon Lee Dblpjjxgihcye}; Geonho Cha {Geonho Cha Dblpbifxhigd}; Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}; Songhwai Oh {Songhwai Oh Dblpbhxdbhd}
+@session 3D | 
 Real-Time 3D Reconstruction and 6-DoF Tracking with an Event Camera | Hanme Kim {Hanme Kim Dblpbfhxdfib}; Stefan Leutenegger {Stefan Leutenegger Dblpiexegf}; Andrew J. Davison {Andrew J. Davison Dblpdxandrewjdavison}
 Single Image 3D Interpreter Network | Jiajun Wu {Jiajun Wu Dblpbbhxehgi}; Tianfan Xue {Tianfan Xue Dblpfexigfc}; Joseph J. Lim {Joseph J. Lim Dblpaixdaig}; Yuandong Tian {Yuandong Tian Dblptxyuandongtian}; Joshua B. Tenenbaum {Joshua B. Tenenbaum Dblptxjoshuabtenenbaum}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}; William T. Freeman {William T. Freeman Dblpigxggfa}
 Dual Structured Light 3D Using a 1D Sensor | Jian Wang {Jian Wang Dblpdjxeejybaa}; Aswin C. Sankaranarayanan {Aswin C. Sankaranarayanan Dblpgixecge}; Mohit Gupta {Mohit Gupta Dblpgxmohitgupta}; Srinivasa G. Narasimhan {Srinivasa G. Narasimhan Dblpfhxcabb}
 Shape Acquisition and Registration for 3D Endoscope Based on Grid Pattern Projection | Ryo Furukawa {Ryo Furukawa Dblpbcxbhidyb}; Hiroki Morinaga {Hiroki Morinaga Dblpbcgxajgi}; Yoji Sanomura {Yoji Sanomura Dblpbhbxhchh}; Shinji Tanaka {Shinji Tanaka Dblpaaxcgf}; Shigeto Yoshida {Shigeto Yoshida Dblpfgxjcdh}; Hiroshi Kawasaki {Hiroshi Kawasaki Dblpiexefhf}
+@session Poster Session 7 | 
 Target Response Adaptation for Correlation Filter Tracking | Adel Bibi {Adel Bibi Dblpbhgxajge}; Matthias Mueller {Matthias Müller Dblpbgjxegigyb}; Bernard Ghanem {Bernard Ghanem Dblpdhxcfbg}
 Learning Image Matching by Simply Watching Video | Gucan Long {Gucan Long Dblpbgjxehhi}; Laurent Kneip {Laurent Kneip Dblpcexhhde}; José M. Álvarez {José M. Álvarez Dblpfjxghad}; Hongdong Li {Hongdong Li Dblpfjxeifj}; Xiaohu Zhang {Xiaohu Zhang Dblpcdxfchb}; Qifeng Yu {Qifeng Yu Dblpdixcfbyb}
 A Distance for HMMs Based on Aggregated Wasserstein Metric and State Registration | Yukun Chen {Yukun Chen Dblpehxbjbf}; Jianbo Ye {Jianbo Ye Dblpcixhjff}; Jia Li {Jia Li Dblpcdxgjfayb}
@@ -330,6 +346,7 @@ CATS: Co-saliency Activated Tracklet Selection for Video Co-localization | Kotes
 Online Human Action Detection Using Joint Classification-Regression Recurrent Neural Networks | Yanghao Li {Yanghao Li Dblpbfjxdihd}; Cuiling Lan {Cuiling Lan Dblpjfxibbf}; Junliang Xing {Junliang Xing Dblpedxhgfj}; Wenjun Zeng {Wenjun Zeng Dblpfhxbef}; Chunfeng Yuan {Chunfeng Yuan Dblpehxcfag}; Jiaying Liu {Jiaying Liu Dblpdcxbjh}
 Jensen Bregman LogDet Divergence Optimal Filtering in the Manifold of Positive Definite Matrices | Yin Wang {Yin Wang Dblphaxeici}; Octavia I. Camps {Octavia I. Camps Dblpgjxgjga}; Mario Sznaier {Mario Sznaier Dblpbexbgig}; Biel Roig-Solvas {Biel Roig-Solvas Dblpbibxghjh}
 SyB3R: A Realistic Synthetic Benchmark for 3D Reconstruction from Images | Andreas Ley {Andreas Ley Dblpbiexidhe}; Ronny Hänsch {Ronny Hänsch Dblpdgxijfh}; Olaf Hellwich {Olaf Hellwich Dblpidxdfhc}
+@session Poster Session 8 | 
 When is Rotations Averaging Hard? | Kyle Wilson {Kyle Wilson Dblpbdjxcjcd}; David Bindel {David Bindel Dblpjgxghbj}; Noah Snavely {Noah Snavely Dblpddxegdg}
 Capturing Dynamic Textured Surfaces of Moving Targets | Ruizhe Wang {Ruizhe Wang Dblpbccxihbfyc}; Lingyu Wei {Lingyu Wei Dblpbgfxjjih}; Etienne Vouga {Etienne Vouga Dblpidxcfe}; Qixing Huang {Qixing Huang Dblpicxceb}; Duygu Ceylan {Duygu Ceylan Dblpbbixchdj}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}; Hao Li {Hao Li Dblpbhxfhafybf}
 ShapeFit and ShapeKick for Robust, Scalable Structure from Motion | Thomas A. Goldstein {Tom Goldstein Dblpcfxibie}; Paul Hand {Paul Hand Dblpbgexfiif}; Choongbum Lee {Choongbum Lee Dblpehxibie}; Vladislav Voroninski {Vladislav Voroninski Dblphexbacgc}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
@@ -373,6 +390,7 @@ PlaNet - Photo Geolocation with Convolutional Neural Networks | Tobias Weyand {T
 Detecting Text in Natural Image with Connectionist Text Proposal Network | Zhi Tian {Zhi Tian Dblpajxigeyc}; Weilin Huang {Weilin Huang Dblpcdxbdbh}; Tong He {Tong He Dblpacxbffeyb}; Pan He {Pan He Dblpcgxihdaye}; Yu Qiao {Yu Qiao Dblpqxyuqiaob}
 Face Recognition Using a Unified 3D Morphable Model | Guosheng Hu {Guosheng Hu Dblpjixhghg}; Fei Yan {Fei Yan Dblpfcxeifbyb}; Chi-Ho Chan {Chi-Ho Chan Dblpefxdgdd}; Weihong Deng {Weihong Deng Dblpdjxcdc}; William J. Christmas {William J. Christmas Dblpbjxffbf}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}; Neil Martin Robertson {Neil Martin Robertson Dblpcgxhbgj}
 Augmented Feedback in Semantic Segmentation Under Image Level Supervision | Xiaojuan Qi {Xiaojuan Qi Dblpbhgxbeefyb}; Zhengzhe Liu {Zhengzhe Liu Dblpbgaxaceh}; Jianping Shi {Jianping Shi Dblpaaxdbii}; Hengshuang Zhao {Hengshuang Zhao Dblpbifxhiei}; Jiaya Jia {Jiaya Jia Dblpdbxfgej}
+@session Poster Session 9 | 
 Linear Depth Estimation from an Uncalibrated, Monocular Polarisation Image | William A. P. Smith {William A. P. Smith Dblpiexbbcb}; Ravi Ramamoorthi {Ravi Ramamoorthi Dblpiixgjbj}; Silvia Tozza {Silvia Tozza Dblpbebxdhjf}
 Online Variational Bayesian Motion Averaging | Guillaume Bourmaud {Guillaume Bourmaud Dblpbchxhfih}
 Unified Depth Prediction and Intrinsic Image Decomposition from a Single Image via Joint Convolutional Neural Fields | Seungryong Kim {Seungryong Kim Dblpbebxjjff}; Kihong Park {Kihong Park Dblppxkihongpark}; Kwanghoon Sohn {Kwanghoon Sohn Dblpcbxcdhd}; Stephen Lin {Stephen Lin Dblpffxehffyb}

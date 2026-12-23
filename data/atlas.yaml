@@ -18,7 +18,11 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Missing: the programmes (sessions, session chairs, invited talks, tutorials). They are being added.
+  Missing: the programmes of 1990-1998, invited talks and tutorials before 2018, the session chairs of all years but 2018,
+  the invited talks of most workshops, and the papers of the workshops of 2026 (the books are not out yet).
 talks_note: >-
   Invited talks, tutorials, panels and session chairs are shown with a label and counted apart from the papers; choose what
   to see in the list “Show”.
+# at ECCV a paper shown in a poster session is an ordinary full paper of the proceedings
+kinds:
+  paper: ["Poster"]

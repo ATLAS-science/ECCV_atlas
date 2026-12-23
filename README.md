@@ -19,6 +19,9 @@ Type a name or a word of a title in the search box.
 The papers of all 19 conferences, from 1990 to 2026. The exact numbers of the current build are in
 [`data/stats.json`](data/stats.json).
 
+The programmes: sessions since 2000, session chairs of 2018, invited talks, tutorials and demonstrations of 2018-2026
+(2018: no invited talks known; demonstrations also of 2012).
+
 72 workshops that were held only together with ECCV: each has its own organizers, so each has a page of its own. The list
 is in [WORKSHOPS.md](WORKSHOPS.md). The workshops that also met with CVPR, ICCV or other conferences are in
 [CV-Workshops_atlas](https://github.com/ATLAS-science/CV-Workshops_atlas).
@@ -32,11 +35,15 @@ is in [WORKSHOPS.md](WORKSHOPS.md). The workshops that also met with CVPR, ICCV 
 - The books at [Springer](https://link.springer.com/conference/eccv): which paper belongs to which workshop, and the organizers of the
   workshops (first pages of the books). The books of 2024 do not name the workshop of a paper: there the papers are told
   apart by their order and topics.
-- [eccv.ecva.net](https://eccv.ecva.net/virtual/2026/events/workshop): the workshops of 2026.
+- The conference sites: [2018](https://eccv2018.org/program/sessions/), [2020](https://eccv2020.eu/program/),
+  [2022](https://eccv2022.ecva.net/program/), [2024 and 2026](https://eccv.ecva.net/virtual/2026/calendar): sessions, talks,
+  tutorials, demonstrations and the workshops of 2026. The sessions of 2000-2016 are the headings of the books.
 
 ## What is missing
 
-- The programmes: sessions, session chairs, invited talks and tutorials. They are being added.
+- The programmes of 1990-1998 (the books have no sessions), and the invited talks and tutorials of 1990-2016.
+- The session chairs of all years but 2018.
+- 2020, 2024 and 2026: the site names only one person for most tutorials (2020 and 2026: also for a demonstration).
 - The papers of the workshops of 2026 (the books are not out yet) and the invited talks of most workshops.
 - 101 workshops of 2012-2026 of which no papers are known yet (55 of them of 2026) are not shown.
 

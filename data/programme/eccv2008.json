@@ -1,0 +1,1314 @@
+{
+ "year": 2008,
+ "source": "https://link.springer.com/conference/eccv",
+ "read": "2026-12-23",
+ "note": "the names of the sessions are the headings of the books; the books name no session chairs",
+ "sessions": [
+  {
+   "title": "Recognition",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to Localize Objects with Structured Output Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Nouns: Exploiting Prepositions and Comparative Adjectives for Learning Visual Classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Spatial Context: Using Stuff to Find Things",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Segmentation and Recognition Using Structure from Motion Point Clouds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Keypoint Signatures for Fast Learning and Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Scalable Dataset Construction: An Active Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GeoS: Geodesic Image Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous Motion Detection and Background Reconstruction with a Mixed-State Conditional Markov Random Field",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semidefinite Programming Heuristics for Surface Reconstruction Ambiguities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Optimal Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Recognize Activities from the Wrong View Point",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Parametric and Non-parametric Curve Evolution for Medical Image Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Localizing Objects with Smart Dictionaries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weakly Supervised Object Localization with Stable Segmentations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Perceptual Comparison of Distance Measures for Color Constancy Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scale Invariant Action Recognition Using Compound Features Mined from Dense Spatio-temporal Corners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-supervised On-Line Boosting for Robust Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reformulating and Optimizing the Mumford-Shah Functional on a Graph - A Faster, Lower Energy Solution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Viewpoint Invariant Pedestrian Recognition with an Ensemble of Localized Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Perspective Nonrigid Shape and Motion Recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shadows in Three-Source Photometric Stereo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hamming Embedding and Weak Geometric Consistency for Large Scale Image Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating Geo-temporal Location of Stationary Cameras Using Shadow Trajectories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Experimental Comparison of Discrete and Continuous Shape Optimization Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image Feature Extraction Using Gradient Local Auto-Correlations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Building Textures for Reconstructing Partially Occluded Facades",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonrigid Image Registration Using DynamicHigher-Order MRF Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking of Abrupt Motion Using Wang-Landau Monte Carlo Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Surface Visibility Probabilities in 3D Cluttered Scenes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Generative Shape Regularization Model for Robust Face Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling and Recognition of Landmark Image Collections Using Iconic Scene Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VideoCut: Removing Irrelevant Frames by Discovering the Object of Interest",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASN: Image Keypoint Detection from Adaptive Shape Neighborhood",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Sparse Matrix Gaussian Process Regression and Vision Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-stage Contour Based Detection of Deformable Objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brain Hallucination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Range Flow for Varying Illumination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Some Objects Are More Equal Than Others: Measuring and Predicting Importance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Multiple Structures Estimation with J-Linkage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Human Activity Recognition with Metric Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shape Matching by Segmentation Averaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Search Space Reduction for MRF Stereo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating 3D Face Model and Facial Deformation from a Single Image Based on Expression Manifold Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D Face Recognition by Local Shape Difference Boosting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently Learning Random Fields for Stereo Vision with Sparse Message Passing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recovering Light Directions and Camera Poses from a Single Sphere",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking with Dynamic Hidden-State Shape Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive Tracking of 2D Generic Objects with Spacetime Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Segmentation Based Variational Model for Accurate Optical Flow Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Similarity Features for Facial Event Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building a Compact Relevant Sample Coverage for Relevance Feedback in Content-Based Image Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Learning for Deformable Shape Segmentation: A Comparative Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Locality Alignment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Stereo",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Dense Scene Flow from Sparse or Dense Stereo Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integration of Multiview Stereo and Silhouettes Via Convex Functionals on Convex Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Multiple Hypotheses to Improve Depth-Maps for Multi-View Stereo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Structures in L-Infinity Norm Minimization for Structure and Motion Reconstruction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "People",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Floor Fields for Tracking in High Density Crowd Scenes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Naked Truth: Estimating Body Shape Under Clothing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal Surface Tracking Using Mesh Evolution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Faces",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Grassmann Registration Manifolds for Face Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Facial Expression Recognition Based on 3D Dynamic Range Model Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Face Alignment Via Component-Based Discriminative Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving People Search Using Query Expansions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Automatic Single-View 3-d Reconstruction of Urban Scenes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fourier Analysis of the 2D Screened Poisson Equation for Gradient Domain Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anisotropic Geodesics for Perceptual Grouping and Domain Meshing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regularized Partial Matching of Rigid Shapes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compressive Sensing for Background Subtraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust 3D Pose Estimation and Efficient 2D Region-Based Segmentation from a 3D Shape Prior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear Time Maximally Stable Extremal Regions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Edge-Based Methods for Estimating Manhattan Frames in Urban Imagery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple Component Learning for Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Approach to Integrating Multiple Cues in Visual Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Accurate Rotation Estimation on the 2-Sphere without Correspondences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Lattice-Preserving Multigrid Method for Solving the Inhomogeneous Poisson Equations Used in Image Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SMD: A Locally Stable Monotonic Change Invariant Feature Descriptor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding Actions Using Shape Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-View Action Recognition from Temporal Self-similarities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Window Annealing over Square Lattice Markov Random Field",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Classification and Part Localization by Consistency Amplification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous Visual Recognition of Manipulation Actions and Manipulated Objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Contour Based Segmentation of 3D Surfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Is a Good Nearest Neighbors Algorithm for Finding Similar Patches in Images?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning for Optical Flow Using Stochastic Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Region-Based 2D Deformable Generalized Cylinder for Narrow Structures Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pose Priors for Simultaneously Solving Alignment and Correspondence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latent Pose Estimator for Continuous Action Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relevant Feature Selection for Human Pose Estimation and Localization in Cluttered Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Determining Patch Saliency Using Low-Level Context",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Edge-Preserving Smoothing and Mean-Shift Segmentation of Video Streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deformed Lattice Discovery Via Efficient Mean-Shift Belief Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local Statistic Based Region Segmentation with Automatic Scale Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comparative Analysis of RANSAC Techniques Leading to Adaptive Real-Time Random Sample Consensus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Video Registration Using Dynamic Textures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Support Vector Random Fields: Joint Training to Combine Local and Global Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scene Segmentation Using the Wisdom of Crowds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of Symmetric Transfer Error for Sub-frame Video Synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shape-Based Retrieval of Heart Sounds for Disease Similarity Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning CRFs Using Graph Cuts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Correspondence Via Graph Matching: Models and Global Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Event Modeling and Recognition Using Markov Logic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Illumination and Person-Insensitive Head Pose Estimation Using Distance Metric Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "2D Image Analysis by Generalized Hilbert Transforms in Conformal Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Dense and Scale-Invariant Spatio-Temporal Interest Point Detector",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Graph Based Subspace Semi-supervised Learning Framework for Dimensionality Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Tracking and Reacquisition Using Co-trained Generative and Discriminative Trackers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Analysis of Global Motion Chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Image Labeling and Its Application to Facial Action Labeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real Time Feature Based 3-D Deformable Face Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rank Classification of Linear Line Structure in Determining Trifocal Tensor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Visual Shape Lexicon for Document Image Content Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Structure Learning: Hierarchical Recursive Composition, Suspicious Coincidence and Competitive Exclusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contour Context Selection for Object Detection: A Set-to-Set Contour Matching Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tracking",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust Object Tracking by Hierarchical Association of Detection Responses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the Agility of Keyframe-Based SLAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Articulated Multi-body Tracking under Egomotion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Real-Time Visual Tracking Using Pixel-Wise Posteriors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matching",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3D Non-rigid Surface Matching and Registration Based on Holomorphic Differentials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Two-View Stereo Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SIFT Flow: Dense Correspondence across Different Scenes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning+Features",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discriminative Sparse Image Models for Class-Specific Edge Detection and Image Interpretation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-local Regularization of Inverse Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Training Hierarchical Feed-Forward Visual Recognition Models Using Transfer Learning from Pseudo-Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Optical Flow",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session III",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing Binary MRFs with Higher Order Cliques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-camera Tracking and Atypical Motion Detection with Behavioral Maps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Image Colorization Via Multimodal Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CSDD Features: Center-Surround Distribution Distance for Feature Extraction and Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting Carried Objects in Short Video Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constrained Maximum Likelihood Learning of Bayesian Networks for Facial Action Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Scale Estimation from Ensemble Inlier Sets for Random Sample Consensus Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Camera Smoothing in Sequential Structure-from-Motion Using Approximate Cross-Validation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-automatic Motion Segmentation with Motion Layer Mosaics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unified Frequency Domain Analysis of Lightfield Cameras",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Segmenting Fiber Bundles in Diffusion Tensor Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "View Point Tracking of Rigid Objects Based on Shape Sub-manifolds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative Image Segmentation Using Random Walks with Restart",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Background Subtraction on Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Statistical Confidence Measure for Optical Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Generator of Minimal Problem Solvers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Baseline for Image Annotation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Behind the Depth Uncertainty: Resolving Ordinal Depth in SFM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Long-Range Random Field and Its Application to Image Denoising",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Output Regularized Metric Learning with Side Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Student-tMixture Filter for Robust, Real-Time Visual Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Photo and Video Quality Evaluation: Focusing on the Subject",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Bi-directional Framework for Unifying Parametric Image Alignment Approaches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct Bundle Estimation for Recovery of Shape, Reflectance Property and Light Position",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Cascade of Detectors for Individual Object Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scale-Dependent/Invariant Local 3D Shape Descriptors for Fully Automatic Registration of Multiple Sets of Range Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Star Shape Prior for Graph-Cut Image Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient NCC-Based Image Matching in Walsh-Hadamard Domain",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Object Recognition by Integrating Multiple Image Segmentations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Linear Time Histogram Metric for Improved SIFT Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Extended Phase Field Higher-Order Active Contour Model for Networks and Its Application to Road Network Extraction from VHR Satellite Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Generic Neighbourhood Filtering Framework for Matrix Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-scale Improves Boundary Detection in Natural Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating 3D Trajectories of Periodic Motions from Stationary Monocular Views",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Learning of Skeletons from Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-layered Decomposition of Recurrent Scenes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SERBoost: Semi-supervised Boosting with Expectation Regularization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "View Synthesis for Recognizing Unseen Poses of Object Classes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Projected Texture for Object Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prior-Based Piecewise-Smooth Segmentation by Template Competitive Deformation Using Partitions of Unity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vision-Based Multiple Interacting Targets Tracking via On-Line Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Incremental Learning Method for Unconstrained Gaze Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partial Difference Equations over Graphs: Morphological Processing of Arbitrary Discrete Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Shape Analysis of a Human Body in Clothing Using Time-Series Part-Labeled Volumes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kernel Codebooks for Scene Categorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple Tree Models for Occlusion and Spatial Constraints in Human Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structuring Visual Words in 3D for Arbitrary-View Object Localization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-thread Parsing for Recognizing Complex Events in Videos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Signature-Based Document Image Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Effective Approach to 3D Deformable Surface Tracking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "MRFs",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Belief Propagation with Directional Statistics for Solving the Shape-from-Shading Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Convex Formulation of Continuous Multi-label Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Loose LP-Relaxations: Optimizing MRFs by Repairing Cycles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Segmentation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Image Segmentation in the Presence of Shadows and Highlights",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image Segmentation by Branch-and-Mincut",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Is a Good Image Segment? A Unified Approach to Segment Extraction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Photography",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Light-Efficient Photography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible Depth of Field Photography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Priors for Large Photo Collections and What They Reveal about Cameras",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Camera Trade-Offs through a Bayesian Analysis of Light Field Projections",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session IV",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Searching the World's Herbaria: A System for Visual Identification of Plant Species",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Column-Pivoting Based Strategy for Monomial Ordering in Numerical Gröbner Basis Calculations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-recognition of Image Pairs by Data-Driven Monte Carlo Image Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Movie/Script: Alignment and Parsing of Video and Text Transcription",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using 3D Line Segments for Robust and Efficient Change Detection from Multiple Noisy Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Action Recognition with a Bio-inspired Feedforward Motion Processing Model: The Richness of Center-Surround Interactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linking Pose and Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Delineation of Dendritic Networks in Noisy Image Stacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calibration from Statistical Properties of the Visual World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regular Texture Analysis as Statistical Model Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Higher Dimensional Affine Registration and Vision Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Concept Classification by Joint Semi-supervised Learning of Feature Subspaces and Support Vector Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning from Real Images to Model Lighting Variations for Face Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Global Minimum through Combined Local Minima",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differential Spatial Resection - Pose Estimation Using a Single Local Image Feature",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Riemannian Anisotropic Diffusion for Tensor Valued Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FaceTracer: A Search Engine for Large Collections of Images with Faces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Does the Sky Tell Us about the Camera?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Three Dimensional Curvilinear Structure Detection Using Optimally Oriented Flux",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scene Segmentation for Behaviour Correlation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Visual Tracking Based on an Effective Appearance Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Key Object Driven Multi-category Object Recognition, Localization and Tracking Using Spatio-temporal Context",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Pose-Invariant Descriptor for Human Detection and Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Texture-Consistent Shadow Removal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scene Discovery by Matrix Factorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous Detection and Registration for Ileo-Cecal Valve Detection in 3D CT Colonography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing Category Hierarchies for Visual Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sample Sufficiency and PCA Dimension for Statistical Shape Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locating Facial Features with an Extended Active Shape Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Integration of Generalized Cues for Person Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extracting Moving People from Internet Videos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple Instance Boost Using Graph Embedding Based Decision Stump for Pedestrian Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Object Detection from Large-Scale 3D Datasets Using Bottom-Up and Top-Down Descriptors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making Background Subtraction Robust to Sudden Illumination Changes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Closed-Form Solution to Non-rigid 3D Surface Registration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing Decision Trees and Forests on a GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "General Imaging Geometry for Central Catadioptric Cameras",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating Radiometric Response Functions from Image Noise Variance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Image Registration Problems Using Interior Point Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D Face Model Fitting for Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multi-scale Vector Spline Method for Estimating the Fluids Motion on Satellite Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Energy Minimization Via Repeated Binary Fusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unified Crowd Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quick Shift and Kernel Methods for Mode Seeking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast Algorithm for Creating a Compact and Discriminative Visual Codebook",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Dynamic Conditional Random Field Model for Joint Labeling of Object and Scene Classes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local Regularization for Multiclass Classification Facing Significant Intraclass Variations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Saliency Based Opportunistic Search for Object Part Extraction and Labeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stereo Matching: An Outlier Confidence Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Shape Retrieval by Learning Graph Transduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cat Head Detection - How to Effectively Exploit Shape and Texture Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Motion Context: A New Representation for Human Action Recognition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Active Reconstruction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Temporal Dithering of Illumination for Fast Active Vision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compressive Structured Light for Recovering Inhomogeneous Participating Media",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Passive Reflectometry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fusion of Feature- and Area-Based Information for Urban Buildings Modeling from Aerial Imagery",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}
