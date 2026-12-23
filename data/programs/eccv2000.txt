@@ -1,13 +1,25 @@
 # ECCV 2000
 # source: https://dblp.org/db/conf/eccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://link.springer.com/conference/eccv (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 116 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the names of the sessions are the headings of the books; the books name no session chairs
+@session Recognition & Modelling I | 
 Non-linear Bayesian Image Modelling | Christopher M. Bishop {Christopher M. Bishop Dblpbxchristophermbishop}; John M. Winn {John M. Winn Dblpwxjohnmwinn}
 Unsupervised Learning of Models for Recognition | Markus Weber {Markus Weber Dblpaixgbfa}; Max Welling {Max Welling Dblpbgxccig}; Pietro Perona {Pietro Perona Dblppxpietroperona}
 Learning Over Multiple Temporal Scales in Image Databases | Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag}; Andrew Lippman {Andrew Lippman Dblpgaxcgbg}
 Colour Image Retrieval and Object Recognition Using the Multimodal Neighbourhood Signature | Jiri Matas {Jiri Matas Dblpmxjirimatas}; Dimitri Koubaroulis {Dimitri Koubaroulis Dblpjexbfbc}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}
+Partitioned Sampling, Articulated Objects, and Interface-Quality Hand Tracking | John MacCormick {John MacCormick Dblpbhxecj}; Michael Isard {Michael Isard Dblpbhxfhfb}
+Real-Time Tracking of Multiple Articulated Structures in Multiple Views | Tom Drummond {Tom Drummond Dblpfaxbgdd}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Pedestrian Detection from a Moving Vehicle | Dariu Gavrila {Dariu Gavrila Dblpgxdariugavrila}
+Vision-Based Guidance and Control of Robots in Projective Space | Andreas Ruf {Andreas Ruf Dblpacxcjbi}; Radu Horaud {Radu Horaud Dblpfjxcajh}
+@session Stereoscopic Vision | 
 Approximate N-View Stereo | Kiriakos N. Kutulakos {Kiriakos N. Kutulakos Dblpgexeihf}
 A Minimal Set of Constraints for the Trivocal Tensor | Nikos Canterakis {Nikos Canterakis Dblpehxdcjj}
 Intrinsic Images for Dense Stereo Matching with Occlusions | César Silva {César Silva Dblpbhxbdfa}; José Santos-Victor {José Santos-Victor Dblpbbxbcgf}
+A General Method for Unsupervised Segmentation of Images Using a Multiscale Approach | Alvin Harvey Kam {Alvin Harvey Kam Dblpgixigc}; William J. Fitzgerald {William J. Fitzgerald Dblpdfxbjccyb}
+Image Segmentation by Nonparametric Clustering Based on the Kolmogorov-Smirnov Distance | Eric J. Pauwels {Eric J. Pauwels Dblpdaxdcie}; Greet Frederix {Greet Frederix Dblpgdxgjae}
+Euclidean Group Invariant Computation of Stochastic Completion Fields Using Shiftable-Twistable Functions | John W. Zweck {John W. Zweck Dblpacxfeia}; Lance R. Williams {Lance R. Williams Dblpeexbgcf}
+@session Recognition & Modelling / Stereoscopic Vision / Texture, Shading, & Colour | 
 Local Scale Selection for Gaussian Based Description Techniques | Olivier Chomat {Olivier Chomat Dblpdaxfaii}; Vincent Colin de Verdière {Vincent Colin de Verdière Dblpfixbcaa}; Daniela Hall {Daniela Hall Dblphaxcidd}; James L. Crowley {James L. Crowley Dblpfaxdcij}
 Anti-Faces for Detection | Daniel Keren {Daniel Keren Dblpbgxdjcb}; Margarita Osadchy {Margarita Osadchy Dblpjgxcgai}; Craig Gotsman {Craig Gotsman Dblpjjxdeii}
 Combining Elastic and Statistical Models of Appearance Variation | Timothy F. Cootes {Timothy F. Cootes Dblpccxejfj}; Christopher J. Taylor {Christopher J. Taylor Dblpdhxghff}
@@ -29,46 +41,6 @@ Colour by Correlation in a Three-Dimensional Colour Space | Kobus Barnard {Kobus
 Improvements to Gamut Mapping Colour Constancy Algorithms | Kobus Barnard {Kobus Barnard Dblpfdxcggg}
 Gray Scale and Rotation Invariant Texture Classification with Local Binary Patterns | Timo Ojala {Timo Ojala Dblpgcxdiec}; Matti Pietikäinen {Matti Pietikäinen Dblpjfxejff}; Topi Mäenpää {Topi Mäenpää Dblpedxdibe}
 Adapting Spectral Scale for Shape from Texture | Eraldo Ribeiro {Eraldo Ribeiro Dblpjcxbacf}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
-Learning to Recognize 3D Objects with SNoW | Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}; Dan Roth {Dan Roth Dblprxdanroth}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}
-Region-Based Object Recognition Using Shape-from-Shading | Philip L. Worthington {Philip L. Worthington Dblpbhxccba}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
-Recognizing Walking People | Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
-A Probabilistic Sensor for the Perception and Recognition of Activities | Olivier Chomat {Olivier Chomat Dblpdaxfaii}; Jérôme Martin {Jérôme Martin Dblpbcxgihd}; James L. Crowley {James L. Crowley Dblpfaxdcij}
-Homography Tensors: On Algebraic Entities that Represent Three Views of Static or Moving Planar Points | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Lior Wolf {Lior Wolf Dblpidxebad}
-Plane+Parallax, Tensors and Factorization | Bill Triggs {Bill Triggs Dblpejxbgcc}
-Factorization with Uncertainty | Michal Irani {Michal Irani Dblpaexdbja}; P. Anandan {P. Anandan Dblpdexgfjyb}
-Estimating the Jacobian of the Singular Value Decomposition: Theory and Applications | Théodore Papadopoulo {Théodore Papadopoulo Dblpgfxcbad}; Manolis I. A. Lourakis {Manolis I. A. Lourakis Dblpdgxbbbh}
-Diffeomorphic Matching Problems in One Dimension: Designing and Minimizing Matching Functionals | Alain Trouvé {Alain Trouvé Dblpgbxdijj}; Laurent Younes {Laurent Younes Dblpeixfegj}
-Level Sets and Distance Functions | José Gomes {José Gomes Dblpbixhga}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}
-Divergence-Based Medial Surfaces | Sylvain Bouix {Sylvain Bouix Dblpaaxbjfe}; Kaleem Siddiqi {Kaleem Siddiqi Dblpsxkaleemsiddiqi}
-3D Reconstruction from Tangent-of-Sight Measurements of a Moving Object Seen from a Moving Camera | Dana Segal {Dana Segal Dblpegxdbia}; Amnon Shashua {Amnon Shashua Dblpehxbejc}
-A Six Point Solution for Structure and Motion | Frederik Schaffalitzky {Frederik Schaffalitzky Dblpecxha}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}; Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}
-Reconstruction from Uncalibrated Sequences with a Hierarchy of Trifocal Tensors | David Nistér {David Nistér Dblpahxbfdd}
-Characterizing Depth Distortion due to Calibration Uncertainty | Loong Fah Cheong {Loong Fah Cheong Dblpcxloongfahcheong}; Chin-Hwee Peh {Chin-Hwee Peh Dblpegxgch}
-On Calibration and Reconstruction from Planar Curves | Jeremy Yermiyahou Kaminski {Jeremy Yermiyahou Kaminski Dblpfdxbjc}; Amnon Shashua {Amnon Shashua Dblpehxbejc}
-How Does CONDENSATION Behave with a Finite Number of Samples? | Oliver D. King {Oliver D. King Dblpgexfhaj}; David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}
-On the Structure and Properties of the Quadrifocal Tensor | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Lior Wolf {Lior Wolf Dblpidxebad}
-Geotensity Constraint for 3D Surface Reconstruction under Multiple Light Sources | Atsuto Maki {Atsuto Maki Dblpdgxfeda}; Charles Wiles {Charles Wiles Dblpcixggjj}
-Noise-Resistant Affine Skeletons of Planar Curves | Santiago Betelú {Santiago Betelú Dblphixcgba}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}; Allen R. Tannenbaum {Allen R. Tannenbaum Dblptxallentannenbaum}; Peter J. Giblin {Peter J. Giblin Dblpfjxbidd}
-Shape and Radiance Estimation from the Information-Divergence of Blurred Images | Paolo Favaro {Paolo Favaro Dblpacxebgc}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
-Surface Matching with Large Deformations and Arbitrary Topology: A Geodesic Distance Evolution Scheme on a 3-Manifold | Etienne G. Huot {Etienne G. Huot Dblpbhxchhg}; Hussein M. Yahia {Hussein M. Yahia Dblpfaxdabg}; Isaac Cohen {Isaac Cohen Dblpdfxffhg}; Isabelle Herlin {Isabelle Herlin Dblpbhxfcdj}
-Duals, Invariants, and the Recognition of Smooth Objects from their Occlucing Contours | David Renaudie {David Renaudie Dblpaixide}; David J. Kriegman {David J. Kriegman Dblpkxdavidjkriegman}; Jean Ponce {Jean Ponce Dblppxjeanponce}
-On Utilising Template and Feature-Based Correspondence in Multi-view Appearance Models | Sami Romdhani {Sami Romdhani Dblpgdxcfej}; Alexandra Psarrou {Alexandra Psarrou Dblpcfxbhdf}; Shaogang Gong {Shaogang Gong Dblpbhxedij}
-Wide Baseline Point Matching Using Affine Invariants Computed from Intensity Profiles | Dennis Tell {Dennis Tell Dblpdaxdahf}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
-Determining Correspondences for Statistical Models of Appearance | Kevin N. Walker {Kevin N. Walker Dblpcbxgbj}; Timothy F. Cootes {Timothy F. Cootes Dblpccxejfj}; Christopher J. Taylor {Christopher J. Taylor Dblpdhxghff}
-Approximation and Processing of Intensity Images with Dicontinuity-Preserving Adaptive Triangular Meshes | Miguel Ángel García {Miguel Ángel García Dblpaixbihh}; Boris Xavier Vintimilla {Boris Xavier Vintimilla Dblpdfxfaad}; Angel Domingo Sappa {Angel Domingo Sappa Dblpcjxggid}
-Scale Dependent Differential Geometry for the Measurement of Center Line and Diameter in 3D Curvilinear Structures | Geert J. Streekstra {Geert J. Streekstra Dblpdgxcbag}; Rein van den Boomgaard {Rein van den Boomgaard Dblpdcxbfge}; Arnold W. M. Smeulders {Arnold W. M. Smeulders Dblpbfxfeaa}
-Fast Selective Detection of Rotational Symmetries Using Normalized Inhibition | Björn Johansson {Björn Johansson Dblpcfxgcecyc}; Gösta H. Granlund {Gösta H. Granlund Dblpgfxcacj}
-Multibody Structure and Motion: 3-D Reconstruction of Independently Moving Objects | Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
-Integrating Local Affine into Global Projective Images in the Joint Image Space | P. Anandan {P. Anandan Dblpdexgfjyb}; Shai Avidan {Shai Avidan Dblpacxgbh}
-Ambiguous Configurations for 3-View Projective Reconstruction | Richard I. Hartley {Richard I. Hartley Dblphxrihartley}
-On the Reprojection of 3D and 2D Scenes Without Explicit Model Selection | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Shai Avidan {Shai Avidan Dblpacxgbh}
-Partitioned Sampling, Articulated Objects, and Interface-Quality Hand Tracking | John MacCormick {John MacCormick Dblpbhxecj}; Michael Isard {Michael Isard Dblpbhxfhfb}
-Real-Time Tracking of Multiple Articulated Structures in Multiple Views | Tom Drummond {Tom Drummond Dblpfaxbgdd}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
-Pedestrian Detection from a Moving Vehicle | Dariu Gavrila {Dariu Gavrila Dblpgxdariugavrila}
-Vision-Based Guidance and Control of Robots in Projective Space | Andreas Ruf {Andreas Ruf Dblpacxcjbi}; Radu Horaud {Radu Horaud Dblpfjxcajh}
-A General Method for Unsupervised Segmentation of Images Using a Multiscale Approach | Alvin Harvey Kam {Alvin Harvey Kam Dblpgixigc}; William J. Fitzgerald {William J. Fitzgerald Dblpdfxbjccyb}
-Image Segmentation by Nonparametric Clustering Based on the Kolmogorov-Smirnov Distance | Eric J. Pauwels {Eric J. Pauwels Dblpdaxdcie}; Greet Frederix {Greet Frederix Dblpgdxgjae}
-Euclidean Group Invariant Computation of Stochastic Completion Fields Using Shiftable-Twistable Functions | John W. Zweck {John W. Zweck Dblpacxfeia}; Lance R. Williams {Lance R. Williams Dblpeexbgcf}
 Bootstrap Initialization of Nonparametric Texture Models for Tracking | Kentaro Toyama {Kentaro Toyama Dblpcexbede}; Ying Wu {Ying Wu Dblpgexfieayb}
 Quasi-Random Sampling for Condensation | Vasanth Philomin {Vasanth Philomin Dblpiexegbe}; Ramani Duraiswami {Ramani Duraiswami Dblpdxramaniduraiswami}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
 Tracking Discontinuous Motion Using Bayesian Inference | Jamie Sherrah {Jamie Sherrah Dblpaixdcaa}; Shaogang Gong {Shaogang Gong Dblpbhxedij}
@@ -90,13 +62,54 @@ New Algorithms for Controlling Active Contours Shape and Topology | Hervé Delin
 Motion Segmentation by Tracking Edge Information over Multiple Frames | Paul Smith {Paul Smith Dblpigxfhjh}; Tom Drummond {Tom Drummond Dblpfaxbgdd}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
 Data-Driven Extraction of Curved Intersection Lanemarks from Road Traffic Image Sequences | Klaus Mück {Klaus Mück Dblphdxedja}; Hans-Hellmut Nagel {Hans-Hellmut Nagel Dblpebxhda}; Markus Middendorf {Markus Middendorf Dblpcfxfiff}
 Tracking and Characterization of Highly Deformable Cloud Structures | Christophe Papin {Christophe Papin Dblpiexdcbd}; Patrick Bouthemy {Patrick Bouthemy Dblpahxegbg}; Étienne Mémin {Étienne Mémin Dblpjaxcgdc}; Guy Rochard {Guy Rochard Dblpeexeehi}
+@session Recognition & Modelling II | 
+Learning to Recognize 3D Objects with SNoW | Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}; Dan Roth {Dan Roth Dblprxdanroth}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}
+Region-Based Object Recognition Using Shape-from-Shading | Philip L. Worthington {Philip L. Worthington Dblpbhxccba}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
+Recognizing Walking People | Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+A Probabilistic Sensor for the Perception and Recognition of Activities | Olivier Chomat {Olivier Chomat Dblpdaxfaii}; Jérôme Martin {Jérôme Martin Dblpbcxgihd}; James L. Crowley {James L. Crowley Dblpfaxdcij}
+@session Structure from Motion I | 
+Homography Tensors: On Algebraic Entities that Represent Three Views of Static or Moving Planar Points | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Lior Wolf {Lior Wolf Dblpidxebad}
+Plane+Parallax, Tensors and Factorization | Bill Triggs {Bill Triggs Dblpejxbgcc}
+Factorization with Uncertainty | Michal Irani {Michal Irani Dblpaexdbja}; P. Anandan {P. Anandan Dblpdexgfjyb}
+Estimating the Jacobian of the Singular Value Decomposition: Theory and Applications | Théodore Papadopoulo {Théodore Papadopoulo Dblpgfxcbad}; Manolis I. A. Lourakis {Manolis I. A. Lourakis Dblpdgxbbbh}
+@session Shape | 
+Diffeomorphic Matching Problems in One Dimension: Designing and Minimizing Matching Functionals | Alain Trouvé {Alain Trouvé Dblpgbxdijj}; Laurent Younes {Laurent Younes Dblpeixfegj}
+Level Sets and Distance Functions | José Gomes {José Gomes Dblpbixhga}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}
+Divergence-Based Medial Surfaces | Sylvain Bouix {Sylvain Bouix Dblpaaxbjfe}; Kaleem Siddiqi {Kaleem Siddiqi Dblpsxkaleemsiddiqi}
+@session Structure from Motion / Shape / Image Features | 
+3D Reconstruction from Tangent-of-Sight Measurements of a Moving Object Seen from a Moving Camera | Dana Segal {Dana Segal Dblpegxdbia}; Amnon Shashua {Amnon Shashua Dblpehxbejc}
+A Six Point Solution for Structure and Motion | Frederik Schaffalitzky {Frederik Schaffalitzky Dblpecxha}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}; Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}
+Reconstruction from Uncalibrated Sequences with a Hierarchy of Trifocal Tensors | David Nistér {David Nistér Dblpahxbfdd}
+Characterizing Depth Distortion due to Calibration Uncertainty | Loong Fah Cheong {Loong Fah Cheong Dblpcxloongfahcheong}; Chin-Hwee Peh {Chin-Hwee Peh Dblpegxgch}
+On Calibration and Reconstruction from Planar Curves | Jeremy Yermiyahou Kaminski {Jeremy Yermiyahou Kaminski Dblpfdxbjc}; Amnon Shashua {Amnon Shashua Dblpehxbejc}
+How Does CONDENSATION Behave with a Finite Number of Samples? | Oliver D. King {Oliver D. King Dblpgexfhaj}; David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}
+On the Structure and Properties of the Quadrifocal Tensor | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Lior Wolf {Lior Wolf Dblpidxebad}
+Geotensity Constraint for 3D Surface Reconstruction under Multiple Light Sources | Atsuto Maki {Atsuto Maki Dblpdgxfeda}; Charles Wiles {Charles Wiles Dblpcixggjj}
+Noise-Resistant Affine Skeletons of Planar Curves | Santiago Betelú {Santiago Betelú Dblphixcgba}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}; Allen R. Tannenbaum {Allen R. Tannenbaum Dblptxallentannenbaum}; Peter J. Giblin {Peter J. Giblin Dblpfjxbidd}
+Shape and Radiance Estimation from the Information-Divergence of Blurred Images | Paolo Favaro {Paolo Favaro Dblpacxebgc}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
+Surface Matching with Large Deformations and Arbitrary Topology: A Geodesic Distance Evolution Scheme on a 3-Manifold | Etienne G. Huot {Etienne G. Huot Dblpbhxchhg}; Hussein M. Yahia {Hussein M. Yahia Dblpfaxdabg}; Isaac Cohen {Isaac Cohen Dblpdfxffhg}; Isabelle Herlin {Isabelle Herlin Dblpbhxfcdj}
+Duals, Invariants, and the Recognition of Smooth Objects from their Occlucing Contours | David Renaudie {David Renaudie Dblpaixide}; David J. Kriegman {David J. Kriegman Dblpkxdavidjkriegman}; Jean Ponce {Jean Ponce Dblppxjeanponce}
+On Utilising Template and Feature-Based Correspondence in Multi-view Appearance Models | Sami Romdhani {Sami Romdhani Dblpgdxcfej}; Alexandra Psarrou {Alexandra Psarrou Dblpcfxbhdf}; Shaogang Gong {Shaogang Gong Dblpbhxedij}
+Wide Baseline Point Matching Using Affine Invariants Computed from Intensity Profiles | Dennis Tell {Dennis Tell Dblpdaxdahf}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+Determining Correspondences for Statistical Models of Appearance | Kevin N. Walker {Kevin N. Walker Dblpcbxgbj}; Timothy F. Cootes {Timothy F. Cootes Dblpccxejfj}; Christopher J. Taylor {Christopher J. Taylor Dblpdhxghff}
+Approximation and Processing of Intensity Images with Dicontinuity-Preserving Adaptive Triangular Meshes | Miguel Ángel García {Miguel Ángel García Dblpaixbihh}; Boris Xavier Vintimilla {Boris Xavier Vintimilla Dblpdfxfaad}; Angel Domingo Sappa {Angel Domingo Sappa Dblpcjxggid}
+Scale Dependent Differential Geometry for the Measurement of Center Line and Diameter in 3D Curvilinear Structures | Geert J. Streekstra {Geert J. Streekstra Dblpdgxcbag}; Rein van den Boomgaard {Rein van den Boomgaard Dblpdcxbfge}; Arnold W. M. Smeulders {Arnold W. M. Smeulders Dblpbfxfeaa}
+Fast Selective Detection of Rotational Symmetries Using Normalized Inhibition | Björn Johansson {Björn Johansson Dblpcfxgcecyc}; Gösta H. Granlund {Gösta H. Granlund Dblpgfxcacj}
+@session Structure from Motion II | 
+Multibody Structure and Motion: 3-D Reconstruction of Independently Moving Objects | Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Integrating Local Affine into Global Projective Images in the Joint Image Space | P. Anandan {P. Anandan Dblpdexgfjyb}; Shai Avidan {Shai Avidan Dblpacxgbh}
+Ambiguous Configurations for 3-View Projective Reconstruction | Richard I. Hartley {Richard I. Hartley Dblphxrihartley}
+On the Reprojection of 3D and 2D Scenes Without Explicit Model Selection | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Shai Avidan {Shai Avidan Dblpacxgbh}
+@session Calibration | 
 A Unifying Theory for Central Panoramic Systems and Practical Applications | Christopher Geyer {Christopher Geyer Dblpgexfccc}; Konstantinos Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}
 Binocular Self-Alignment and Calibration from Planar Scenes | Joss Knight {Joss Knight Dblpcdxdieb}; Ian D. Reid {Ian D. Reid Dblprxiandreidb}
 The Role of Self-Calibration in Euclidean Reconstruction from Two Rotating and Zooming Cameras | Eric Hayman {Eric Hayman Dblpjgxfcfa}; Lourdes de Agapito {Lourdes Agapito Dblphaxdgjh}; Ian D. Reid {Ian D. Reid Dblprxiandreidb}; David William Murray {David William Murray Dblpgaxfjdjyb}
 Hand-Eye Calibration from Image Derivatives | Henrik Malm {Henrik Malm Dblphhxghfh}; Anders Heyden {Anders Heyden Dblpifxhbh}
+@session Medical Image Understanding | 
 Multimodal Elastic Matching of Brain Images | Alexis Roche {Alexis Roche Dblpeexcbja}; Alexandre Guimond {Alexandre Guimond Dblpjexhic}; Nicholas Ayache {Nicholas Ayache Dblpaxnicholasayache}; Jean Meunier {Jean Meunier Dblpahxfiji}
 A Physically-Based Statistical Deformable Model for Brain Image Analysis | Christophoros Nikou {Christophoros Nikou Dblpcgxecj}; Fabrice Heitz {Fabrice Heitz Dblpfixcfhg}; Jean-Paul Armspach {Jean-Paul Armspach Dblpdixdgec}; Gloria Bueno {Gloria Bueno Dblpcgxjabf}
 Minimal Paths in 3D Images and Application to Virtual Endoscopy | Thomas Deschamps {Thomas Deschamps Dblpbgxbhdf}; Laurent D. Cohen {Laurent D. Cohen Dblpcxlaurentdcohen}
+@session Calibration / Medical Image Understanding / Visual Motion | 
 Kruppa Equation Revisited: Its Renormalization and Degeneracy | Yi Ma {Yi Ma Dblpgjxbbbcyb}; René Vidal {René Vidal Dblpvxrenevidal}; Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}; Shankar Sastry {Shankar Sastry Dblpsxshankarsastry}
 Registration with a Moving Zoom Lens Camera for Augmented Reality Applications | Gilles Simon {Gilles Simon Dblpbbxbbhh}; Marie-Odile Berger {Marie-Odile Berger Dblpigxchji}
 Calibration of a Moving Camera Using a Planar Pattern: Optimal Computation, Relibility Evaluation, and Stabilization by Model Selection | Chikara Matsunaga {Chikara Matsunaga Dblpfdxfjbi}; Ken-ichi Kanatani {Ken-ichi Kanatani Dblpkxkenichikanatani}
@@ -113,6 +126,7 @@ Non-parametric Model for Background Subtraction | Ahmed M. Elgammal {Ahmed M. El
 Qualitative Spatiotemporal Analysis Using an Oriented Energy Representation | Richard P. Wildes {Richard P. Wildes Dblpbcxfccc}; James R. Bergen {James R. Bergen Dblpjexfdca}
 Regularised Range Flow | Hagen Spies {Hagen Spies Dblpajxfieb}; Bernd Jähne {Bernd Jähne Dblpjhxgbac}; John L. Barron {John L. Barron Dblpbxjohnlbarron}
 Visual Encoding of Tilt from Optic Flow: Psychophysics and Computational Modelling | Huiying Zhong {Huiying Zhong Dblpiixbcdg}; Valérie Cornilleau-Pérès {Valérie Cornilleau-Pérès Dblpbixfhje}; Loong Fah Cheong {Loong Fah Cheong Dblpcxloongfahcheong}; Jacques Droulez {Jacques Droulez Dblpjixgaaa}
+@session Visual Motion | 
 IMPSAC: Synthesis of Importance Sampling and Random Sample Consensus | Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}; Colin Davidson {Colin Davidson Dblpbcxcifh}
 Egomotion Estimation Using Quadruples of Collinear Image Points | Manolis I. A. Lourakis {Manolis I. A. Lourakis Dblpdgxbbbh}
 Geometric Driven Optical Flow Estimation and Segmentation for 3D Reconstruction | Lionel Oisel {Lionel Oisel Dblpebxceci}; Étienne Mémin {Étienne Mémin Dblpjaxcgdc}; Luce Morin {Luce Morin Dblpjfxgdbi}

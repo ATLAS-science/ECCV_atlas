@@ -1,6 +1,9 @@
 # ECCV 2012
 # source: https://dblp.org/db/conf/eccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://link.springer.com/conference/eccv (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 408 papers of the proceedings placed in their sessions, 22 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the names of the sessions are the headings of the books; the books name no session chairs
+@session Poster Session 1 | 
 Lie Bodies: A Manifold Representation of 3D Human Shape | Oren Freifeld {Oren Freifeld Dblpjgxfbfj}; Michael J. Black {Michael J. Black Dblpbxmichaeljblack}
 Worldwide Pose Estimation Using 3D Point Clouds | Yunpeng Li {Yunpeng Li Dblpicxdabdyc}; Noah Snavely {Noah Snavely Dblpddxegdg}; Dan Huttenlocher {Daniel P. Huttenlocher Dblphxdphuttenlocher}; Pascal Fua {Pascal Fua Dblpfxpfua}
 Improved Reconstruction of Deforming Surfaces by Cancelling Ambient Occlusion | Thabo Beeler {Thabo Beeler Dblpegxicje}; Derek Bradley {Derek Bradley Dblpfhxdcac}; Henning Zimmer {Henning Zimmer Dblpfixegbg}; Markus H. Gross {Markus H. Gross Dblpgxmarkushgross}
@@ -47,8 +50,10 @@ Hausdorff Distance Constraint for Multi-surface Segmentation | Frank R. Schmidt 
 Background Subtraction Using Low Rank and Group Sparsity Constraints | Xinyi Cui {Xinyi Cui Dblpefxchij}; Junzhou Huang {Junzhou Huang Dblpccxbbha}; Shaoting Zhang {Shaoting Zhang Dblpfdxdije}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
 Free Hand-Drawn Sketch Segmentation | Zhenbang Sun {Zhenbang Sun Dblpbbjxbdci}; Changhu Wang {Changhu Wang Dblpdaxddjd}; Liqing Zhang {Liqing Zhang Dblpcaxegchyb}; Lei Zhang {Lei Zhang Dblpzxleizhang}
 Auto-Grouped Sparse Representation for Visual Analysis | Jiashi Feng {Jiashi Feng Dblpfgxichi}; Xiaotong Yuan {Xiao-Tong Yuan Dblpgexfjcg}; Zilei Wang {Zilei Wang Dblpejxbihi}; Huan Xu {Huan Xu Dblpdfxciedyb}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}
+@session Oral Session 1: Geometry: Theory and application | 
 A QCQP Approach to Triangulation | Chris Aholt {Chris Aholt Dblpfcxjiie}; Sameer Agarwal {Sameer Agarwal Dblphhxebjgyb}; Rekha R. Thomas {Rekha R. Thomas Dblphaxdfee}
 Reconstructing the World's Museums | Jianxiong Xiao {Jianxiong Xiao Dblpfhxfcei}; Yasutaka Furukawa {Yasutaka Furukawa Dblpdhxbhca}
+@session Poster Session 2 | 
 Background Inpainting for Videos with Dynamic Objects and a Free-Moving Camera | Miguel Granados {Miguel Granados Dblpcixgafe}; Kwang In Kim {Kwang In Kim Dblpejxbedb}; James Tompkin {James Tompkin Dblpjfxhgih}; Jan Kautz {Jan Kautz Dblpeixgcbe}; Christian Theobalt {Christian Theobalt Dblpffxddeg}
 Optimal Templates for Nonrigid Surface Reconstruction | Markus Moll {Markus Moll Dblphbxicdh}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
 Learning Domain Knowledge for Façade Labelling | Dengxin Dai {Dengxin Dai Dblpjixigbg}; Mukta Prasad {Mukta Prasad Dblpgjxigd}; Gerhard Schmitt {Gerhard Schmitt Dblpchxjdb}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
@@ -95,11 +100,13 @@ Structured Image Segmentation Using Kernelized Features | Aurélien Lucchi {Aur�
 Salient Object Detection: A Benchmark | Ali Borji {Ali Borji Dblpejxgdbb}; Dicky N. Sihite {Dicky N. Sihite Dblpbbgxgeic}; Laurent Itti {Laurent Itti Dblpdbxdcfg}
 Automatic Segmentation of Unknown Objects, with Application to Baggage Security | Leo J. Grady {Leo J. Grady Dblpjaxgeed}; Vivek Kumar Singh {Vivek Kumar Singh Dblpbgdxbghj}; Timo Kohlberger {Timo Kohlberger Dblpecxijf}; Christopher V. Alvino {Christopher V. Alvino Dblpcfxgicg}; Claus Bahlmann {Claus Bahlmann Dblpbhxbhei}
 Multi-scale Clustering of Frame-to-Frame Correspondences for Motion Segmentation | Ralf Dragon {Ralf Dragon Dblpjbxfedi}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}; Jörn Ostermann {Jörn Ostermann Dblpoxjornostermann}
+@session Oral Session 2: Learning and large-Scale Recognition | 
 Fourier Kernel Learning | Eduard Gabriel Bazavan {Eduard Gabriel Bazavan Dblpafxbbbed}; Fuxin Li {Fuxin Li Dblpadxchid}; Cristian Sminchisescu {Cristian Sminchisescu Dblpjgxdicg}
 Efficient Optimization for Low-Rank Integrated Bilinear Classifiers | Takumi Kobayashi {Takumi Kobayashi Dblpfhxedjyb}; Nobuyuki Otsu {Nobuyuki Otsu Dblpicxebae}
 Metric Learning for Large Scale Image Classification: Generalizing to New Classes at Near-Zero Cost | Thomas Mensink {Thomas Mensink Dblpjfxcghh}; Jakob Verbeek {Jakob Verbeek Dblpvxjakobjverbeek}; Florent Perronnin {Florent Perronnin Dblpfbxbfdh}; Gabriela Csurka {Gabriela Csurka Dblpcxgabrielacsurka}
 Leafsnap: A Computer Vision System for Automatic Plant Species Identification | Neeraj Kumar {Neeraj Kumar Dblpaexidjfyg}; Peter N. Belhumeur {Peter N. Belhumeur Dblpbcxfffi}; Arijit Biswas {Arijit Biswas Dblpbgxfaif}; David W. Jacobs {David W. Jacobs Dblpjxdavidwjacobs}; W. John Kress {W. John Kress Dblpjbxbgaa}; Ida C. Lopez {Ida C. Lopez Dblpgdxgdgj}; João V. B. Soares {João V. B. Soares Dblpbaxfje}
 Large Scale Visual Geo-Localization of Images in Mountainous Terrain | Georges Baatz {Georges Baatz Dblpiaxihhj}; Olivier Saurer {Olivier Saurer Dblpjbxbbdi}; Kevin Köser {Kevin Köser Dblpggxgfdi}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
+@session Poster Session 3 | 
 Manifold Statistics for Essential Matrices | Gijs Dubbelman {Gijs Dubbelman Dblpefxcafb}; Leo Dorst {Leo Dorst Dblpfhxcaij}; Henk Pijls {Henk Pijls Dblpbbjxbdgf}
 Covariance Propagation and Next Best View Planning for 3D Reconstruction | Sebastian Haner {Sebastian Haner Dblphfxigbg}; Anders Heyden {Anders Heyden Dblpifxhbh}
 Dilated Divergence Based Scale-Space Representation for Curve Analysis | Max W. K. Law {Max W. K. Law Dblpibxdgaj}; KengYeow Tay {KengYeow Tay Dblpbbjxbdfi}; Andrew E. Leung {Andrew E. Leung Dblpbdbxeiaj}; Gregory J. Garvin {Gregory J. Garvin Dblpdhxifcf}; Shuo Li {Shuo Li Dblpejxfjfyb}
@@ -146,12 +153,14 @@ Grain Segmentation of 3D Superalloy Images Using Multichannel EWCVT under Human 
 Hough Regions for Joining Instance Localization and Segmentation | Hayko Riemenschneider {Hayko Riemenschneider Dblpiixfibh}; Sabine Sternig {Sabine Sternig Dblpfixhgfj}; Michael Donoser {Michael Donoser Dblpcjxeejj}; Peter M. Roth {Peter M. Roth Dblpbixeifh}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
 Learning to Segment a Video to Clips Based on Scene and Camera Motion | Adarsh Kowdle {Adarsh Kowdle Dblpcfxibah}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
 Evaluation of Image Segmentation Quality by Adaptive Ground Truth Composition | Bo Peng {Bo Peng Dblpadxfjfeyg}; Lei Zhang {Lei Zhang Dblpgexfgggyg}
+@session Oral Session 3: Detection and Attributes | 
 Exact Acceleration of Linear Object Detectors | Charles Dubout {Charles Dubout Dblpibxibaj}; François Fleuret {François Fleuret Dblpjaxfcgf}
 Latent Hough Transform for Object Detection | Nima Razavi {Nima Razavi Dblpeixigba}; Juergen Gall {Juergen Gall Dblpbdxgjca}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
 Using Linking Features in Learning Non-parametric Part Models | Leonid Karlinsky {Leonid Karlinsky Dblpafxeegd}; Shimon Ullman {Shimon Ullman Dblpjdxcbfi}
 Diagnosing Error in Object Detectors | Derek Hoiem {Derek Hoiem Dblpaixgjei}; Yodsawalai Chodpathumwan {Yodsawalai Chodpathumwan Dblpeaxjfic}; Qieyun Dai {Qieyun Dai Dblpjdxjjij}
 Attributes for Classifier Feedback | Amar Parkash {Amar Parkash Dblpbbhxejjc}; Devi Parikh {Devi Parikh Dblpgexcbcb}
 Constrained Semi-Supervised Learning Using Attributes and Comparative Attributes | Abhinav Shrivastava {Abhinav Shrivastava Dblpgfxbafhc}; Saurabh Singh {Saurabh Singh Dblphfxfedg}; Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}
+@session Poster Session 4 | 
 Renormalization Returns: Hyper-renormalization and Its Applications | Kenichi Kanatani {Ken-ichi Kanatani Dblpkxkenichikanatani}; Ali Al-Sharadqah {Ali Al-Sharadqah Dblpdhxbbchd}; Nikolai I. Chernov {Nikolai I. Chernov Dblpbcaxgehi}; Yasuyuki Sugaya {Yasuyuki Sugaya Dblpcgxgdfj}
 Scale Robust Multi View Stereo | Christian Bailer {Christian Bailer Dblpbbjxbfbi}; Manuel Finckh {Manuel Finckh Dblpebxihec}; Hendrik P. A. Lensch {Hendrik P. A. Lensch Dblpjjxgffc}
 Laplacian Meshes for Monocular 3D Shape Recovery | Jonas Östlund {Jonas Östlund Dblpggxigfd}; Aydin Varol {Aydin Varol Dblpgexbhcb}; Dat Tien Ngo {Dat Tien Ngo Dblpbbjxbefh}; Pascal Fua {Pascal Fua Dblpfxpfua}
@@ -198,11 +207,13 @@ Background Subtraction with Dirichlet Processes | Tom S. F. Haines {Tom S. F. Ha
 Mobile Product Image Search by Automatic Query Object Extraction | Xiaohui Shen {Xiaohui Shen Dblpiixgfic}; Zhe Lin {Zhe Lin Dblpecxbgiayb}; Jonathan Brandt {Jonathan Brandt Dblpadxi}; Ying Wu {Ying Wu Dblpgexfieayb}
 Analyzing the Subspace Structure of Related Images: Concurrent Segmentation of Image Sets | Lopamudra Mukherjee {Lopamudra Mukherjee Dblpggxfdeb}; Vikas Singh {Vikas Singh Dblpcgxbiba}; Jia Xu {Jia Xu Dblpjfxdgbgybb}; Maxwell D. Collins {Maxwell D. Collins Dblpiixjcec}
 Artistic Image Classification: An Analysis on the PRINTART Database | Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj}; Nuno Pinho da Silva {Nuno Pinho da Silva Dblpcjxgdd}; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh}; João Paulo Costeira {João Paulo Costeira Dblpbaxiih}
+@session Oral Session 4: Actions and Activities | 
 Detecting Actions, Poses, and Objects with Relational Phraselets | Chaitanya Desai {Chaitanya Desai Dblpdbxhdh}; Deva Ramanan {Deva Ramanan Dblpejxeii}
 Action Recognition with Exemplar Based 2.5D Graph Matching | Bangpeng Yao {Bangpeng Yao Dblpcgxghfb}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
 Cost-Sensitive Top-Down/Bottom-Up Inference for Multiscale Activity Recognition | Mohamed R. Amer {Mohamed R. Amer Dblpihxbahhb}; Dan Xie {Dan Xie Dblpcaxeadayf}; Mingtian Zhao {Mingtian Zhao Dblpfdxhjbe}; Sinisa Todorovic {Sinisa Todorovic Dblpabxgijc}; Song Chun Zhu {Song-Chun Zhu Dblpbaxbadbd}
 Activity Forecasting | Kris M. Kitani {Kris M. Kitani Dblpecxbgd}; Brian D. Ziebart {Brian D. Ziebart Dblpdjxbaeib}; James Andrew Bagnell {James Andrew Bagnell Dblpgfxcacb}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
 A Unified Framework for Multi-target Tracking and Collective Activity Recognition | Wongun Choi {Wongun Choi Dblpaexigbb}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+@session Poster Session 5 | 
 Camera Pose Estimation Using First-Order Curve Differential Geometry | Ricardo Fabbri {Ricardo Fabbri Dblphexgijc}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}; Peter J. Giblin {Peter J. Giblin Dblpfjxbidd}
 Beyond Feature Points: Structured Prediction for Monocular Non-rigid 3D Reconstruction | Mathieu Salzmann {Mathieu Salzmann Dblpbixefdd}; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
 Learning Spatially-Smooth Mappings in Non-Rigid Structure From Motion | Onur C. Hamsici {Onur C. Hamsici Dblpfbxbcdd}; Paulo F. U. Gotardo {Paulo F. U. Gotardo Dblpddxecag}; Aleix M. Martinez {Aleix M. Martinez Dblpmxaleixmmartinez}
@@ -249,12 +260,14 @@ Image Labeling on a Network: Using Social-Network Metadata for Image Classificat
 Segmentation Based Particle Filtering for Real-Time 2D Object Tracking | Vasileios Belagiannis {Vasileios Belagiannis Dblphfxhgch}; Falk Schubert {Falk Schubert Dblpbaxbjij}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}; Slobodan Ilic {Slobodan Ilic Dblphgxca}
 Online Video Segmentation by Bayesian Split-Merge Clustering | Juho Lee {Juho Lee Dblpffxdebayb}; Suha Kwak {Suha Kwak Dblpgfxgbhd}; Bohyung Han {Bohyung Han Dblphdxeiia}; Seungjin Choi {Seungjin Choi Dblpfgxeigeyb}
 Joint Classification-Regression Forests for Spatially Structured Multi-object Segmentation | Ben Glocker {Ben Glocker Dblpigxcija}; Olivier Pauly {Olivier Pauly Dblpdgxhgfj}; Ender Konukoglu {Ender Konukoglu Dblpefxhaeb}; Antonio Criminisi {Antonio Criminisi Dblpcxantoniocriminisi}
+@session Oral Session 5: MRFs and Early Vision | 
 Diverse M-Best Solutions in Markov Random Fields | Dhruv Batra {Dhruv Batra Dblpghxgfig}; Payman Yadollahpour {Payman Yadollahpour Dblphjxgejb}; Abner Guzmán-Rivera {Abner Guzmán-Rivera Dblpbixjjcf}; Gregory Shakhnarovich {Gregory Shakhnarovich Dblpbhxbjcg}
 Generic Cuts: An Efficient Algorithm for Optimal Inference in Higher Order MRF-MAP | Chetan Arora {Chetan Arora Dblpbjxbaagyb}; Subhashis Banerjee {Subhashis Banerjee Dblpjcxcceb}; Prem Kalra {Prem Kalra Dblpkxpremkumarkalra}; S. N. Maheshwari {S. N. Maheshwari Dblpfexeeie}
 Filter-Based Mean-Field Inference for Random Fields with Higher-Order Terms and Product Label-Spaces | Vibhav Vineet {Vibhav Vineet Dblpacxiagh}; Jonathan Warrell {Jonathan Warrell Dblpcexgadd}; Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}
 Continuous Markov Random Fields for Robust Stereo Estimation | Koichiro Yamaguchi {Koichiro Yamaguchi Dblpdaxbhhe}; Tamir Hazan {Tamir Hazan Dblpdgxfaeb}; David A. McAllester {David A. McAllester Dblpmxdavidamcallester}; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
 Good Regions to Deblur | Zhe Hu {Zhe Hu Dblpiixghgf}; Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}
 Patch Complexity, Finite Pixel Correlations and Optimal Denoising | Anat Levin {Anat Levin Dblpdfxeffh}; Boaz Nadler {Boaz Nadler Dblpfdxebjc}; Frédo Durand {Frédo Durand Dblpihxcgbh}; William T. Freeman {William T. Freeman Dblpigxggfa}
+@session Poster Session 6 | 
 Guaranteed Ellipse Fitting with the Sampson Distance | Zygmunt L. Szpak {Zygmunt L. Szpak Dblphcxjdef}; Wojciech Chojnacki {Wojciech Chojnacki Dblpjgxdceh}; Anton van den Hengel {Anton van den Hengel Dblpvxantonvandenhengel}
 A Locally Linear Regression Model for Boundary Preserving Regularization in Stereo Matching | Shengqi Zhu {Shengqi Zhu Dblpfgxhijayd}; Li Zhang {Li Zhang Dblpijxfjjcyd}; Hailin Jin {Hailin Jin Dblphixbac}
 A Novel Fast Method for L ∞ Problems in Multiview Geometry | Zhijun Dai {Zhijun Dai Dblpaaxeaae}; Yihong Wu {Yihong Wu Dblpcexccbjyc}; Fengjun Zhang {Fengjun Zhang Dblphixdcec}; Hongan Wang {Hongan Wang Dblpajxdage}
@@ -301,11 +314,13 @@ Moving Object Segmentation Using Motor Signals | Changhai Xu {Changhai Xu Dblpbe
 Block-Sparse RPCA for Consistent Foreground Detection | Zhi Gao {Zhi Gao Dblpjexhgejyf}; Loong-Fah Cheong {Loong Fah Cheong Dblpcxloongfahcheong}; Mo Shan {Mo Shan Dblpbbjxbeed}
 A Generative Model for Simultaneous Estimation of Human Body Shape and Pixel-Level Segmentation | Ingmar Rauschert {Ingmar Rauschert Dblpbhxddid}; Robert T. Collins {Robert T. Collins Dblphgxciag}
 Visual Dictionary Learning for Joint Object Categorization and Segmentation | Aastha Jain {Aastha Jain Dblpggxdcfh}; Luca Zappella {Luca Zappella Dblpdixcfca}; Patrick McClure {Patrick McClure Dblpghxbabhb}; René Vidal {René Vidal Dblpvxrenevidal}
+@session Oral Session 6: Geometry and Recognition | 
 People Watching: Human Actions as a Cue for Single View Geometry | David F. Fouhey {David F. Fouhey Dblpcjxigbd}; Vincent Delaitre {Vincent Delaitre Dblpijxhhdh}; Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyb}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}; Ivan Laptev {Ivan Laptev Dblpebxbife}; Josef Sivic {Josef Sivic Dblphbxfaag}
 Indoor Segmentation and Support Inference from RGBD Images | Nathan Silberman {Nathan Silberman Dblphfxbaedc}; Derek Hoiem {Derek Hoiem Dblpaixgjei}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}; Rob Fergus {Rob Fergus Dblphhxdhgd}
 Beyond the Line of Sight: Labeling the Underlying Surfaces | Ruiqi Guo {Ruiqi Guo Dblphixhbji}; Derek Hoiem {Derek Hoiem Dblpaixgjei}
 Depth Extraction from Video Using Non-parametric Sampling | Kevin Karsch {Kevin Karsch Dblphfxbadi}; Ce Liu {Ce Liu Dblpgbxdjdhyb}; Sing Bing Kang {Sing Bing Kang Dblpkxsingbingkang}
 Multiple View Object Cosegmentation Using Appearance and Stereo Cues | Adarsh Kowdle {Adarsh Kowdle Dblpcfxibah}; Sudipta N. Sinha {Sudipta N. Sinha Dblpafxcfh}; Richard Szeliski {Richard Szeliski Dblpegxcbig}
+@session Poster Session 7 | 
 Elastic Shape Matching of Parameterized Surfaces Using Square Root Normal Fields | Ian H. Jermyn {Ian H. Jermyn Dblpjxianhjermyn}; Sebastian Kurtek {Sebastian Kurtek Dblpbjxfjjh}; Eric Klassen {Eric Klassen Dblpecxfcdh}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
 N-tuple Color Segmentation for Multi-view Silhouette Extraction | Abdelaziz Djelouah {Abdelaziz Djelouah Dblpbbjxbehd}; Jean-Sébastien Franco {Jean-Sébastien Franco Dblpghxej}; Edmond Boyer {Edmond Boyer Dblpbxedmondboyer}; François Le Clerc {François Le Clerc Dblpffxffcd}; Patrick Pérez {Patrick Pérez Dblphbxbbgh}
 Motion-Aware Structured Light Using Spatio-Temporal Decodable Patterns | Yuichi Taguchi {Yuichi Taguchi Dblpjjxfcih}; Amit K. Agrawal {Amit K. Agrawal Dblpaxamitkagrawal}; Oncel Tuzel {Oncel Tuzel Dblphdxcjed}
@@ -352,12 +367,14 @@ Stixels Motion Estimation without Optical Flow Computation | Bertan Günyel {Ber
 Video Matting Using Multi-frame Nonlocal Matting Laplacian | Inchang Choi {Inchang Choi Dblpbbjxbeig}; Minhaeng Lee {Minhaeng Lee Dblpdfxfcje}; Yu-Wing Tai {Yu-Wing Tai Dblpeaxfgg}
 Super-Resolution-Based Inpainting | Olivier Le Meur {Olivier Le Meur Dblpdfxdedg}; Christine Guillemot {Christine Guillemot Dblpeaxbjfb}
 Fast Planar Correlation Clustering for Image Segmentation | Julian Yarkony {Julian Yarkony Dblpaexigfe}; Alexander Ihler {Alexander Ihler Dblpdjxbdbd}; Charless C. Fowlkes {Charless C. Fowlkes Dblpjaxebfh}
+@session Oral Session 7: Lights, Action! | 
 Reflectance and Natural Illumination from a Single Image | Stephen Lombardi {Stephen Lombardi Dblpccxbbcdh}; Ko Nishino {Ko Nishino Dblpahxchag}
 Frequency-Space Decomposition and Acquisition of Light Transport under Spatially Varying Illumination | Dikpal Reddy {Dikpal Reddy Dblpbjxfeee}; Ravi Ramamoorthi {Ravi Ramamoorthi Dblpiixgjbj}; Brian Curless {Brian Curless Dblpcxbriancurless}
 A Naturalistic Open Source Movie for Optical Flow Evaluation | Daniel J. Butler {Daniel J. Butler Dblpbbjxbfad}; Jonas Wulff {Jonas Wulff Dblphjxhaja}; Garrett B. Stanley {Garrett B. Stanley Dblpdbxbbdc}; Michael J. Black {Michael J. Black Dblpbxmichaeljblack}
 Streaming Hierarchical Video Segmentation | Chenliang Xu {Chenliang Xu Dblpbbhxehha}; Caiming Xiong {Caiming Xiong Dblpiaxhcic}; Jason J. Corso {Jason J. Corso Dblpgixceeh}
 Motion Capture of Hands in Action Using Discriminative Salient Points | Luca Ballan {Luca Ballan Dblpbexbcdh}; Aparna Taneja {Aparna Taneja Dblpfixjbha}; Jürgen Gall {Juergen Gall Dblpbdxgjca}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
 Photo Sequencing | Tali Basha {Tali Dekel Dblpcdxigfd}; Yael Moses {Yael Moses Dblphhxehde}; Shai Avidan {Shai Avidan Dblpacxgbh}
+@session Poster Session 8 | 
 Co-inference for Multi-modal Scene Analysis | Daniel Munoz {Daniel Munoz Dblpjfxhgfi}; James Andrew Bagnell {James Andrew Bagnell Dblpgfxcacb}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
 A Unified View on Deformable Shape Factorizations | Roland Angst {Roland Angst Dblpgexgcia}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
 Finding the Exact Rotation between Two Images Independently of the Translation | Laurent Kneip {Laurent Kneip Dblpcexhhde}; Roland Siegwart {Roland Siegwart Dblpffxeagd}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}
@@ -404,8 +421,32 @@ Local Label Descriptor for Example Based Semantic Image Labeling | Yiqing Yang {
 Road Scene Segmentation from a Single Image | José M. Álvarez {José M. Álvarez Dblpfjxghad}; Theo Gevers {Theo Gevers Dblpbcxggaa}; Yann LeCun {Yann LeCun Dblplxyannlecun}; Antonio M. López {Antonio M. López Dblpbbxgaah}
 Efficient Recursive Algorithms for Computing the Mean Diffusion Tensor and Applications to DTI Segmentation | Guang Cheng {Guang Cheng Dblpjjxeibcyc}; Hesamoddin Salehian {Hesamoddin Salehian Dblpbbhxaegc}; Baba C. Vemuri {Baba C. Vemuri Dblpjdxbieh}
 Semi-Nonnegative Matrix Factorization for Motion Segmentation with Missing Data | Quanyi Mo {Quanyi Mo Dblphdxcbhg}; Bruce A. Draper {Bruce A. Draper Dblphixfehi}
+@session Oral Session 8: Semantic segmentation | 
 A Three-Layered Approach to Facade Parsing | Andelo Martinovic {Andelo Martinovic Dblpjixjjeb}; Markus Mathias {Markus Mathias Dblpiaxjjeb}; Julien Weissenberg {Julien Weissenberg Dblpeexjjeb}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
 Semantic Segmentation with Second-Order Pooling | João Carreira {João Carreira Dblpgbxfgcbyc}; Rui Caseiro {Rui Caseiro Dblpagxgafi}; Jorge P. Batista {Jorge P. Batista Dblpcgxefgf}; Cristian Sminchisescu {Cristian Sminchisescu Dblpjgxdicg}
 Shape Sharing for Object Segmentation | Jaechul Kim {Jaechul Kim Dblpahxhgfj}; Kristen Grauman {Kristen Grauman Dblpfhxeffd}
 Segmentation Propagation in ImageNet | Daniel Küttel {Daniel Küttel Dblpbhxefcf}; Matthieu Guillaumin {Matthieu Guillaumin Dblpjjxbgih}; Vittorio Ferrari {Vittorio Ferrari Dblpbgxdgai}
 "Clustering by Composition" - Unsupervised Discovery of Image Categories | Alon Faktor {Alon Faktor Dblphdxjjii}; Michal Irani {Michal Irani Dblpaexdbja}
+@session Demonstrations | 
+@demo Face-Based Illuminant Estimation | Simone Bianco {Simone Bianco Dblpdgxbfbbyb}; Raimondo Schettini {Raimondo Schettini Dblpehxdabe}
+@demo Prosemantic Image Retrieval | Gianluigi Ciocca {Gianluigi Ciocca Dblpjjxccij}; Claudio Cusano {Claudio Cusano Dblpfdxgibg}; Simone Santini {Simone Santini Dblpcbxeijj}; Raimondo Schettini {Raimondo Schettini Dblpehxdabe}
+@demo Emotion Mirror: A Novel Intervention for Autism Based on Real-Time Expression Recognition | David M. Deriso {David M. Deriso Dblpbbjxbege}; Joshua M. Susskind {Josh Susskind Dblpbdcxhhjh}; Lauren Krieger {Lauren Krieger Dblpbbjxbgci}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}
+@demo Object-Layout-Aware Image Retrieval for Personal Album Management | Mengyou Li {Mengyou Li Dblpbbjxbfig}; Zheng Song {Zheng Song Dblpbibxceha}; Qiang Chen {Qiang Chen Dblpgcxchbjyh}; Liang Lin {Liang Lin Dblpiexhabjye}; ZhongYang Huang {ZhongYang Huang Dblpdhxdgfc}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}
+@demo Technical Demonstration on Model Based Training, Detection and Pose Estimation of Texture-Less 3D Objects in Heavily Cluttered Scenes | Stefan Hinterstoisser {Stefan Hinterstoisser Dblpfhxcgb}; Vincent Lepetit {Vincent Lepetit Dblpiaxfffg}; Slobodan Ilic {Slobodan Ilic Dblphgxca}; Stefan Holzer {Stefan Holzer Dblpghxgcdd}; Kurt Konolige {Kurt Konolige Dblpkxkurtkonolige}; Gary R. Bradski {Gary R. Bradski Dblpbxgaryrbradski}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
+@demo FaceHugger: The ALIEN Tracker Applied to Faces | Federico Pernici {Federico Pernici Dblphjxcbbe}
+@demo A Tai Chi Training System Based on Fast Skeleton Matching Algorithm | Yu Jin {Yu Jin Dblpagxgbheye}; Xiaoxiang Hu {Xiaoxiang Hu Dblpdaxjddj}; Gangshan Wu {Gangshan Wu Dblphixbbcd}
+@demo Object Categorization Based on a Supervised Mean Shift Algorithm | Ruo Du {Ruo Du Dblpaixjaae}; Qiang Wu {Qiang Wu Dblpihxcfddyb}; Xiangjian He {Xiangjian He Dblphfxcbcc}; Jie Yang {Jie Yang Dblpbcxbbjiyc}
+@demo Real-Time Image Registration of RGB Webcams and Colorless 3D Time-of-Flight Cameras | Juan Diego Gomez {Juan Diego Gomez Dblpgfxihde}; Guido Bologna {Guido Bologna Dblpidxdaie}; Thierry Pun {Thierry Pun Dblppxthierrypun}
+@demo LZM in Action: Realtime Face Recognition System | Evangelos Sariyanidi {Evangelos Sariyanidi Dblpbbjxbfhd}; Birkan Tunç {Birkan Tunç Dblpefxibaf}; Muhittin Gökmen {Muhittin Gökmen Dblpgxmuhittingokman}
+@demo A Real-Time Scene Text to Speech System | Lukás Neumann {Lukás Neumann Dblpcebxgdcg}; Jiri Matas {Jiri Matas Dblpmxjirimatas}
+@demo Fast and Precise Template Matching Based on Oriented Gradients | Yoshinori Konishi {Yoshinori Konishi Dblpdgxdcga}; Yasuyo Kotake {Yasuyo Kotake Dblpbbjxbgbb}; Yoshihisa Ijiri {Yoshihisa Ijiri Dblpigxdjje}; Masato Kawade {Masato Kawade Dblphaxdfbd}
+@demo 3D Gesture Touchless Control Based on Real-Time Stereo Matching | Chao-Kang Liao {Chao-Kang Liao Dblpbbjxbfhc}; Chi-Hao Wu {Chi-Hao Wu Dblpfaxfafb}; Ching-Chun Hsiao {Ching-Chun Hsiao Dblpbbjxbfej}; Po-Kuan Huang {Po-Kuan Huang Dblpcgxgaah}; Tung-Yang Lin {Tung-Yang Lin Dblpbbjxbgda}; Hsu-Ting Lin {Hsu-Ting Lin Dblpbbjxbgac}
+@demo Unsupervised Activity Analysis and Monitoring Algorithms for Effective Surveillance Systems | Jean-Marc Odobez {Jean-Marc Odobez Dblpjixbcai}; Cyril Carincotte {Cyril Carincotte Dblpidxfij}; Rémi Emonet {Rémi Emonet Dblpfdxcjhf}; Erwan Jouneau {Erwan Jouneau Dblphaxbagjh}; Sofia Zaidenberg {Sofia Zaidenberg Dblpgixegjf}; Bertrand Ravera {Bertrand Ravera Dblpbgxfaih}; François Brémond {François Brémond Dblpjaxgebi}; Andrea Grifoni {Andrea Grifoni Dblpdhxhhcj}
+@demo The Leiden Augmented Reality System (LARS) | Qi Zhang; Michael S. Lew {Michael S. Lew Dblpdbxjjc}
+@demo Understanding Road Scenes Using Visual Cues and GPS Information | José M. Álvarez; Felipe Lumbreras {Felipe Lumbreras Dblpdgxbeja}; Antonio M. López {Antonio M. López Dblpbbxgaah}; Theo Gevers {Theo Gevers Dblpbcxggaa}
+@demo Adasens Advanced Driver Assistance Systems Live Demo | Noel Trujillo {Noel Trujillo Dblpbdxccg}; Chrystoph Toll {Chrystoph Toll Dblpbbjxbfji}; Daniele Sciretti {Daniele Sciretti Dblpgjxeeee}; Silvia Sanchez {Silvia Sanchez Dblpgjxjcea}; Andrej Ritter {Andrej Ritter Dblpbbjxbgbc}; Christian Kaes {Christian Käs Dblpihxbei}; Vrushali Jedhe {Vrushali Jedhe Dblpbbjxbgba}; Gabriela Jager {Gabriela Jager Dblpffxigbi}; Daniel Danch {Daniel Danch Dblphgxidaf}; Alessandro Colombo {Alessandro Colombo Dblpbjxgcjg}; Sebastian Carreño {Sebastian Carreño Dblpbbjxbgca}; Josep Aulinas {Josep Aulinas Dblphixcegd}
+@demo Instant Scene Recognition on Mobile Platform | Sebastiano Battiato {Sebastiano Battiato Dblpbxsbattiato}; Giovanni Maria Farinella {Giovanni Maria Farinella Dblpdbxgged}; Mirko Guarnera {Mirko Guarnera Dblpddxheaf}; Daniele Ravì {Daniele Ravì Dblpfaxcbfh}; Valeria Tomaselli {Valeria Tomaselli Dblpafxehfb}
+@demo Using 3D Models for Real-Time Facial Feature Tracking, Pose Estimation, and Expression Monitoring | Angela Caunce {Angela Caunce Dblpjaxehfe}; Timothy F. Cootes {Timothy F. Cootes Dblpccxejfj}
+@demo Real-Time 3D Motion Capture by Monocular Vision and Virtual Rendering | David Antonio Gómez Jáuregui {David Antonio Gómez Jáuregui Dblpbaxdgaa}; Patrick Horain {Patrick Horain Dblpdbxfhhe}
+@demo INTAIRACT: Joint Hand Gesture and Fingertip Classification for Touchless Interaction | Xavier Suau {Xavier Suau Dblpcbxibag}; Marcel Alcoverro {Marcel Alcoverro Dblpdjxgejd}; Adolfo López-Mendez {Adolfo López Dblpicxcjjc}; Javier Ruiz Hidalgo {Javier Ruiz Hidalgo Dblpiexbgha}; Josep R. Casas {Josep R. Casas Dblpdfxgejg}
+@demo A Human vs. Machine Challenge in Fashion Color Classification | Costantino Grana {Costantino Grana Dblpacxffha}; Daniele Borghesani {Daniele Borghesani Dblpfixeagg}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}

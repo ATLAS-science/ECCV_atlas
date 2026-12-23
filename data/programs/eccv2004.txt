@@ -1,13 +1,18 @@
 # ECCV 2004
 # source: https://dblp.org/db/conf/eccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # source: https://www.crossref.org/ (read 2026-12-23): 2 papers that dblp lacks (data/sources/extra-eccv.tsv)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://link.springer.com/conference/eccv (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 190 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the names of the sessions are the headings of the books; the books name no session chairs
+@session Tracking I | 
 A Unified Algebraic Approach to 2-D and 3-D Motion Segmentation | René Vidal {René Vidal Dblpvxrenevidal}; Yi Ma {Yi Ma Dblpgjxbbbcyb}
 Enhancing Particle Filters Using Local Likelihood Sampling | Péter Torma {Péter Torma Dblpebxidc}; Csaba Szepesvári {Csaba Szepesvári Dblpgcxfgh}
 A Boosted Particle Filter: Multitarget Detection and Tracking | Kenji Okuma {Kenji Okuma Dblpfgxcjgg}; Ali Taleghani {Ali Taleghani Dblpjjxfjde}; Nando de Freitas {Nando de Freitas Dblpecxgdb}; James J. Little {James J. Little Dblpbixccih}; David G. Lowe {David G. Lowe Dblpeexiec}
+@session Feature-Based Object Detection and Recognition I | 
 Simultaneous Object Recognition and Segmentation by Image Exploration | Vittorio Ferrari {Vittorio Ferrari Dblpbgxdgai}; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
 Recognition by Probabilistic Hypothesis Construction | Pierre Moreels {Pierre Moreels Dblphgxfeci}; Michael Maire {Michael Maire Dblphdxbeji}; Pietro Perona {Pietro Perona Dblppxpietroperona}
 Human Detection Based on a Probabilistic Assembly of Robust Part Detectors | Krystian Mikolajczyk {Krystian Mikolajczyk Dblpjgxedd}; Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+@session Posters I | 
 Model Selection for Range Segmentation of Curved Objects | Alireza Bab-Hadiashar {Alireza Bab-Hadiashar Dblpbexecce}; Niloofar Gheissari {Niloofar Gheissari Dblpihxdcf}
 High-Contrast Color-Stripe Pattern for Rapid Structured-Light Range Imaging | Changsoo Je {Changsoo Je Dblpcbxedia}; Sang Wook Lee {Sang Wook Lee Dblpbfxbfb}; Rae-Hong Park {Rae-Hong Park Dblpcfxdcfb}
 Using Inter-feature-Line Consistencies for Sequence-Based Object Recognition | Jiun-Hung Chen {Jiun-Hung Chen Dblpcbxfbae}; Chu-Song Chen {Chu-Song Chen Dblpghxbaah}
@@ -45,17 +50,21 @@ Keyframe Selection for Camera Motion and Structure Estimation from Multiple View
 Omnidirectional Vision: Unified Model Using Conformal Geometry | Eduardo Bayro-Corrochano {Eduardo Bayro-Corrochano Dblpbxeduardobayrocorrochano}; Carlos López-Franco {Carlos López-Franco Dblpjdxdgef}
 A Robust Algorithm for Characterizing Anisotropic Local Structures | Kazunori Okada {Kazunori Okada Dblpidxefih}; Dorin Comaniciu {Dorin Comaniciu Dblpfexeffc}; Navneet Dalal {Navneet Dalal Dblpaixeihc}; Arun Krishnan {Arun Krishnan Dblpcfxfijg}
 Dimensionality Reduction by Canonical Contextual Correlation Projections | Marco Loog {Marco Loog Dblpifxeghh}; Bram van Ginneken {Bram van Ginneken Dblpafxff}; Robert P. W. Duin {Robert P. W. Duin Dblpigxdjif}
+@session Illumination, Reflectance, and Reflection | 
 Accuracy of Spherical Harmonic Approximations for Images of Lambertian Objects under Far and Near Lighting | Darya Frolova {Darya Frolova Dblpbgxbgdb}; Denis Simakov {Denis Simakov Dblpgcxeifc}; Ronen Basri {Ronen Basri Dblpbxronenbasri}
 Characterization of Human Faces under Illumination Variations Using Rank, Integrability, and Symmetry Constraints | Shaohua Kevin Zhou {Shaohua Kevin Zhou Dblpfhxji}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}; David W. Jacobs {David W. Jacobs Dblpjxdavidwjacobs}
 User Assisted Separation of Reflections from a Single Image Using a Sparsity Prior | Anat Levin {Anat Levin Dblpdfxeffh}; Yair Weiss {Yair Weiss Dblpeexbajc}
 The Quality of Catadioptric Imaging ? Application to Omnidirectional Stereo | Wolfgang Stürzl {Wolfgang Stürzl Dblpdbxdjjc}; Hansjürgen Dahmen {Hansjürgen Dahmen Dblpdbxfagc}; Hanspeter A. Mallot {Hanspeter A. Mallot Dblpmxhanspeteramallot}
+@session Geometry | 
 A Generic Concept for Camera Calibration | Peter F. Sturm {Peter F. Sturm Dblpsxpeterfsturm}; Srikumar Ramalingam {Srikumar Ramalingam Dblpbhxecbg}
 General Linear Cameras | Jingyi Yu {Jingyi Yu Dblpfixeiaiyb}; Leonard McMillan {Leonard McMillan Dblpmxleonardmcmillan}
 A Framework for Pencil-of-Points Structure-from-Motion | Adrien Bartoli {Adrien Bartoli Dblpfixcage}; Mathieu Coquerelle {Mathieu Coquerelle Dblpccxcjag}; Peter F. Sturm {Peter F. Sturm Dblpsxpeterfsturm}
 What Do Four Points in Two Calibrated Images Tell Us about the Epipoles? | David Nistér {David Nistér Dblpahxbfdd}; Frederik Schaffalitzky {Frederik Schaffalitzky Dblpecxha}
+@session Feature-Based Object Detection and Recognition II | 
 Dynamic Visual Search Using Inner-Scene Similarity: Algorithms and Inherent Limitations | Tamar Avraham {Tamar Avraham Dblpjexccca}; Michael Lindenbaum {Michael Lindenbaum Dblpdfxgbic}
 Weak Hypotheses and Boosting for Generic Object Detection and Recognition | Andreas Opelt {Andreas Opelt Dblpdcxgjig}; Michael Fussenegger {Michael Fussenegger Dblpeexdedc}; Axel Pinz {Axel Pinz Dblpaaxffjf}; Peter Auer {Peter Auer Dblpecxcdjc}
 Object Level Grouping for Video Shots | Josef Sivic {Josef Sivic Dblphbxfaag}; Frederik Schaffalitzky {Frederik Schaffalitzky Dblpecxha}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+@session Posters II | 
 Statistical Symmetric Shape from Shading for 3D Structure Recovery of Faces | Roman Dovgard {Roman Dovgard Dblpbcxbag}; Ronen Basri {Ronen Basri Dblpbxronenbasri}
 Region-Based Segmentation on Evolving Surfaces with Application to 3D Reconstruction of Shape and Piecewise Constant Radiance | Hailin Jin {Hailin Jin Dblphixbac}; Anthony J. Yezzi {Anthony J. Yezzi Dblpyxajyezzi}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
 Human Upper Body Pose Estimation in Static Images | Mun Wai Lee {Mun Wai Lee Dblphhxcdaf}; Isaac Cohen {Isaac Cohen Dblpdfxffhg}
@@ -93,17 +102,21 @@ Appearance Based Qualitative Image Description for Object Class Recognition | Jo
 Consistency Conditions on the Medial Axis | Anthony J. Pollitt {Anthony J. Pollitt Dblpdcxhafc}; Peter J. Giblin {Peter J. Giblin Dblpfjxbidd}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}
 Normalized Cross-Correlation for Spherical Images | Lorenzo Sorgi {Lorenzo Sorgi Dblpcixcjff}; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}
 Bias in the Localization of Curved Edges | Paulo R. S. Mendonça {Paulo R. S. Mendonça Dblpjjxbfga}; Dirk Ryan Padfield {Dirk Ryan Padfield Dblpcbjxfhfc}; James V. Miller {James V. Miller Dblpifxffha}; Matt Turek {Matthew W. Turek Dblphjxbeib}
+@session Texture | 
 Texture Boundary Detection for Real-Time Tracking | Ali Shahrokni {Ali Shahrokni Dblpgjxdjae}; Tom Drummond {Tom Drummond Dblpfaxbgdd}; Pascal Fua {Pascal Fua Dblpfxpfua}
 A TV Flow Based Local Scale Measure for Texture Discrimination | Thomas Brox {Thomas Brox Dblpjhxefig}; Joachim Weickert {Joachim Weickert Dblpwxjoachimweickert}
 Spatially Homogeneous Dynamic Textures | Gianfranco Doretto {Gianfranco Doretto Dblpgbxdifh}; Eagle Jones {Eagle Jones Dblpfdxfehg}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
 Synthesizing Dynamic Texture with Closed-Loop Linear Dynamic System | Lu Yuan {Lu Yuan Dblpggxgheayb}; Fang Wen {Fang Wen Dblpggxbjccyb}; Ce Liu {Ce Liu Dblpgbxdjdhyb}; Heung-Yeung Shum {Heung-Yeung Shum Dblpsxharryshum}
+@session Learning and Recognition | 
 A Constrained Semi-supervised Learning Approach to Data Association | Hendrik Kück {Hendrik Kück Dblpihxgfae}; Peter Carbonetto {Peter Carbonetto Dblpjbxdebf}; Nando de Freitas {Nando de Freitas Dblpecxgdb}
 Learning Mixtures of Weighted Tree-Unions by Minimizing Description Length | Andrea Torsello {Andrea Torsello Dblpbbxcejb}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
 Decision Theoretic Modeling of Human Facial Displays | Jesse Hoey {Jesse Hoey Dblpdfxbccc}; James J. Little {James J. Little Dblpbixccih}
 Kernel Feature Selection with Side Data Using a Spectral Approach | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Lior Wolf {Lior Wolf Dblpidxebad}
+@session Tracking II | 
 Tracking Articulated Motion Using a Mixture of Autoregressive Models | Ankur Agarwal {Ankur Agarwal Dblpaxankuragarwal}; Bill Triggs {Bill Triggs Dblpejxbgcc}
 Novel Skeletal Representation for Articulated Creatures | Gabriel J. Brostow {Gabriel J. Brostow Dblpebxcib}; Irfan A. Essa {Irfan Essa Dblpexirfanaessa}; Drew Steedly {Drew Steedly Dblpcixffjd}; Vivek Kwatra {Vivek Kwatra Dblpchxghih}
 An Accuracy Certified Augmented Reality System for Therapy Guidance | Stéphane Nicolau {Stéphane Nicolau Dblpahxieh}; Xavier Pennec {Xavier Pennec Dblpefxcbcg}; Luc Soler {Luc Soler Dblpjjxcgff}; Nicholas Ayache {Nicholas Ayache Dblpaxnicholasayache}
+@session Posters III | 
 3D Human Body Tracking Using Deterministic Temporal Motion Models | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}; Pascal Fua {Pascal Fua Dblpfxpfua}
 Robust Fitting by Adaptive-Scale Residual Consensus | Hanzi Wang {Hanzi Wang Dblpdixcihg}; David Suter {David Suter Dblpdhxfgde}
 Causal Camera Motion Estimation by Condensation and Robust Statistics Distance Measures | Tal Nir {Tal Nir Dblphcxfcb}; Alfred M. Bruckstein {Alfred M. Bruckstein Dblpbxalfredmbruckstein}
@@ -142,15 +155,19 @@ Reconstruction of 3-D Symmetric Curves from Perspective Images without Discrete 
 A Topology Preserving Non-rigid Registration Method Using a Symmetric Similarity Function-Application to 3-D Brain Images | Vincent Noblet {Vincent Noblet Dblpgixddia}; Christian Heinrich {Christian Heinrich Dblpjdxjec}; Fabrice Heitz {Fabrice Heitz Dblpfixcfhg}; Jean-Paul Armspach {Jean-Paul Armspach Dblpdixdgec}
 A Correlation-Based Approach to Robust Point Set Registration | Yanghai Tsin {Yanghai Tsin Dblpbhxecch}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
 Hierarchical Organization of Shapes for Efficient Retrieval | Shantanu H. Joshi {Shantanu H. Joshi Dblpjxshantanuhjoshi}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}; Washington Mio {Washington Mio Dblpfexgccg}; Xiuwen Liu {Xiuwen Liu Dblpijxdahhyb}
+@session Information-Based Image Processing | 
 Intrinsic Images by Entropy Minimization | Graham D. Finlayson {Graham D. Finlayson Dblpfxgrahamdfinlayson}; Mark S. Drew {Mark S. Drew Dblpdxmarksdrew}; Cheng Lu {Cheng Lu Dblpjbxbeicyj}
 Image Similarity Using Mutual Information of Regions | Daniel B. Russakoff {Daniel B. Russakoff Dblpbbxffhd}; Carlo Tomasi {Carlo Tomasi Dblpcexcbgc}; Torsten Rohlfing {Torsten Rohlfing Dblprxtorstenrohlfing}; Calvin R. Maurer Jr. {Calvin R. Maurer Jr. Dblpmxcalvinrmaurer}
+@session Scale Space, Flow, Restoration | 
 A l1-Unified Variational Framework for Image Restoration | Julien Bect {Julien Bect Dblpcfxfaig}; Laure Blanc-Féraud {Laure Blanc-Féraud Dblpihxcihb}; Gilles Aubert {Gilles Aubert Dblpbaxeija}; Antonin Chambolle {Antonin Chambolle Dblpbaxdhei}
 Support Blob Machines. The Sparsification of Linear Scale Space | Marco Loog {Marco Loog Dblpifxeghh}
 High Accuracy Optical Flow Estimation Based on a Theory for Warping | Thomas Brox {Thomas Brox Dblpjhxefig}; Andrés Bruhn {Andrés Bruhn Dblpdgxbjbc}; Nils Papenberg {Nils Papenberg Dblpgaxgaag}; Joachim Weickert {Joachim Weickert Dblpwxjoachimweickert}
 Model-Based Approach to Tomographic Reconstruction Including Projection Deblurring. Sensitivity of Parameter Model to Noise on Data | Jean-Michel Lagrange {Jean-Michel Lagrange Dblpgdxjcch}; Isabelle Abraham {Isabelle Abraham Dblpbcxbead}
+@session 2D Shape Detection and Recognition | 
 Unlevel-Sets: Geometry and Prior-Based Segmentation | Tammy Riklin-Raviv {Tammy Riklin Raviv Dblpihxgich}; Nahum Kiryati {Nahum Kiryati Dblpgjxbigi}; Nir A. Sochen {Nir A. Sochen Dblpsxnirasochen}
 Learning and Bayesian Shape Extraction for Object Recognition | Washington Mio {Washington Mio Dblpfexgccg}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}; Xiuwen Liu {Xiuwen Liu Dblpijxdahhyb}
 Multiphase Dynamic Labeling for Variational Recognition-Driven Image Segmentation | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}; Nir A. Sochen {Nir A. Sochen Dblpsxnirasochen}; Christoph Schnörr {Christoph Schnörr Dblpfjxfccg}
+@session Posters IV | 
 Integral Invariant Signatures | Siddharth Manay {Siddharth Manay Dblpjhxcdbd}; Byung-Woo Hong {Byung-Woo Hong Dblpbgxdfbb}; Anthony J. Yezzi {Anthony J. Yezzi Dblpyxajyezzi}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
 Detecting Keypoints with Stable Position, Orientation, and Scale under Illumination Changes | Bill Triggs {Bill Triggs Dblpejxbgcc}
 Spectral Simplification of Graphs | Huaijun Qiu {Huaijun Qiu Dblpdixbjig}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
@@ -188,6 +205,7 @@ Tracking People with a Sparse Network of Bearing Sensors | Ali Rahimi {Ali Rahim
 Transformation-Invariant Embedding for Image Analysis | Ali Ghodsi {Ali Ghodsi Dblphbxeccgyb}; Jiayuan Huang {Jiayuan Huang Dblpggxggfh}; Dale Schuurmans {Dale Schuurmans Dblpjgxggga}
 The Least-Squares Error for Structure from Infinitesimal Motion | John Oliensis {John Oliensis Dblpjjxfahg}
 Stereo Based 3D Tracking and Scene Learning, Employing Particle Filtering within EM | Trausti T. Kristjansson {Trausti T. Kristjansson Dblpadxdbda}; Hagai Attias {Hagai Attias Dblpaxhtattias}; John R. Hershey {John R. Hershey Dblpgaxehje}
+@session 3D Shape Representation and Reconstruction | 
 The Isophotic Metric and Its Application to Feature Sensitive Morphology on Surfaces | Helmut Pottmann {Helmut Pottmann Dblphexchg}; Tibor Steiner {Tibor Steiner Dblpcjxbcbj}; Michael Hofer {Michael Hofer Dblpjjxcjjb}; Christoph Haider {Christoph Haider Dblpdixedge}; Allan Hanbury {Allan Hanbury Dblpffxggid}
 A Closed-Form Solution to Non-rigid Shape and Motion Recovery | Jing Xiao {Jing Xiao Dblpghxeaaiyg}; Jinxiang Chai {Jinxiang Chai Dblpgcxbfig}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
 Stereo Using Monocular Cues within the Tensor Voting Framework | Philippos Mordohai {Philippos Mordohai Dblpbaxgbi}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}

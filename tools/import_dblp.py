@@ -35,6 +35,7 @@ from atlas_lib import DATA, PROGRAMS, config, name_key, title_key
 
 MARK = "# dblp ids, written by tools/import_dblp.py (do not edit by hand below this line)"
 CONF = config()["id"]
+FIXES = {}                                 # filled in main()
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Wei Zhang 0015"
 BOOK = re.compile(r"^conf/eccv/(\d{4})(?:-(\d+))?$")
 FRONT = re.compile(r"^(foreword|preface|front ?matter|message from|author index|subject index)\b", re.I)
@@ -46,6 +47,23 @@ def code(pid):
     """a dblp person id in letters: "67/2499-3" -> "Dblpghxcejjyd" """
     table = {"/": "x", "-": "y", **{str(i): "abcdefghij"[i] for i in range(10)}}
     return "Dblp" + "".join(c if c.isalpha() else table.get(c, "y") for c in pid.lower())
+
+
+def title_fixes():
+    """data/sources/title-fixes.tsv: titles that lost a sign or a small picture in dblp -> the title on the conference site"""
+    p = SRC / "title-fixes.tsv"
+    return {f[0]: f[1] for f in read_tsv(p)} if p.exists() else {}
+
+
+def plain_formula(t):
+    """360$^{\\circ }$ -> 360°, $\\mathrm {SE}(3)$ -> SE(3): the few formulas of the titles as plain text"""
+    def one(m):
+        s = re.sub(r"\\(mathrm|boldsymbol|mathbf|text)\b|\\,", "", m.group(1))
+        for a, b in ((r"^{\circ }", "°"), (r"^\circ", "°"), (r"\times", "×"), (r"\alpha", "α"), (r"\Omega", "Ω"),
+                     (r"\Longleftrightarrow", "⟺"), ("^2", "²")):
+            s = s.replace(a, b)
+        return re.sub(r"[{}\s]", "", s)
+    return re.sub(r"\$([^$]+)\$", one, t)
 
 
 def clean_title(t):
@@ -122,6 +140,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dblp", required=True)
     args = ap.parse_args()
+    FIXES.update(title_fixes())
     lines = records(args.dblp)
     who = People(lines)
     by_year = collections.defaultdict(list)
@@ -134,7 +153,7 @@ def main():
             head.append(f"# source: https://www.crossref.org/ (read {READ}): {len(extra)} papers that dblp lacks (data/sources/extra-eccv.tsv)")
         body, left, seen = [], [], set()
         for f in sorted(recs, key=lambda f: (book(f)[1], first_page(f), f[1])):
-            title = clean_title(f[3])
+            title = clean_title(plain_formula(FIXES.get(f[3].rstrip("."), f[3])))
             people = who.write(f[4])
             if FRONT.search(title) or not people:
                 left.append(f"# {'front matter' if FRONT.search(title) else 'no authors in any source'}, left out: {title}")
