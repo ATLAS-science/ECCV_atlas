@@ -1,0 +1,7 @@
+# Papers of ECCV that dblp lacks (columns of the dblp table: year, key, type, title, authors "Name#dblp id", pages, link, book).
+# Found by comparing every volume with the records of the publisher at https://api.crossref.org/ (read 2026-12-23).
+1990	doi:10.1007/bfb0014889	inproceedings	Toward a Computational Theory of Shape: An Overview	Benjamin B. Kimia#90/2917;Allen Tannenbaum#t/AllenTannenbaum;Steven W. Zucker#40/1041	402-407	https://doi.org/10.1007/BFb0014889	conf/eccv/1990
+1990	doi:10.1007/bfb0014914	inproceedings	Shading into Texture and Texture into Shading: An Active Approach	Jean-Yves Hervé#69/3335;John Aloimonos#a/YiannisAloimonos	586-588	https://doi.org/10.1007/BFb0014914	conf/eccv/1990
+1994	doi:10.1007/3-540-57956-7_44	inproceedings	Consistency and Correction of Line-Drawings, Obtained by Projections of Piecewise Planar Objects	Anders Heyden#85/717	411-419	https://doi.org/10.1007/3-540-57956-7_44	conf/eccv/1994-1
+2004	doi:10.1007/978-3-540-24671-8_8	inproceedings	Statistical Symmetric Shape from Shading for 3D Structure Recovery of Faces	Roman Dovgard#12/106;Ronen Basri#b/RonenBasri	99-113	https://doi.org/10.1007/978-3-540-24671-8_8	conf/eccv/2004-2
+2004	doi:10.1007/978-3-540-24672-5_33	inproceedings	Contrast Marginalised Gradient Template Matching	Saleh Basalamah#47/10934;Anil A. Bharath#71/4319;Donald McRobbie#95/289	417-429	https://doi.org/10.1007/978-3-540-24672-5_33	conf/eccv/2004-3
