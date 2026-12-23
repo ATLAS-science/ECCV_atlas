@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,"How Green Is Continual Learning, Really? Analyzing the Energy Consumption in Continual Training of Vision Foundation Models",Tomaso Trinci; Simone Magistri; Roberto Verdecchia; Andrew D. Bagdanov,,,greenfomo2024.txt
+1,2024,paper,Architecture-Agnostic Unsupervised Gradient Regularization for Parameter-Efficient Transfer Learning,Wenjie Zhu; Yabin Zhang; Pengfei Wang; Xin Jin; Wenjun Zeng; Lei Zhang,,,greenfomo2024.txt
+1,2024,paper,Foundation Model or Finetune? Evaluation of Few-Shot Semantic Segmentation for River Pollution,Marga Don; Stijn Pinson; Blanca Guillen Cebrian; Yuki M. Asano,,,greenfomo2024.txt
+1,2024,paper,Personalizing Multimodal Large Language Models for Image Captioning: An Experimental Analysis,Davide Bucciarelli; Nicholas Moratelli; Marcella Cornia; Lorenzo Baraldi; Rita Cucchiara,,,greenfomo2024.txt
+1,2024,paper,Improved Baselines for Data-Efficient Perceptual Augmentation of LLMs,Théophane Vallaeys; Mustafa Shukor; Matthieu Cord; Jakob Verbeek,,,greenfomo2024.txt
+1,2024,paper,Watt for What: Rethinking Deep Learning's Energy-Performance Relationship,Shreyank N. Gowda; Xinyue Hao; Gen Li; Shashank Narayana Gowda; Xiaobo Jin; Laura Sevilla-Lara,,,greenfomo2024.txt
+1,2024,session,Organizers,,,,greenfomo2024.txt
+1,2024,talk,Organizing committee,Yiming Wang (organizer); Subhankar Roy (organizer); Massimiliano Mancini (organizer); Davide Talon (organizer); Kaiyang Zhou (organizer); Enzo Tartaglione (organizer); Aishwarya Agrawal (organizer); Girmaw Abebe Tadesse (organizer); Marco Cristani (organizer); Zeynep Akata (organizer),Organizers,,greenfomo2024.txt

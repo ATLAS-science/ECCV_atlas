@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Image Illumination Enhancement for Construction Worker Pose Estimation in Low-light Conditions,Xinyu Chen; Yantao Yu,,,cvcie2022.txt
+1,2022,paper,Towards an Error-free Deep Occupancy Detector for Smart Camera Parking System,Tung-Lam Duong; Van-Duc Le; Tien-Cuong Bui; Hai-Thien To,,,cvcie2022.txt
+1,2022,paper,CrackSeg9k: A Collection and Benchmark for Crack Segmentation Datasets and Frameworks,Shreyas Kulkarni; Shreyas Singh; Dhananjay Balakrishnan; Siddharth Sharma; Saipraneeth Devunuri; Sai Chowdeswara Rao Korlapati,,,cvcie2022.txt
+1,2022,paper,PriSeg: IFC-Supported Primitive Instance Geometry Segmentation with Unsupervised Clustering,Zhiqi Hu; Ioannis K. Brilakis,,,cvcie2022.txt
+1,2022,paper,Depth Contrast: Self-supervised Pretraining on 3DPM Images for Mining Material Classification,Prakash Chandra Chhipa; Richa Upadhyay; Rajkumar Saini; Lars Lindqvist; Richard Nordenskjöld; Seiichi Uchida; Marcus Liwicki,,,cvcie2022.txt
+1,2022,paper,Facilitating Construction Scene Understanding Knowledge Sharing and Reuse via Lifelong Site Object Detection,Ruoxin Xiong; Yuansheng Zhu; Yanyu Wang; Pengkun Liu; Pingbo Tang,,,cvcie2022.txt
+1,2022,paper,Model-Assisted Labeling via Explainability for Visual Inspection of Civil Infrastructures,Klára Janousková; Mattia Rigotti; Ioana Giurgiu; Cristiano Malossi,,,cvcie2022.txt
+1,2022,paper,A Hyperspectral and RGB Dataset for Building Façade Segmentation,Nariman Habili; Ernest Kwan; Weihao Li; Christfried Webers; Jeremy Oorloff; Mohammad Ali Armin; Lars Petersson,,,cvcie2022.txt
+1,2022,paper,Improving Object Detection in VHR Aerial Orthomosaics,Tanguy Ophoff; Kristof Van Beeck; Toon Goedemé,,,cvcie2022.txt
+1,2022,paper,Active Learning for Imbalanced Civil Infrastructure Data,Thomas Frick; Diego Antognini; Mattia Rigotti; Ioana Giurgiu; Benjamin F. Grewe; Cristiano Malossi,,,cvcie2022.txt
+1,2022,paper,UAV-Based Visual Remote Sensing for Automated Building Inspection,Kushagra Srivastava; Dhruv Patel; Aditya Kumar Jha; Mohhit Kumar Jha; Jaskirat Singh; Ravi Kiran Sarvadevabhatla; Pradeep Kumar Ramancharla; Harikumar Kandath; K. Madhava Krishna,,,cvcie2022.txt
+1,2022,paper,ConSLAM: Periodically Collected Real-World Construction Dataset for SLAM and Progress Monitoring,Maciej Trzeciak; Kacper Pluta; Yasmin Fathy; Lucio Alcalde; Stanley Chee; Antony Bromley; Ioannis K. Brilakis; Pierre Alliez,,,cvcie2022.txt
+1,2022,paper,NeuralSI: Structural Parameter Identification in Nonlinear Dynamical Systems,Xuyang Li; Hamed Bolandi; Talal Salem; Nizar Lajnef; Vishnu Naresh Boddeti,,,cvcie2022.txt
+1,2022,paper,A Geometric-Relational Deep Learning Framework for BIM Object Classification,Hairong Luo; Ge Gao; Han Huang; Ziyi Ke; Cheng Peng; Ming Gu,,,cvcie2022.txt
+1,2022,paper,Generating Construction Safety Observations via CLIP-Based Image-Language Embedding,Wei Lun Tsai; Jacob J. Lin; Shang-Hsien Hsieh,,,cvcie2022.txt
+1,2022,session,Organizers,,,,cvcie2022.txt
+1,2022,talk,Organizing committee,Joakim Bruslund Haurum (organizer); Mingzhu Wang (organizer); Ajmal Mian (organizer); Thomas B. Moeslund (organizer),Organizers,,cvcie2022.txt

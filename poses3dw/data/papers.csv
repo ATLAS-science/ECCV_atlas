@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Predicting Camera Viewpoint Improves Cross-Dataset Generalization for 3D Human Pose Estimation,Zhe Wang; Daeyun Shin; Charless C. Fowlkes,,,poses3dw2020.txt
+1,2020,paper,Beyond Weak Perspective for Monocular 3D Human Pose Estimation,Imry Kissos; Lior Fritz; Matan Goldman; Omer Meir; Eduard Oks; Mark Kliger,,,poses3dw2020.txt
+1,2020,session,Organizers,,,,poses3dw2020.txt
+1,2020,talk,Organizing committee,Gerard Pons-Moll (organizer); Angjoo Kanazawa (organizer); Michael J. Black (organizer); Aymen Mir (organizer),Organizers,,poses3dw2020.txt

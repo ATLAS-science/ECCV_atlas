@@ -1,0 +1,16 @@
+# CONTACT 2014, held with ECCV 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16181-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Uncertainty Modeling Framework for Constraint-Based Elementary Scenario Detection in Vision Systems | Carlos Fernando Crispim Junior {Carlos Fernando Crispim Junior Dblpehxbbdbd}; François Brémond {François Brémond Dblpjaxgebi}
+Mixing Low-Level and Semantic Features for Image Interpretation - A Framework and a Simple Case Study | Ivan Donadello {Ivan Donadello Dblpbfdxahee}; Luciano Serafini {Luciano Serafini Dblpsxlucianoserafini}
+Events Detection Using a Video-Surveillance Ontology and a Rule-Based Approach | Mohammed Yassine Kazi Tani {Mohammed Yassine Kazi Tani Dblpbgaxdgfj}; Adel Lablack {Adel Lablack Dblpgixfded}; Abdelghani Ghomari {Abdelghani Ghomari Dblpfgxfjji}; Ioan Marius Bilasco {Ioan Marius Bilasco Dblpbxioanmariusbilasco}
+Semantic-Analysis Object Recognition: Automatic Training Set Generation Using Textual Tags | Sami Abduljalil Abdulhak {Sami Abduljalil Abdulhak Dblpbddxjefg}; Walter Riviera {Walter Riviera Dblpbfexcijg}; Nicola Zeni {Nicola Zeni Dblpgbxdaii}; Matteo Cristani {Matteo Cristani Dblpjgxgcha}; Roberta Ferrario {Roberta Ferrario Dblphcxffdi}; Marco Cristani {Marco Cristani Dblpfixcibb}
+Characterizing Predicate Arity and Spatial Structure for Inductive Learning of Game Rules | Debidatta Dwibedi {Debidatta Dwibedi Dblpbgaxdhdj}; Amitabha Mukerjee {Amitabha Mukerjee Dblpmxamitabhamukerjee}
+Perceptual Narratives of Space and Motion for Semantic Interpretation of Visual Data | Jakob Suchan {Jakob Suchan Dblpbcaxcijj}; Mehul Bhatt {Mehul Bhatt Dblpdixgicj}; Paulo E. Santos {Paulo E. Santos Dblpddxfccj}
+Multi-Entity Bayesian Networks for Knowledge-Driven Analysis of ICH Content | Giannis K. Chantas {Giannis K. Chantas Dblpdbxdjdc}; Alexandros Kitsikidis {Alexandros Kitsikidis Dblpbefxddhb}; Spiros Nikolopoulos {Spiros Nikolopoulos Dblpeaxdiag}; Kosmas Dimitropoulos {Kosmas Dimitropoulos Dblpigxgbbe}; Stella Douka {Stella Douka Dblpibxjihd}; Ioannis Kompatsiaris {Ioannis Kompatsiaris Dblpkxyianniskompatsiaris}; Nikos Grammalidis {Nikos Grammalidis Dblpgxngrammalidis}
+ALC(𝔽): A New Description Logic for Spatial Reasoning in Images | Céline Hudelot {Céline Hudelot Dblpgbxeiec}; Jamal Atif {Jamal Atif Dblpjixghgg}; Isabelle Bloch {Isabelle Bloch Dblpddxbggi}
+SceneNet: A Perceptual Ontology for Scene Understanding | Ilan Kadar {Ilan Kadar Dblpefxedeb}; Ohad Ben-Shahar {Ohad Ben-Shahar Dblpfjxdibi}
+@session Organizers |
+@talk Organizing committee | Marco Cristani {Marco Cristani Dblpfixcibb} [organizer]; Roberta Ferrario {Roberta Ferrario Dblphcxffdi} [organizer]; Jason Corso {Jason Corso Dblpgixceeh} [organizer]

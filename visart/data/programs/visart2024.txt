@@ -1,0 +1,18 @@
+# VISART 2024, held with ECCV 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-91572-7 (read 2026-12-23)
+# The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+# source: https://link.springer.com/book/10.1007/978-3-031-91569-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Self-supervised Disentangled Representation Learning of Artistic Style Through Neural Style Transfer | Dan Ruta {Dan Ruta Dblpccdxggag}; Gemma Canet Tarrés {Gemma Canet Tarrés Dblpdbhxaaej}; Alexander Black {Alexander Black Dblpcjfxjadf}; Andrew Gilbert {Andrew Gilbert Dblpgdxdcfh}; John P. Collomosse {John P. Collomosse Dblphcxefae}
+Similar Paintings Retrieval from Individual and Multiple Poses | Adrien Deliège {Adrien Deliège Dblpcccxchgh}; Maria Giulia Dondero {Maria Giulia Dondero Dblpchcxiggg}
+NeAT: Neural Artistic Tracing for High Resolution Style Transfer | Dan Ruta {Dan Ruta Dblpccdxggag}; Andrew Gilbert {Andrew Gilbert Dblpgdxdcfh}; John P. Collomosse {John P. Collomosse Dblphcxefae}; Eli Shechtman {Eli Shechtman Dblpfaxbjbi}; Nicholas I. Kolkin {Nicholas I. Kolkin Dblpbffxjjij}
+DIFF-NST: Diffusion Interleaving For deFormable Neural Style Transfer | Dan Ruta {Dan Ruta Dblpccdxggag}; Gemma Canet Tarrés {Gemma Canet Tarrés Dblpdbhxaaej}; Andrew Gilbert {Andrew Gilbert Dblpgdxdcfh}; Eli Shechtman {Eli Shechtman Dblpfaxbjbi}; Nicholas I. Kolkin {Nicholas I. Kolkin Dblpbffxjjij}; John P. Collomosse {John P. Collomosse Dblphcxefae}
+Analysis of Hybrid Compositions in Animation Film with Weakly Supervised Learning | Mónica Apellaniz Portos {Mónica Apellaniz Portos Dblpdijxieci}; Roberto Labadie Tamayo {Roberto Labadie Tamayo Dblpchhxagje}; Claudius Stemmler {Claudius Stemmler Dblpdijxjacf}; Erwin Feyersinger {Erwin Feyersinger Dblpdijxhiej}; Andreas Babic {Andreas Babic Dblpdcixafce}; Franziska Bruckner {Franziska Bruckner Dblpcgfxccjd}; Vrääth Öhner {Vrääth Öhner Dblpdhgxifdj}; Matthias Zeppelzauer {Matthias Zeppelzauer Dblpibxeeaf}
+BackFlip: The Impact of Local and Global Data Augmentations on Artistic Image Aesthetic Assessment | Ombretta Strafforello {Ombretta Strafforello Dblpcigxgabg}; Gonzalo Muradas Odriozola {Gonzalo Muradas Odriozola Dblpdigxdfjd}; Fatemeh Behrad {Fatemeh Behrad Dblpdcaxajjc}; Li-Wei Chen {Li-Wei Chen Dblpbdxfdej}; Anne-Sofie Maerten {Anne-Sofie Maerten Dblpcifxjidc}; Derya Soydaner {Derya Soydaner Dblpchbxegej}; Johan Wagemans {Johan Wagemans Dblpjbxdibc}
+Cultural Heritage 3D Reconstruction with Diffusion Networks | Pablo Jaramillo {Pablo Jaramillo Dblpcbaxcegc}; Ivan Sipiran {Ivan Sipiran Dblpejxjcbi}
+Context-Infused Visual Grounding for Art | Selina J. Khan {Selina J. Khan Dblpdccxfigd}; Nanne van Noord {Nanne van Noord Dblpbcdxfbae}
+ColorwAI: Generative Colorways of Textiles Through GAN and Diffusion Disentanglement | Ludovica Schaerf {Ludovica Schaerf Dblpdeixjfjg}; Andrea Alfarano {Andrea Alfarano Dblpdfhxacec}; Eric O. Postma {Eric O. Postma Dblpdaxggeh}
+Novel Artistic Scene-Centric Datasets for Effective Transfer Learning in Fragrant Spaces | Shumei Liu {Shumei Liu Dblpgdxefia}; Haiting Huang {Haiting Huang Dblpbbixiehf}; Mathias Zinnen {Mathias Zinnen Dblpcjexbaec}; Andreas K. Maier {Andreas K. Maier Dblpbdbxhbdd}; Vincent Christlein {Vincent Christlein Dblpdixijgf}
+@session Organizers |
+@talk Organizing committee | Amanda Wasielewski {Amanda Wasielewski Dblpebfxahbi} [organizer]; Nanne van Noord {Nanne van Noord Dblpbcdxfbae} [organizer]; Noa Garcia {Noa Garcia Dblpcagxggha} [organizer]; Peter Bell {Peter Bell Dblpcfbxedgj} [organizer]; Stuart James {Stuart James Dblpbjxbaghd} [organizer]

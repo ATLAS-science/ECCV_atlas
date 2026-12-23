@@ -1,0 +1,10 @@
+# FOCUS 2024, held with ECCV 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-91907-7 (read 2026-12-23)
+# The books of 2024 name the workshops of every volume, but not of every paper: the papers are told apart by their order and topics.
+# source: https://link.springer.com/book/10.1007/978-3-031-91569-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+FABRIC: Personalizing Diffusion Models with Iterative Feedback | Dimitri von Rütte {Dimitri von Rütte Dblpdbcxgbie}; Elisabetta Fedele {Elisabetta Fedele Dblpdfaxbahg}; Jonathan Thomm {Jonathan Thomm Dblpdfcxfdha}; Lukas Wolf {Lukas Wolf Dblpdafxhebc}
+TaskCLIP: Extend Large Vision-Language Model for Task Oriented Object Detection | Hanning Chen {Hanning Chen Dblpjgxjij}; Wenjun Huang {Wenjun Huang Dblpagxhhieyb}; Yang Ni {Yang Ni Dblphaxhhgyb}; Sanggeon Yun {Sanggeon Yun Dblpdeixhfcf}; Yezi Liu {Yezi Liu Dblpbjhxfeai}; Fei Wen {Fei Wen Dblpcbxidfayd}; Alvaro Velasquez {Alvaro Velasquez Dblpbfbxgchf}; Hugo Latapie {Hugo Latapie Dblpbicxbjdf}; Mohsen Imani {Mohsen Imani Dblpbdjxijge}
+@session Organizers |
+@talk Organizing committee | Antonio Alliegro {Antonio Alliegro Dblpcgdxcgba} [organizer]; Francesca Pistilli {Francesca Pistilli Dblpcgjxjefe} [organizer]; Songyou Peng {Songyou Peng Dblpcafxcdbg} [organizer]; Biplab Banerjee {Biplab Banerjee Dblpihxjfhb} [organizer]; Gabriela Csurka {Gabriela Csurka Dblpcxgabrielacsurka} [organizer]; Giuseppe Averta {Giuseppe Averta Dblpcadxefjh} [organizer]

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,DARES: Depth Anything in Robotic Endoscopic Surgery with Self-supervised Vector-LoRA of the Foundation Model,Mona Sheikh Zeinoddin; Chiara Lena; Jiongqi Qu; Luca Carlini; Mattia Magro; Seunghoi Kim; Elena De Momi; Sophia Bano; Matthew Grech-Sollars; Evangelos B. Mazomenos; Daniel C. Alexander; Danail Stoyanov; Matthew J. Clarkson; Mobarakol Islam,,,efmws2024.txt
+1,2024,paper,LocalMamba: Visual State Space Model with Windowed Selective Scan,Tao Huang; Xiaohuan Pei; Shan You; Fei Wang; Chen Qian; Chang Xu,,,efmws2024.txt
+1,2024,paper,Compositional Text-to-Image Generation with Feedforward Layout Generation,Sifei Liu; Weili Nie; An-Chieh Cheng; Morteza Mardani; Chao Liu; Benjamin Eckart; Arash Vahdat,,,efmws2024.txt
+1,2024,paper,PackMamba: Efficient Processing of Variable-Length Sequences in Mamba Training,Haoran Xu; Ziqian Liu; Rong Fu; Zhongling Su; Zerui Wang; Zheng Cai; Zhilin Pei; Xingcheng Zhang,,,efmws2024.txt
+1,2024,paper,Down-Sampling Inter-layer Adapter for Parameter and Computation Efficient Ultra-Fine-Grained Image Recognition,Edwin Arkel Rios; Femiloye Oyerinde; Min-Chun Hu; Bo-Cheng Lai,,,efmws2024.txt
+1,2024,paper,Memory-Efficient Vision Transformers: An Activation-Aware Mixed-Rank Compression Strategy,Seyedarmin Azizi; Mahdi Nazemi; Massoud Pedram,,,efmws2024.txt
+1,2024,paper,LLaMA-NAS: Efficient Neural Architecture Search for Large Language Models,Anthony Sarah; Sharath Nittur Sridhar; Maciej Szankin; Sairam Sundaresan,,,efmws2024.txt
+1,2024,paper,Improving Hyperparameter Optimization with Checkpointed Model Weights,Nikhil Mehta; Jonathan Lorraine; Steve Masson; Ramanathan Arunachalam; Zaid Pervaiz Bhat; James Lucas; Arun George Zachariah,,,efmws2024.txt
+1,2024,paper,Mixed Non-linear Quantization for Vision Transformers,Gihwan Kim; Jemin Lee; Sihyeong Park; Yongin Kwon; Hyungshin Kim,,,efmws2024.txt
+1,2024,session,Organizers,,,,efmws2024.txt
+1,2024,talk,Organizing committee,Hongxu (Danny) Yin (organizer); Sifei Lie (organizer); Ji Lin (organizer); Maying Shen (organizer); Jason Clemons (organizer); Xin Wang (organizer); Jose M. Alvarez (organizer); Pavlo Molchanov (organizer); Xueyan Zou (organizer); Xiaolong Wang (organizer); Song Han (organizer); Jan Kautz (organizer),Organizers,,efmws2024.txt

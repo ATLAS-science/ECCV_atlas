@@ -1,0 +1,21 @@
+# IFCVCR 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33885-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Hierarchical Late Fusion for Concept Detection in Videos | Sabin Tiberius Strat {Sabin Tiberius Strat Dblpbbjxbfgh}; Alexandre Benoît {Alexandre Benoît Dblpfbxgiag}; Hervé Bredin {Hervé Bredin Dblpfjxebbg}; Georges Quénot {Georges Quénot Dblpqxgeorgesquenot}; Patrick Lambert {Patrick Lambert Dblpghxdfgd}
+Fast and Adaptive Deep Fusion Learning for Detecting Visual Objects | Nikolaos D. Doulamis {Nikolaos D. Doulamis Dblpgixeaaa}; Anastasios D. Doulamis {Anastasios D. Doulamis Dblpfcxgchh}
+Hybrid Pooling Fusion in the BoW Pipeline | Marc T. Law {Marc T. Law Dblpbbhxhggi}; Nicolas Thome {Nicolas Thome Dblpggxeajf}; Matthieu Cord {Matthieu Cord Dblpgixdbbh}
+Joint Sparsity-Based Robust Multimodal Biometrics Recognition | Sumit Shekhar {Sumit Shekhar Dblpdfexdbih}; Vishal M. Patel {Vishal M. Patel Dblpigxehcgyb}; Nasser M. Nasrabadi {Nasser M. Nasrabadi Dblpefxeiie}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+GPS-Based Multi-viewpoint Integration for Anticipative Scene Analysis | Kohji Kamejima {Kohji Kamejima Dblphbxbbh}
+Fusion of Speech, Faces and Text for Person Identification in TV Broadcast | Hervé Bredin {Hervé Bredin Dblpfjxebbg}; Johann Poignant {Johann Poignant Dblpfjxjfia}; Makarand Tapaswi {Makarand Tapaswi Dblpgjxbeie}; Guillaume Fortier {Guillaume Fortier Dblpbbixbjgd}; Viet Bac Le {Viet Bac Le Dblpgdxefaj}; Thibault Napoléon {Thibault Napoléon Dblphbxcigc}; Hua Gao {Hua Gao Dblpgexbfgf}; Claude Barras {Claude Barras Dblpajxeccc}; Sophie Rosset {Sophie Rosset Dblpeaxdaai}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Jakob Verbeek {Jakob Verbeek Dblpvxjakobjverbeek}; Georges Quénot {Georges Quénot Dblpqxgeorgesquenot}; Frédéric Jurie {Frédéric Jurie Dblpdexeich}; Hazim Kemal Ekenel {Hazim Kemal Ekenel Dblpcgxbdjg}
+Explicit Performance Metric Optimization for Fusion-Based Video Retrieval | Ilseo Kim {Ilseo Kim Dblpfixiaff}; Sangmin Oh {Sangmin Oh Dblpegxcj}; Byungki Byun {Byungki Byun Dblpbaxeeja}; A. G. Amitha Perera {A. G. Amitha Perera Dblpbdxcici}; Chin-Hui Lee {Chin-Hui Lee Dblpgaxicgyb}
+Unsupervised Classemes | Claudio Cusano {Claudio Cusano Dblpfdxgibg}; Riccardo Satta {Riccardo Satta Dblpdixjghc}; Simone Santini {Simone Santini Dblpcbxeijj}
+A Benchmarking Campaign for the Multimodal Detection of Violent Scenes in Movies | Claire-Hélène Demarty {Claire-Hélène Demarty Dblpaixbfcg}; Cédric Penet {Cédric Penet Dblpibxbaehj}; Guillaume Gravier {Guillaume Gravier Dblpjcxeajg}; Mohammad Soleymani {Mohammad Soleymani Dblpsxmohammadsoleymani}
+A Selective Weighted Late Fusion for Visual Concept Recognition | Ningning Liu {Ningning Liu Dblpffxgbbb}; Emmanuel Dellandréa {Emmanuel Dellandréa Dblphjxfbea}; Chao Zhu {Chao Zhu Dblphgxeefyd}; Charles-Edmond Bichot {Charles-Edmond Bichot Dblpchxgfaj}; Liming Chen {Liming Chen Dblpdcxhacjyc}
+Fusion of Multiple Visual Cues for Visual Saliency Extraction from Wearable Camera Settings with Strong Motion | Hugo Boujut {Hugo Boujut Dblpdhxbaiai}; Jenny Benois-Pineau {Jenny Benois-Pineau Dblpfjxecgi}; Rémi Mégret {Rémi Mégret Dblpcgxjaa}
+Enhancing Semantic Features with Compositional Analysis for Scene Recognition | Miriam Redi {Miriam Redi Dblpifxjjjh}; Bernard Mérialdo {Bernard Mérialdo Dblpddxfafe}
+Object Reading: Text Recognition for Object Recognition | Sezer Karaoglu {Sezer Karaoglu Dblphfxjffh}; Jan C. van Gemert {Jan C. van Gemert Dblpcfxdbfd}; Theo Gevers {Theo Gevers Dblpbcxggaa}
+Bayesian Multimodal Fusion in Forensic Applications | Virginia Fernandez Arguedas {Virginia Fernandez Arguedas Dblpbbxiifc}; Qianni Zhang {Qianni Zhang Dblpfaxjda}; Ebroul Izquierdo {Ebroul Izquierdo Dblpdbxijd}
+@session Organizers |
+@talk Organizing committee | Jenny Benois-Pineau {Jenny Benois-Pineau Dblpfjxecgi} [organizer]; Georges Quenot {Georges Quénot Dblpqxgeorgesquenot} [organizer]; Tomas Piatrik [organizer]; Bogdan Ionescu {Bogdan Ionescu Dblpfdxjei} [organizer]

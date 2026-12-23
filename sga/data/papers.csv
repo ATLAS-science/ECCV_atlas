@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Retrieving Actions in Group Contexts,Tian Lan; Yang Wang; Greg Mori; Stephen N. Robinovitch,,,sga2010.txt
+1,2010,paper,Hough Forest-Based Facial Expression Recognition from Video Sequences,Gabriele Fanelli; Angela Yao; Pierre-Luc Noel; Juergen Gall; Luc Van Gool,,,sga2010.txt
+1,2010,paper,Spatiotemporal Features for Effective Facial Expression Recognition,Hatice Çinar Akakin; Bülent Sankur,,,sga2010.txt
+1,2010,paper,Human Focused Action Localization in Video,Alexander Kläser; Marcin Marszalek; Cordelia Schmid; Andrew Zisserman,,,sga2010.txt
+1,2010,paper,Head Tracking and Hand Segmentation during Hand over Face Occlusion in Sign Language,Matilde Gonzalez; Christophe Collet; Rémi Dubot,,,sga2010.txt
+1,2010,paper,Fusion of Human Posture Features for Continuous Action Recognition,Khai N. Tran; Ioannis A. Kakadiaris; Shishir K. Shah,,,sga2010.txt
+1,2010,paper,Hand Tracking and Affine Shape-Appearance Handshape Sub-units in Continuous Sign Language Recognition,Anastasios Roussos; Stavros Theodorakis; Vassilis Pitsikalis; Petros Maragos,,,sga2010.txt
+1,2010,paper,Hand Modeling and Tracking for Video-Based Sign Language Recognition by Robust Principal Component Analysis,Wei Du; Justus H. Piater,,,sga2010.txt
+1,2010,paper,Tracking Benchmark Databases for Video-Based Sign Language Recognition,Philippe Dreuw; Jens Forster; Hermann Ney,,,sga2010.txt
+1,2010,paper,Detecting Regions from Single Scale Edges,Konstantinos Rapantzikos; Yannis Avrithis; Stefanos D. Kollias,,,sga2010.txt
+1,2010,paper,Generalised Pose Estimation Using Depth,Simon Hadfield; Richard Bowden,,,sga2010.txt
+1,2010,paper,"Invited Talk: Coupling Deformable Models and Learning Methods for Nonverbal Behavior Analysis: Applications to Deception, Multi-cultural Studies and ASL",Dimitris N. Metaxas,,,sga2010.txt
+1,2010,paper,A Real-Time System for Head Tracking and Pose Estimation,Zengyin Zhang; Minyoung Kim; Fernando De la Torre; Wende Zhang,,,sga2010.txt
+1,2010,paper,A System for Large Vocabulary Sign Search,Haijing Wang; Alexandra Stefan; Sajjad Moradi; Vassilis Athitsos; Carol Neidle; Farhad Kamangar,,,sga2010.txt
+1,2010,session,Organizers,,,,sga2010.txt
+1,2010,talk,Organizing committee,Richard Bowden (organizer); Philippe Dreuw (organizer); Petros Maragos (organizer); Justus H. Piater (organizer),Organizers,,sga2010.txt

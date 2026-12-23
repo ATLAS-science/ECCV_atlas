@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,The CUDA LATCH Binary Descriptor: Because Sometimes Faster Means Better,Christopher Parker; Matthew Daiter; Kareem Omar; Gil Levi; Tal Hassner,,,localfeat2016.txt
+1,2016,paper,Sensor Fusion for Sparse SLAM with Descriptor Pooling,Philipp Tiefenbacher; Julian Heuser; Timo Schulze; Mohammadreza Babaee; Gerhard Rigoll,,,localfeat2016.txt
+1,2016,paper,An Evaluation of Local Feature Detectors and Descriptors for Infrared Images,Johan Johansson; Martin Solli; Atsuto Maki,,,localfeat2016.txt
+1,2016,paper,Evaluating Local Features for Day-Night Matching,Hao Zhou; Torsten Sattler; David W. Jacobs,,,localfeat2016.txt
+1,2016,paper,Image Correspondences Matching Using Multiple Features Fusion,Song Wu; Michael S. Lew,,,localfeat2016.txt
+1,2016,paper,Learning Local Convolutional Features for Face Recognition with 2D-Warping,Harald Hanselmann; Hermann Ney,,,localfeat2016.txt
+1,2016,paper,Improving Performances of MSER Features in Matching and Retrieval Tasks,Andrzej Sluzek,,,localfeat2016.txt
+1,2016,session,Organizers,,,,localfeat2016.txt
+1,2016,talk,Organizing committee,Jiri Matas (organizer); Krystian Mikolajczyk (organizer); Tinne Tuytelaars (organizer); Andrea Vedaldi (organizer); Vassileios Balntas (organizer); Karel Lenc (organizer),Organizers,,localfeat2016.txt

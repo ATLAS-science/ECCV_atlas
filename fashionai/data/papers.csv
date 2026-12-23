@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,ViscoNet: Bridging and Harmonizing Visual and Textual Conditioning for ControlNet,Soon Yau Cheong; Armin Mustafa; Andrew Gilbert,,,fashionai2024.txt
+1,2024,paper,Automatic Generation of Fashion Images Using Prompting in Generative Machine Learning Models,Georgia Argyrou; Angeliki Dimitriou; Maria Lymperaiou; Giorgos Filandrianos; Giorgos Stamou,,,fashionai2024.txt
+1,2024,paper,Fashion Attribute Extraction Under an Evolving Ontology,Aditya Kanade; Manasi Patwardhan; Mayur Patidar; Lovekesh Vig; Bagyalakshmi Vasudevan,,,fashionai2024.txt
+1,2024,paper,Capturing and Modeling Real Cloth Deformations for Virtual Garment Design,Pietro Musoni; Simone Melzi; Umberto Castellani,,,fashionai2024.txt
+1,2024,paper,MDiFF: Exploiting Multimodal Score-Based Diffusion Models for New Fashion Product Performance Forecasting,Andrea Avogaro; Luigi Capogrosso; Franco Fummi; Marco Cristani,,,fashionai2024.txt
+1,2024,paper,Deep Armocromia: A Novel Dataset for Face Seasonal Color Analysis and Classification,Lorenzo Stacchio; Marina Paolanti; Francesca Spigarelli; Emanuele Frontoni,,,fashionai2024.txt
+1,2024,paper,DIVA: Deep Indic Virtual Apparel Try-On,Kuppa Sai Sri Teja; Hrishit Mitra; Rongali Simhachala Venkata Girish; Kaushik Mitra,,,fashionai2024.txt
+1,2024,paper,Garment Attribute Manipulation with Multi-level Attention,Vittorio Casula; Lorenzo Berlincioni; Luca Cultrera; Federico Becattini; Chiara Pero; Carmen Bisogni; Marco Bertini; Alberto Del Bimbo,,,fashionai2024.txt
+1,2024,paper,Machine Learning-Driven Marketing Personas for the Luxury Fashion Market,Rocco Pietrini; Alessandro Galdelli; Adriano Mancini; Emanuele Frontoni; Primo Zingaretti,,,fashionai2024.txt
+1,2024,session,Organizers,,,,fashionai2024.txt
+1,2024,talk,Organizing committee,Rita Cucchiara (organizer); Emanuele Frontoni (organizer); Marcella Cornia (organizer); Marina Paolanti (organizer),Organizers,,fashionai2024.txt

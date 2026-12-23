@@ -1,0 +1,17 @@
+# Crowd Understanding 2016, held with ECCV 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-48881-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Multi-person Pose Estimation with Local Joint-to-Person Associations | Umar Iqbal {Umar Iqbal Dblpaixigaeyb}; Juergen Gall {Juergen Gall Dblpbdxgjca}
+Density-Aware Pedestrian Proposal Networks for Robust People Detection in Crowded Scenes | Sangdoo Yun {Sangdoo Yun Dblpbcexdaaj}; Kimin Yun {Kimin Yun Dblpijxbahhb}; Jongwon Choi {Jongwon Choi Dblpbcgxaghfyc}; Jin Young Choi {Jin Young Choi Dblpdaxbeciyc}
+People Counting in Videos by Fusing Temporal Cues from Spatial Context-Aware Convolutional Neural Networks | Panos Sourtzinos {Panos Sourtzinos Dblpbiixhiaf}; Sergio A. Velastin {Sergio A. Velastin Dblpiexfhgd}; Miguel Jara {Miguel Jara Dblpbiixhgdg}; Pablo Zegers {Pablo Zegers Dblpigxecjb}; Dimitrios Makris {Dimitrios Makris Dblpifxegfhyb}
+Abnormal Crowd Behavior Detection Based on Gaussian Mixture Model | Oscar Ernesto Rojas {Oscar Ernesto Rojas Dblpegxiebg}; Clésio Luis Tozzi {Clésio Luis Tozzi Dblptxclesioltozzi}
+Unsupervised Deep Domain Adaptation for Pedestrian Detection | Lihang Liu {Lihang Liu Dblpbgixceaj}; Weiyao Lin {Weiyao Lin Dblpecxgajf}; Lisheng Wu {Lisheng Wu Dblphixbcff}; Yong Yu {Yong Yu Dblpedxfgifyb}; Michael Ying Yang {Michael Ying Yang Dblpcexhghb}
+Pixel Level Tracking of Multiple Targets in Crowded Environments | Mohammadreza Babaee {Mohammadreza Babaee Dblpbddxcace}; Yue You {Yue You Dblpcixdfad}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
+LCrowdV: Generating Labeled Videos for Simulation-Based Crowd Behavior Learning | Ernest Cheung {Ernest Cheung Dblpbicxceja}; Tsan Kwong Wong {Tsan Kwong Wong Dblpbicxbihe}; Aniket Bera {Aniket Bera Dblpjdxbbehg}; Xiaogang Wang {Xiaogang Wang Dblpjbxgcdgyb}; Dinesh Manocha {Dinesh Manocha Dblpmxdineshmanocha}
+Anomaly Detection and Activity Perception Using Covariance Descriptor for Trajectories | Hamza Ergezer {Hamza Ergezer Dblpbfixbaja}; Kemal Leblebicioglu {Kemal Leblebicioglu Dblpfixffcd}
+Automatic Calibration of Stationary Surveillance Cameras in the Wild | Guido M. Y. E. Brouwers {Guido M. Y. E. Brouwers Dblpbiixhfbi}; Matthijs H. Zwemer {Matthijs H. Zwemer Dblpbiixhgcb}; Rob G. J. Wijnhoven {Rob G. J. Wijnhoven Dblpgbxbdef}; Peter H. N. de With {Peter H. N. de With Dblpwxpeterhndewith}
+Data-Driven Motion Pattern Segmentation in a Crowded Environments | Jana Trojanová {Jana Trojanova Dblpjixibgb}; Karel Krehnác {Karel Krehnác Dblpbiixhedb}; François Brémond {François Brémond Dblpjaxgebi}
+@session Organizers |
+@talk Organizing committee | François Brémond {François Brémond Dblpjaxgebi} [organizer]; Vít Líbal {Vít Líbal Dblpchxbjgi} [organizer]; Andrea Cavallaro {Andrea Cavallaro Dblpdgxdgi} [organizer]; Tomas Pajdla {Tomas Pajdla Dblppxtomaspajdla} [organizer]; Petr Palatka [organizer]; Jana Trojanova {Jana Trojanova Dblpjixibgb} [organizer]

@@ -1,0 +1,80 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,"PHOG-Derived Aesthetic Measures Applied to Color Photographs of Artworks, Natural Scenes and Objects",Christoph Redies; Seyed Ali Amirshahi; Michael Koch; Joachim Denzler,,,visart2012.txt
+1,2012,paper,"Wehrli 2.0: An Algorithm for ""Tidying up Art""",Nikolai Ufer; Mohamed Souiai; Daniel Cremers,,,visart2012.txt
+1,2012,paper,Feature Vector Definition for a Decision Tree Based Craquelure Identification in Old Paintings,Joanna Gancarczyk,,,visart2012.txt
+1,2012,paper,Computer-Aided Reclamation of Lost Art,Maria Lena Demetriou; Jon Yngve Hardeberg; Gabriel Adelmann,,,visart2012.txt
+1,2012,paper,Evaluation of Digital Inpainting Quality in the Context of Artwork Restoration,Alexandra Ioana Oncu; Ferdinand Deger; Jon Yngve Hardeberg,,,visart2012.txt
+1,2012,paper,Shaping Art with Art: Morphological Analysis for Investigating Artistic Reproductions,Juan Antonio Monroy Kuhn; Peter Bell; Björn Ommer,,,visart2012.txt
+1,2012,paper,Artificial Mosaics with Irregular Tiles Based on Gradient Vector Flow,Sebastiano Battiato; Alfredo Milone; Giovanni Puglisi,,,visart2012.txt
+1,2012,paper,Identification of Illustrators,Fadime Sener; Nermin Samet; Pinar Duygulu Sahin,,,visart2012.txt
+1,2012,session,Organizers,,,,visart2012.txt
+1,2012,talk,Organizing committee,Joao Paulo Costeira (organizer); Gustavo Carneiro (organizer); Nuno Pinho da Silva (organizer); Alessio Del Bue (organizer),Organizers,,visart2012.txt
+2,2014,paper,JenAesthetics Subjective Dataset: Analyzing Paintings by Subjective Scores,Seyed Ali Amirshahi; Gregor Uwe Hayn-Leichsenring; Joachim Denzler; Christoph Redies,,,visart2014.txt
+2,2014,paper,Relationship Between Visual Complexity and Aesthetics: Application to Beauty Prediction of Photos,Litian Sun; Toshihiko Yamasaki; Kiyoharu Aizawa,,,visart2014.txt
+2,2014,paper,Computational Beauty: Aesthetic Judgment at the Intersection of Art and Science,Emily L. Spratt; Ahmed M. Elgammal,,,visart2014.txt
+2,2014,paper,In Search of Art,Elliot J. Crowley; Andrew Zisserman,,,visart2014.txt
+2,2014,paper,Classification of Artistic Styles Using Binarized Features Derived from a Deep Neural Network,Yaniv Bar; Noga Levy; Lior Wolf,,,visart2014.txt
+2,2014,paper,Re-presentations of Art Collections,Joon Son Chung; Relja Arandjelovic; Giles Bergel; Alexandra Franklin; Andrew Zisserman,,,visart2014.txt
+2,2014,paper,Detecting People in Cubist Art,Shiry Ginosar; Daniel Haas; Timothy Brown; Jitendra Malik,,,visart2014.txt
+2,2014,paper,Artistic Image Analysis Using the Composition of Human Figures,Qian Chen; Gustavo Carneiro,,,visart2014.txt
+2,2014,paper,Graph-Based Shape Similarity of Petroglyphs,Markus Seidl; Ewald Wieser; Matthias Zeppelzauer; Axel Pinz; Christian Breiteneder,,,visart2014.txt
+2,2014,paper,Improving Ancient Roman Coin Recognition with Alignment and Spatial Encoding,Jongpil Kim; Vladimir Pavlovic,,,visart2014.txt
+2,2014,session,Organizers,,,,visart2014.txt
+2,2014,talk,Organizing committee,Gustavo Carneiro (organizer); Alessio Del Bue (organizer); Joao Paulo Costeira (organizer),Organizers,,visart2014.txt
+3,2016,paper,The Art of Detection,Elliot J. Crowley; Andrew Zisserman,,,visart2016.txt
+3,2016,paper,A Streamlined Photometric Stereo Framework for Cultural Heritage,Chia-Kai Yeh; Nathan Matsuda; Xiang Huang; Fengqiang Li; Marc Walton; Oliver Cossairt,,,visart2016.txt
+3,2016,paper,Visual Link Retrieval in a Database of Paintings,Benoit Seguin; Carlotta Striolo; Isabella diLenardo; Frédéric Kaplan,,,visart2016.txt
+3,2016,paper,Hot Tiles: A Heat Diffusion Based Descriptor for Automatic Tile Panel Assembly,Susana Brandão; Manuel Marques,,,visart2016.txt
+3,2016,paper,Novel Methods for Analysis and Visualization of Saccade Trajectories,Thomas C. Kübler; Wolfgang Fuhl; Raphael Rosenberg; Wolfgang Rosenstiel; Enkelejda Kasneci,,,visart2016.txt
+3,2016,paper,Adversarial Training for Sketch Retrieval,Antonia Creswell; Anil Anthony Bharath,,,visart2016.txt
+3,2016,paper,Convolutional Sketch Inversion,Yagmur Güçlütürk; Umut Güçlü; Rob van Lier; Marcel A. J. van Gerven,,,visart2016.txt
+3,2016,paper,Detecting People in Artwork with CNNs,Nicholas Westlake; Hongping Cai; Peter Hall,,,visart2016.txt
+3,2016,paper,Transferring Neural Representations for Low-Dimensional Indexing of Maya Hieroglyphic Art,Edgar Roman-Rangel; Gulcan Can; Stéphane Marchand-Maillet; Rui Hu; Carlos Pallan Gayol; Guido Krempel; Jakub Spotak; Jean-Marc Odobez; Daniel Gatica-Perez,,,visart2016.txt
+3,2016,paper,Dynamic Narratives for Heritage Tour,Anurag Ghosh; Yash Patel; Mohak Sukhwani; C. V. Jawahar,,,visart2016.txt
+3,2016,paper,Convolutional Neural Networks as a Computational Model for the Underlying Processes of Aesthetics Perception,Joachim Denzler; Erik Rodner; Marcel Simon,,,visart2016.txt
+3,2016,paper,Pose and Pathosformel in Aby Warburg's Bilderatlas,Leonardo L. Impett; Sabine Süsstrunk,,,visart2016.txt
+3,2016,paper,A New Database and Protocol for Image Reuse Detection,Furkan Isikdogan; Ilhan Adiyaman; Alkim Almila Akdag Salah; Albert Ali Salah,,,visart2016.txt
+3,2016,session,Organizers,,,,visart2016.txt
+3,2016,talk,Organizing committee,Joao Paulo Costeira (organizer); Gustavo Carneiro (organizer); Alessio Del Bue (organizer); Ahmed M. Elgammal (organizer); Peter Hall (organizer); Ann-Sophie Lehmann (organizer); Hans Brandhorst (organizer); Emily L. Spratt (organizer),Organizers,,visart2016.txt
+4,2018,paper,What Was Monet Seeing While Painting? Translating Artworks to Photo-Realistic Images,Matteo Tomei; Lorenzo Baraldi; Marcella Cornia; Rita Cucchiara,,,visart2018.txt
+4,2018,paper,Saliency-Driven Variational Retargeting for Historical Maps,Filippo Bergamasco; Arianna Traviglia; Andrea Torsello,,,visart2018.txt
+4,2018,paper,Deep Transfer Learning for Art Classification Problems,Matthia Sabatelli; Mike Kestemont; Walter Daelemans; Pierre Geurts,,,visart2018.txt
+4,2018,paper,Reflecting on How Artworks Are Processed and Analyzed by Computer Vision,Sabine Lang; Björn Ommer,,,visart2018.txt
+4,2018,paper,Seeing the World Through Machinic Eyes: Reflections on Computer Vision in the Arts,Marijke Goeting,,,visart2018.txt
+4,2018,paper,A Digital Tool to Understand the Pictorial Procedures of 17th Century Realism,Francesca Di Cicco; Lisa Wiersma; Maarten W. A. Wijntjes; Joris Dik; Jeroen Stumpel; Sylvia C. Pont,,,visart2018.txt
+4,2018,paper,How to Read Paintings: Semantic Art Understanding with Multi-modal Retrieval,Noa Garcia; George Vogiatzis,,,visart2018.txt
+4,2018,paper,Weakly Supervised Object Detection in Artworks,Nicolas Gonthier; Yann Gousseau; Saïd Ladjal; Olivier Bonfait,,,visart2018.txt
+4,2018,paper,Images of Image Machines. Visual Interpretability in Computer Vision for Art,Fabian Offert,,,visart2018.txt
+4,2018,session,Organizers,,,,visart2018.txt
+4,2018,talk,Organizing committee,Stuart James (organizer); Leonardo L. Impett (organizer); Peter Hall (organizer); Joao Paulo Costeira (organizer); Peter Bell (organizer); Alessio Del Bue (organizer),Organizers,,visart2018.txt
+5,2020,paper,"Detecting Faces, Visual Medium Types, and Gender in Historical Advertisements, 1950-1995",Melvin Wevers; Thomas Smits,,,visart2020.txt
+5,2020,paper,A Dataset and Baselines for Visual Question Answering on Art,Noa Garcia; Chentao Ye; Zihua Liu; Qingtao Hu; Mayu Otani; Chenhui Chu; Yuta Nakashima; Teruko Mitamura,,,visart2020.txt
+5,2020,paper,Understanding Compositional Structures in Art Historical Images Using Pose and Gaze Priors - Towards Scene Understanding in Digital Art History,Prathmesh Madhu; Tilman Marquart; Ronak Kosti; Peter Bell; Andreas K. Maier; Vincent Christlein,,,visart2020.txt
+5,2020,paper,Demographic Influences on Contemporary Art with Unsupervised Style Embeddings,Nikolai Huckle; Noa Garcia; Yuta Nakashima,,,visart2020.txt
+5,2020,paper,Geolocating Time: Digitisation and Reverse Engineering of a Roman Sundial,Mara Pistellato; Arianna Traviglia; Filippo Bergamasco,,,visart2020.txt
+5,2020,paper,Object Retrieval and Localization in Large Art Collections Using Deep Multi-style Feature Fusion and Iterative Voting,Nikolai Ufer; Sabine Lang; Björn Ommer,,,visart2020.txt
+5,2020,session,Organizers,,,,visart2020.txt
+5,2020,talk,Organizing committee,Alessio Del Bue (organizer); Sebastiano Vascon (organizer); Peter Bell (organizer); Leonardo L. Impett (organizer); Stuart James (organizer),Organizers,,visart2020.txt
+6,2022,paper,HyperNST: Hyper-Networks for Neural Style Transfer,Dan Ruta; Andrew Gilbert; Saeid Motiian; Baldo Faieta; Zhe Lin; John P. Collomosse,,,visart2022.txt
+6,2022,paper,DEArt: Dataset of European Art,Artem Reshetnikov; Maria-Cristina V. Marinescu; Joaquim Moré López,,,visart2022.txt
+6,2022,paper,How Well Do Vision Transformers (VTs) Transfer to the Non-natural Image Domain? An Empirical Study Involving Art Classification,Vincent Tonkes; Matthia Sabatelli,,,visart2022.txt
+6,2022,paper,On-the-Go Reflectance Transformation Imaging with Ordinary Smartphones,Mara Pistellato; Filippo Bergamasco,,,visart2022.txt
+6,2022,paper,Is GPT-3 All You Need for Visual Question Answering in Cultural Heritage?,Pietro Bongini; Federico Becattini; Alberto Del Bimbo,,,visart2022.txt
+6,2022,paper,Automatic Analysis of Human Body Representations in Western Art,Shu Zhao; Alkim Almila Akdag Salah; Albert Ali Salah,,,visart2022.txt
+6,2022,paper,ArtFacePoints: High-Resolution Facial Landmark Detection in Paintings and Prints,Aline Sindel; Andreas K. Maier; Vincent Christlein,,,visart2022.txt
+6,2022,session,Organizers,,,,visart2022.txt
+6,2022,talk,Organizing committee,Alessio Del Bue (organizer); Peter Bell (organizer); Leonardo L. Impett (organizer); Noa Garcia (organizer); Stuart James (organizer),Organizers,,visart2022.txt
+7,2024,paper,Self-supervised Disentangled Representation Learning of Artistic Style Through Neural Style Transfer,Dan Ruta; Gemma Canet Tarrés; Alexander Black; Andrew Gilbert; John P. Collomosse,,,visart2024.txt
+7,2024,paper,Similar Paintings Retrieval from Individual and Multiple Poses,Adrien Deliège; Maria Giulia Dondero,,,visart2024.txt
+7,2024,paper,NeAT: Neural Artistic Tracing for High Resolution Style Transfer,Dan Ruta; Andrew Gilbert; John P. Collomosse; Eli Shechtman; Nicholas I. Kolkin,,,visart2024.txt
+7,2024,paper,DIFF-NST: Diffusion Interleaving For deFormable Neural Style Transfer,Dan Ruta; Gemma Canet Tarrés; Andrew Gilbert; Eli Shechtman; Nicholas I. Kolkin; John P. Collomosse,,,visart2024.txt
+7,2024,paper,Analysis of Hybrid Compositions in Animation Film with Weakly Supervised Learning,Mónica Apellaniz Portos; Roberto Labadie Tamayo; Claudius Stemmler; Erwin Feyersinger; Andreas Babic; Franziska Bruckner; Vrääth Öhner; Matthias Zeppelzauer,,,visart2024.txt
+7,2024,paper,BackFlip: The Impact of Local and Global Data Augmentations on Artistic Image Aesthetic Assessment,Ombretta Strafforello; Gonzalo Muradas Odriozola; Fatemeh Behrad; Li-Wei Chen; Anne-Sofie Maerten; Derya Soydaner; Johan Wagemans,,,visart2024.txt
+7,2024,paper,Cultural Heritage 3D Reconstruction with Diffusion Networks,Pablo Jaramillo; Ivan Sipiran,,,visart2024.txt
+7,2024,paper,Context-Infused Visual Grounding for Art,Selina J. Khan; Nanne van Noord,,,visart2024.txt
+7,2024,paper,ColorwAI: Generative Colorways of Textiles Through GAN and Diffusion Disentanglement,Ludovica Schaerf; Andrea Alfarano; Eric O. Postma,,,visart2024.txt
+7,2024,paper,Novel Artistic Scene-Centric Datasets for Effective Transfer Learning in Fragrant Spaces,Shumei Liu; Haiting Huang; Mathias Zinnen; Andreas K. Maier; Vincent Christlein,,,visart2024.txt
+7,2024,session,Organizers,,,,visart2024.txt
+7,2024,talk,Organizing committee,Amanda Wasielewski (organizer); Nanne van Noord (organizer); Noa Garcia (organizer); Peter Bell (organizer); Stuart James (organizer),Organizers,,visart2024.txt
+8,2026,session,Organizers,,,,visart2026.txt
+8,2026,talk,Organizing committee,Stuart James (organizer),Organizers,,visart2026.txt

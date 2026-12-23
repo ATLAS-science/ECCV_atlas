@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Attribute Learning in Large-Scale Datasets,Olga Russakovsky; Li Fei-Fei,,,partsattr2010.txt
+1,2010,paper,Combining Language Sources and Robust Semantic Relatedness for Attribute-Based Knowledge Transfer,Marcus Rohrbach; Michael Stark; György Szarvas; Bernt Schiele,,,partsattr2010.txt
+1,2010,paper,Sparse Representations and Distance Learning for Attribute Based Category Recognition,Grigorios Tsagkatakis; Andreas E. Savakis,,,partsattr2010.txt
+1,2010,paper,Semi-supervised Learning of Facial Attributes in Video,Neva Cherniavsky; Ivan Laptev; Josef Sivic; Andrew Zisserman,,,partsattr2010.txt
+1,2010,paper,Objects as Attributes for Scene Classification,Li-Jia Li; Hao Su; Yongwhan Lim; Li Fei-Fei,,,partsattr2010.txt
+1,2010,paper,A Generic Model to Compose Vision Modules for Holistic Scene Understanding,Congcong Li; Adarsh Kowdle; Ashutosh Saxena; Tsuhan Chen,,,partsattr2010.txt
+1,2010,session,Organizers,,,,partsattr2010.txt
+1,2010,talk,Organizing committee,Rogerio Schmidt Feris (organizer); Tiberio Caetano (organizer); Christoph H. Lampert (organizer); David Forsyth (organizer),Organizers,,partsattr2010.txt
+2,2012,paper,Discovering a Lexicon of Parts and Attributes,Subhransu Maji,,,partsattr2012.txt
+2,2012,paper,"How Important Are ""Deformable Parts"" in the Deformable Parts Model?",Santosh Kumar Divvala; Alexei A. Efros; Martial Hebert,,,partsattr2012.txt
+2,2012,paper,Bounding Part Scores for Rapid Detection with Deformable Part Models,Iasonas Kokkinos,,,partsattr2012.txt
+2,2012,paper,Learning Compact Visual Attributes for Large-Scale Image Classification,Yu Su; Frédéric Jurie,,,partsattr2012.txt
+2,2012,paper,Unsupervised Learning of Discriminative Relative Visual Attributes,Shugao Ma; Stan Sclaroff; Nazli Ikizler-Cinbis,,,partsattr2012.txt
+2,2012,session,Organizers,,,,partsattr2012.txt
+2,2012,talk,Organizing committee,Christoph H. Lampert (organizer); Rogerio Schmidt Feris (organizer),Organizers,,partsattr2012.txt

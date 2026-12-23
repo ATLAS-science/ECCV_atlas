@@ -1,0 +1,14 @@
+# VISART 2022, held with ECCV 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+HyperNST: Hyper-Networks for Neural Style Transfer | Dan Ruta {Dan Ruta Dblpccdxggag}; Andrew Gilbert {Andrew Gilbert Dblpgdxdcfh}; Saeid Motiian {Saeid Motiian Dblpbdfxgfed}; Baldo Faieta {Baldo Faieta Dblpfixbfdd}; Zhe Lin {Zhe Lin Dblpecxbgiayb}; John P. Collomosse {John P. Collomosse Dblphcxefae}
+DEArt: Dataset of European Art | Artem Reshetnikov {Artem Reshetnikov Dblpcifxhagf}; Maria-Cristina V. Marinescu {Maria-Cristina V. Marinescu Dblpgjxddi}; Joaquim Moré López {Joaquim Moré López Dblpchixacaa}
+How Well Do Vision Transformers (VTs) Transfer to the Non-natural Image Domain? An Empirical Study Involving Art Classification | Vincent Tonkes {Vincent Tonkes Dblpdcgxfdcj}; Matthia Sabatelli {Matthia Sabatelli Dblpbgaxgede}
+On-the-Go Reflectance Transformation Imaging with Ordinary Smartphones | Mara Pistellato {Mara Pistellato Dblpbghxahgf}; Filippo Bergamasco {Filippo Bergamasco Dblphexjfff}
+Is GPT-3 All You Need for Visual Question Answering in Cultural Heritage? | Pietro Bongini {Pietro Bongini Dblpceixdjbb}; Federico Becattini {Federico Becattini Dblpbidxaajj}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}
+Automatic Analysis of Human Body Representations in Western Art | Shu Zhao {Shu Zhao Dblpebxdihfyb}; Almila Akdag Salah {Alkim Almila Akdag Salah Dblpjfxhgga}; Albert Ali Salah {Albert Ali Salah Dblphfxeiei}
+ArtFacePoints: High-Resolution Facial Landmark Detection in Paintings and Prints | Aline Sindel {Aline Sindel Dblpbhdxccgj}; Andreas Maier {Andreas K. Maier Dblpbdbxhbdd}; Vincent Christlein {Vincent Christlein Dblpdixijgf}
+@session Organizers |
+@talk Organizing committee | Alessio Del Bue {Alessio Del Bue Dblphdxgbbh} [organizer]; Peter Bell {Peter Bell Dblpcfbxedgj} [organizer]; Leonardo L. Impett {Leonardo Impett Dblpbebxgaeh} [organizer]; Noa Garcia {Noa Garcia Dblpcagxggha} [organizer]; Stuart James {Stuart James Dblpbjxbaghd} [organizer]

@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Multi-scale Recursive and Perception-Distortion Controllable Image Super-Resolution,Pablo Navarrete Michelini; Dan Zhu; Hanwen Liu,,,pirm2018.txt
+1,2018,paper,Bi-GANs-ST for Perceptual Image Super-Resolution,Xiaotong Luo; Rong Chen; Yuan Xie; Yanyun Qu; Cuihua Li,,,pirm2018.txt
+1,2018,paper,Multi-modal Spectral Image Super-Resolution,Fayez Lahoud; Ruofan Zhou; Sabine Süsstrunk,,,pirm2018.txt
+1,2018,paper,Generative Adversarial Network-Based Image Super-Resolution Using Perceptual Content Losses,Manri Cheon; Jun-Hyuk Kim; Jun-Ho Choi; Jong-Seok Lee,,,pirm2018.txt
+1,2018,paper,ESRGAN: Enhanced Super-Resolution Generative Adversarial Networks,Xintao Wang; Ke Yu; Shixiang Wu; Jinjin Gu; Yihao Liu; Chao Dong; Yu Qiao; Chen Change Loy,,,pirm2018.txt
+1,2018,paper,The Unreasonable Effectiveness of Texture Transfer for Single Image Super-Resolution,Muhammad Waleed Gondal; Bernhard Schölkopf; Michael Hirsch,,,pirm2018.txt
+1,2018,paper,Perception-Enhanced Image Super-Resolution via Relativistic Generative Adversarial Networks,Thang Vu; Tung Minh Luu; Chang D. Yoo,,,pirm2018.txt
+1,2018,paper,Analyzing Perception-Distortion Tradeoff Using Enhanced Perceptual Super-Resolution Network,Subeesh Vasu; Thekke Madam Nimisha; A. N. Rajagopalan,,,pirm2018.txt
+1,2018,paper,Scale-Recurrent Multi-residual Dense Network for Image Super-Resolution,Kuldeep Purohit; Srimanta Mandal; A. N. Rajagopalan,,,pirm2018.txt
+1,2018,paper,Deep Networks for Image-to-Image Translation with Mux and Demux Layers,Hanwen Liu; Pablo Navarrete Michelini; Dan Zhu,,,pirm2018.txt
+1,2018,paper,CARN: Convolutional Anchored Regression Network for Fast and Accurate Single Image Super-Resolution,Yawei Li; Eirikur Agustsson; Shuhang Gu; Radu Timofte; Luc Van Gool,,,pirm2018.txt
+1,2018,paper,Multiple Connected Residual Network for Image Enhancement on Smartphones,Jie Liu; Cheolkon Jung,,,pirm2018.txt
+1,2018,paper,Perception-Preserving Convolutional Networks for Image Enhancement on Smartphones,Zheng Hui; Xiumei Wang; Lirui Deng; Xinbo Gao,,,pirm2018.txt
+1,2018,paper,Deep Residual Attention Network for Spectral Image Super-Resolution,Zhan Shi; Chang Chen; Zhiwei Xiong; Dong Liu; Zheng-Jun Zha; Feng Wu,,,pirm2018.txt
+1,2018,paper,Range Scaling Global U-Net for Perceptual Image Enhancement on Mobile Devices,Jie Huang; Pengfei Zhu; Mingrui Geng; Jiewen Ran; Xingguang Zhou; Chen Xing; Pengfei Wan; Xiangyang Ji,,,pirm2018.txt
+1,2018,paper,Fast and Efficient Image Quality Enhancement via Desubpixel Convolutional Neural Networks,Thang Vu; Cao Van Nguyen; Trung X. Pham; Tung Minh Luu; Chang D. Yoo,,,pirm2018.txt
+1,2018,paper,Fast Perceptual Image Enhancement,Etienne de Stoutz; Andrey Ignatov; Nikolay Kobyshev; Radu Timofte; Luc Van Gool,,,pirm2018.txt
+1,2018,paper,PIRM2018 Challenge on Spectral Image Super-Resolution: Dataset and Study,Mehrdad Shoeiby; Antonio Robles-Kelly; Ran Wei; Radu Timofte,,,pirm2018.txt
+1,2018,paper,AI Benchmark: Running Deep Neural Networks on Android Smartphones,Andrey Ignatov; Radu Timofte; William Chou; Ke Wang; Max Wu; Tim Hartley; Luc Van Gool,,,pirm2018.txt
+1,2018,paper,PIRM Challenge on Perceptual Image Enhancement on Smartphones: Report,Andrey Ignatov; Radu Timofte; Thang Van Vu; Tung Minh Luu; Trung X. Pham; Cao Van Nguyen; Yongwoo Kim; Jae-Seok Choi; Munchurl Kim; Jie Huang; Jiewen Ran; Chen Xing; Xingguang Zhou; Pengfei Zhu; Mingrui Geng; Yawei Li; Eirikur Agustsson; Shuhang Gu; Luc Van Gool; Etienne de Stoutz; Nikolay Kobyshev; Kehui Nie; Yan Zhao; Gen Li; Tong Tong; Qinquan Gao; Hanwen Liu; Pablo Navarrete Michelini; Dan Zhu; Hu Fengshuo; Zheng Hui; Xiumei Wang; Lirui Deng; Rang Meng; Jinghui Qin; Yukai Shi; Wushao Wen; Liang Lin; Ruicheng Feng; Shixiang Wu; Chao Dong; Yu Qiao; Subeesh Vasu; Thekke Madam Nimisha; Praveen Kandula; A. N. Rajagopalan; Jie Liu; Cheolkon Jung,,,pirm2018.txt
+1,2018,paper,The 2018 PIRM Challenge on Perceptual Image Super-Resolution,Yochai Blau; Roey Mechrez; Radu Timofte; Tomer Michaeli; Lihi Zelnik-Manor,,,pirm2018.txt
+1,2018,paper,PIRM2018 Challenge on Spectral Image Super-Resolution: Methods and Results,Mehrdad Shoeiby; Antonio Robles-Kelly; Radu Timofte; Ruofan Zhou; Fayez Lahoud; Sabine Süsstrunk; Zhiwei Xiong; Zhan Shi; Chang Chen; Dong Liu; Zheng-Jun Zha; Feng Wu; Kaixuan Wei; Tao Zhang; Lizhi Wang; Ying Fu; Koushik Nagasubramanian; Asheesh K. Singh; Arti Singh; Soumik Sarkar; Baskar Ganapathysubramanian,,,pirm2018.txt
+1,2018,session,Organizers,,,,pirm2018.txt
+1,2018,talk,Organizing committee,Yochai Blau (organizer); Roey Mechrez (organizer); Radu Timofte (organizer); Tomer Michaeli (organizer); Lihi Zelnik-Manor (organizer),Organizers,,pirm2018.txt

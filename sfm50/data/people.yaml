@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-simoni-dblpbjhxeegd, dblp: "197/4463"}
+  - {id: name:andrea-fusiello-dblpfxandreafusiello, dblp: "f/AndreaFusiello"}
+  - {id: name:brojeshwar-bhowmick-dblpiixhfcj, dblp: "88/7529"}
+  - {id: name:charalambos-tzamos-dblpcjjxghih, dblp: "299/6787"}
+  - {id: name:davide-di-nucci-dblpdfdxahae, dblp: "353/0704"}
+  - {id: name:fabio-remondino-dblpdcxgdae, dblp: "32/6304"}
+  - {id: name:federica-arrigoni-dblpbfjxbjbb, dblp: "159/1911"}
+  - {id: name:francesco-nex-dblpbcaxcegb, dblp: "120/2461"}
+  - {id: name:giulio-perda-dblpdicxfchf, dblp: "382/5275"}
+  - {id: name:javier-civera-dblpfdxicg, dblp: "53/826"}
+  - {id: name:luca-ciuffreda-dblpdfdxadeh, dblp: "353/0347"}
+  - {id: name:luca-morelli-dblpbhbxieebyb, dblp: "171/8441-1"}
+  - {id: name:matteo-tomei-dblpcdaxibei, dblp: "230/8148"}
+  - {id: name:rita-cucchiara-dblpcxritacucchiara, dblp: "c/RitaCucchiara"}
+  - {id: name:roberto-vezzani-dblpvxrobertovezzani, dblp: "v/RobertoVezzani"}
+  - {id: name:rongjun-qin-dblpbjgxighi, dblp: "196/8678"}
+  - {id: name:ruddra-dev-roychoudhury-dblpchbxagjf, dblp: "271/0695"}
+  - {id: name:rui-xia-dblpfaxdcgc, dblp: "50/3262"}
+  - {id: name:sayan-paul-dblpbddxdcig, dblp: "133/3286"}
+  - {id: name:seong-hun-lee-dblpcbfxgcbb, dblp: "215/6211"}
+  - {id: name:torsten-sattler-dblpfbxjafe, dblp: "51/9054"}
+  - {id: name:viktor-kocur-dblpbifxffcb, dblp: "185/5521"}
+  - {id: name:wentian-gan-dblpdicxehhd, dblp: "382/4773"}
+  - {id: name:xin-wang-dblpbaxfgdayjg, dblp: "10/5630-96"}
+  - {id: name:yaqing-ding-dblpcebxffbjyb, dblp: "241/5519-1"}
+  - {id: name:yifei-yu-dblpbdcxhjfa, dblp: "132/7950"}
+  - {id: name:zongqian-zhan-dblpaexjbd, dblp: "04/913"}
+  - {id: name:zuzana-kukelova-dblpbhxefid, dblp: "17/4583"}

@@ -1,0 +1,13 @@
+# Parts and Attributes 2010, held with ECCV 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35749-7 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-35749-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Attribute Learning in Large-Scale Datasets | Olga Russakovsky {Olga Russakovsky Dblpfcxgiid}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+Combining Language Sources and Robust Semantic Relatedness for Attribute-Based Knowledge Transfer | Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}; Michael Stark {Michael Stark Dblpigxeajgyd}; György Szarvas {György Szarvas Dblpdjxgicc}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+Sparse Representations and Distance Learning for Attribute Based Category Recognition | Grigorios Tsagkatakis {Grigorios Tsagkatakis Dblpiaxfhbi}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}
+Semi-supervised Learning of Facial Attributes in Video | Neva Cherniavsky {Neva Cherniavsky Dblphjxcjgj}; Ivan Laptev {Ivan Laptev Dblpebxbife}; Josef Sivic {Josef Sivic Dblphbxfaag}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Objects as Attributes for Scene Classification | Li-Jia Li {Li-Jia Li Dblpdbxcbih}; Hao Su {Hao Su Dblpajxejefyb}; Yongwhan Lim {Yongwhan Lim Dblpahxigfd}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+A Generic Model to Compose Vision Modules for Holistic Scene Understanding | Congcong Li {Congcong Li Dblpicxigf}; Adarsh Kowdle {Adarsh Kowdle Dblpcfxibah}; Ashutosh Saxena {Ashutosh Saxena Dblpicxgbij}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+@session Organizers |
+@talk Organizing committee | Rogerio Schmidt Feris {Rogerio S. Feris Dblpfxrogerioschmidtferis} [organizer]; Tiberio Caetano {Tiberio Caetano Dblpfixgigh} [organizer]; Christoph Lampert {Christoph H. Lampert Dblpghxcbdg} [organizer]; David Forsyth {David Forsyth Dblpfxdavidaforsyth} [organizer]

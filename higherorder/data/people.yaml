@@ -1,0 +1,36 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anton-osokin-dblpaixidee, dblp: "08/8344"}
+  - {id: name:bangalore-ravi-kiran-dblpgbxbbcgf, dblp: "61/11265"}
+  - {id: name:byung-soo-kim-dblpeexcajc, dblp: "44/2092"}
+  - {id: name:carl-olsson-dblpghxfeij, dblp: "67/5489"}
+  - {id: name:dhruv-batra-dblpghxgfig, dblp: "67/6586"}
+  - {id: name:dmitry-p-vetrov-dblpijxddei, dblp: "89/3348"}
+  - {id: name:fredrik-kahl-dblpabxhabd, dblp: "01/7013"}
+  - {id: name:haixia-zheng-dblpbbjxbfif, dblp: "119/1585"}
+  - {id: name:horace-h-s-ip-dblpbdxehbj, dblp: "13/4719"}
+  - {id: name:jean-cousty-dblpjhxgiha, dblp: "97/6870"}
+  - {id: name:jean-serra-dblpagxjhe, dblp: "06/974"}
+  - {id: name:johan-fredriksson-dblpfbxcefa, dblp: "51/2450"}
+  - {id: name:karteek-alahari-dblpaxkarteekalahari, dblp: "a/KarteekAlahari"}
+  - {id: name:liang-tao-dblpbdxeajd, dblp: "13/4093"}
+  - {id: name:min-sun-dblpgcxchfayb, dblp: "62/2750-1"}
+  - {id: name:nikos-paragios-dblppxnikosparagios, dblp: "p/NikosParagios"}
+  - {id: name:petter-strandmark-dblphexhbgh, dblp: "74/7167"}
+  - {id: name:pushmeet-kohli-dblpjexcei, dblp: "94/248"}
+  - {id: name:rene-ranftl-dblpbbjxbgaa, dblp: "119/1600"}
+  - {id: name:rich-zemel-dblpbgxgdgg, dblp: "16/6366"}
+  - {id: name:silvio-savarese-dblpfaxdfhi, dblp: "50/3578"}
+  - {id: name:srikumar-ramalingam-dblpbhxecbg, dblp: "17/4216"}
+  - {id: name:stefan-heber-dblpbbjxbfih, dblp: "119/1587"}
+  - {id: name:thomas-pock-dblpeixgeah, dblp: "48/6407"}

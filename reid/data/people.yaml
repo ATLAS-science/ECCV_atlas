@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessio-del-bue-dblphdxgbbh, dblp: "73/6117"}
+  - {id: name:andrew-d-bagdanov-dblpgexdjdf, dblp: "64/3935"}
+  - {id: name:bingpeng-ma-dblpgcxbicc, dblp: "62/1822"}
+  - {id: name:chen-change-loy-dblpabxfiff, dblp: "01/5855"}
+  - {id: name:chunxiao-liu-dblphaxhhc, dblp: "70/772"}
+  - {id: name:damien-simonnet-dblpdcxbaiid, dblp: "32/10883"}
+  - {id: name:esin-turkbeyler-dblpedxbaiid, dblp: "43/10883"}
+  - {id: name:fabio-roli-dblpcixijg, dblp: "28/896"}
+  - {id: name:frederic-jurie-dblpdexeich, dblp: "34/4827"}
+  - {id: name:giorgio-fumera-dblpcjxehhj, dblp: "29/4779"}
+  - {id: name:igor-barros-barbosa-dblpbbjxbfdg, dblp: "119/1536"}
+  - {id: name:ilya-gurvich-dblphfxbabag, dblp: "75/10106"}
+  - {id: name:james-orwell-dblpgbxcfji, dblp: "61/2598"}
+  - {id: name:loris-bazzani-dblphgxheae, dblp: "76/7404"}
+  - {id: name:marco-cristani-dblpfixcibb, dblp: "58/2811"}
+  - {id: name:michael-lindenbaum-dblpdfxgbic, dblp: "35/6182"}
+  - {id: name:michal-lewandowski-dblpaexggai, dblp: "04/6608"}
+  - {id: name:riccardo-satta-dblpdixjghc, dblp: "38/9672"}
+  - {id: name:ryan-layne-dblpbbjxbeje, dblp: "119/1494"}
+  - {id: name:sergio-a-velastin-dblpiexfhgd, dblp: "84/5763"}
+  - {id: name:shaogang-gong-dblpbhxedij, dblp: "17/4389"}
+  - {id: name:shaul-markovitch-dblpmxshaulmarkovitch, dblp: "m/ShaulMarkovitch"}
+  - {id: name:svebor-karaman-dblphjxidbh, dblp: "79/8317"}
+  - {id: name:tamar-avraham-dblpjexccca, dblp: "94/2220"}
+  - {id: name:timothy-m-hospedales-dblpdcxdfef, dblp: "32/3545"}
+  - {id: name:vittorio-murino-dblpgcxghja, dblp: "62/6790"}
+  - {id: name:xinggang-lin-dblpcgxcbei, dblp: "26/2148"}
+  - {id: name:yan-shuicheng-dblpyxshuichengyan, dblp: "y/ShuichengYan"}
+  - {id: name:yu-su-dblpdixbahayd, dblp: "38/1070-3"}

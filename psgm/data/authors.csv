@@ -1,0 +1,18 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:anna-khoreva-dblpbfcxfaaf,Anna Khoreva,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:bernt-schiele-dblpsxberntschiele,Bernt Schiele,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:dan-zhang-dblpcbxiacyd,Dan Zhang,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:edgar-schonfeld-dblpcdcxcbed,Edgar Schönfeld,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:jianbo-shi-dblphbxdihj,Jianbo Shi,,1,0,0,0,0,0,0,2020,2020,2020,3,1,high,one spelling of the name
+name:jurgen-gall-dblpbdxgjca,Jürgen Gall,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:lingzhi-zhang-dblphaxbebd,Lingzhi Zhang,,1,0,0,0,0,0,0,2020,2020,2020,3,1,high,one spelling of the name
+name:oleh-rybkin-dblpcbhxcjeg,Oleh Rybkin,,1,0,0,0,0,0,0,2020,2020,2020,3,1,high,one spelling of the name
+name:saket-anand-dblpbbxeheh,Saket Anand,,1,0,0,0,0,0,0,2020,2020,2020,3,2,high,one spelling of the name
+name:sarthak-bhagat-dblpcdgxfbjg,Sarthak Bhagat,,1,0,0,0,0,0,0,2020,2020,2020,3,2,high,one spelling of the name
+name:shagun-uppal-dblpcdgxfbec,Shagun Uppal,,1,0,0,0,0,0,0,2020,2020,2020,3,2,high,one spelling of the name
+name:vadim-sushko-dblpcibxggdh,Vadim Sushko,,1,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:vishaal-udandarao-dblpcehxegjd,Vishaal Udandarao,,1,0,0,0,0,0,0,2020,2020,2020,3,2,high,one spelling of the name
+name:weiyu-du-dblpcicxcaba,Weiyu Du,,1,0,0,0,0,0,0,2020,2020,2020,3,1,high,one spelling of the name
+name:adam-w-harley-dblpbfjxcahh,Adam W. Harley,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:katerina-fragkiadaki-dblpcbxihia,Katerina Fragkiadaki,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:shubham-tulsiani-dblpbdfxggcd,Shubham Tulsiani,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

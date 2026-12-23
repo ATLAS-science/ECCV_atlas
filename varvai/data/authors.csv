@@ -1,0 +1,33 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:antonio-m-lopez-dblpbbxgaah,Antonio M. López,,1,0,0,0,0,1,0,2016,2016,2016,6,0,high,one spelling of the name
+name:adrian-hilton-dblpgdxde,Adrian Hilton,,1,0,0,0,0,0,0,2016,2016,2016,3,3,high,one spelling of the name
+name:alan-l-yuille-dblpyxalanlyuille,Alan L. Yuille,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:ales-leonardis-dblplxalesleonardis,Ales Leonardis,,1,0,0,0,0,0,0,2016,2016,2016,6,0,high,one spelling of the name
+name:andrew-gilbert-dblpgdxdcfh,Andrew Gilbert,,1,0,0,0,0,0,0,2016,2016,2016,3,3,high,one spelling of the name
+name:aura-hernandez-sabate-dblpaaxddaa,Aura Hernández-Sabaté,,1,0,0,0,0,0,0,2016,2016,2016,6,0,high,one spelling of the name
+name:bogdan-georgescu-dblpjbxbiia,Bogdan Georgescu,,1,0,0,0,0,0,0,2016,2016,2016,5,1,high,one spelling of the name
+name:christoffer-r-heckman-dblpbhaxifgi,Christoffer R. Heckman,,1,0,0,0,0,0,0,2016,2016,2016,3,2,high,one spelling of the name
+name:david-c-hogg-dblphxdhogg,David C. Hogg,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:derek-r-magee-dblpibxefha,Derek R. Magee,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:elena-sizikova-dblpbcdxgbad,Elena Sizikova,,1,0,0,0,0,0,0,2016,2016,2016,5,1,high,one spelling of the name
+name:gabe-sibley-dblpbbxgahj,Gabe Sibley,,1,0,0,0,0,0,0,2016,2016,2016,3,2,high,one spelling of the name
+name:james-charles-dblpjbxhhaf,James Charles,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:john-p-collomosse-dblphcxefae,John P. Collomosse,,1,0,0,0,0,0,0,2016,2016,2016,3,3,high,one spelling of the name
+name:kai-ma-dblpigxhbbd,Kai Ma,,1,0,0,0,0,0,0,2016,2016,2016,5,1,high,one spelling of the name
+name:katerine-diaz-chito-dblpigxfghb,Katerine Díaz-Chito,,1,0,0,0,0,0,0,2016,2016,2016,6,0,high,one spelling of the name
+name:klaus-d-mcdonald-maier-dblphixeedd,Klaus D. McDonald-Maier,,1,0,0,0,0,0,0,2016,2016,2016,6,0,high,one spelling of the name
+name:maciej-halber-dblpbidxgfgj,Maciej Halber,,1,0,0,0,0,0,0,2016,2016,2016,5,1,high,one spelling of the name
+name:matthew-trumble-dblpbcjxjiih,Matthew Trumble,,1,0,0,0,0,0,0,2016,2016,2016,3,3,high,one spelling of the name
+name:mike-kasper-dblpbgbxjdjg,Mike Kasper,,1,0,0,0,0,0,0,2016,2016,2016,3,2,high,one spelling of the name
+name:nima-keivan-dblpbehxeedc,Nima Keivan,,1,0,0,0,0,0,0,2016,2016,2016,3,2,high,one spelling of the name
+name:saad-minhas-dblpbjaxcbah,Saad Minhas,,1,0,0,0,0,0,0,2016,2016,2016,6,0,high,one spelling of the name
+name:shoaib-ehsan-dblpaexhiaf,Shoaib Ehsan,,1,0,0,0,0,0,0,2016,2016,2016,6,0,high,one spelling of the name
+name:terrence-chen-dblpfbxecec,Terrence Chen,,1,0,0,0,0,0,0,2016,2016,2016,5,1,high,one spelling of the name
+name:vivek-kumar-singh-dblpaaxgefbye,Vivek Kumar Singh,,1,0,0,0,0,0,0,2016,2016,2016,5,1,high,one spelling of the name
+name:weichao-qiu-dblpbcgxajbi,Weichao Qiu,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:adrien-gaidon-dblpagxhfei,Adrien Gaidon,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:david-vazquez-dblpjexigfd,David Vázquez,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:eleonora-vig-dblpcdxieig,Eleonora Vig,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:florent-perronnin-dblpfbxbfdh,Florent Perronnin,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:german-ros-dblphixjegeyb,German Ros,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:hao-su,Hao Su,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"

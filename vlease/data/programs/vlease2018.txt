@@ -1,0 +1,9 @@
+# VLEASE 2018, held with ECCV 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Modeling Camera Effects to Improve Visual Learning from Synthetic Data | Alexandra Carlson {Alexandra Carlson Dblpcbhxbjjf}; Katherine A. Skinner {Katherine A. Skinner Dblpbjaxiecj}; Ram Vasudevan {Ram Vasudevan Dblpccxbdhf}; Matthew Johnson-Roberson {Matthew Johnson-Roberson Dblpgdxgcb}
+Answering Visual What-If Questions: From Actions to Predicted Scene Descriptions | Misha Wagner {Misha Wagner Dblpccjxifij}; Hector Basevi {Hector Basevi Dblpbjaxcbbf}; Rakshith Shetty {Rakshith Shetty Dblpbdixbeah}; Wenbin Li {Wenbin Li Dblpchxbhdgyd}; Mateusz Malinowski {Mateusz Malinowski Dblpbaxdefb}; Mario Fritz {Mario Fritz Dblpahxfhab}; Ales Leonardis {Ales Leonardis Dblplxalesleonardis}
+@session Organizers |
+@talk Organizing committee | Peter Anderson [organizer]; Manolis Savva {Manolis Savva Dblpcbxjjce} [organizer]; Angel X. Chang {Angel X. Chang Dblpegxbaeij} [organizer]; Saurabh Gupta {Saurabh Gupta Dblpagxfiedyb} [organizer]; Amir R. Zamir {Amir R. Zamir Dblphgxigba} [organizer]; Stefan Lee {Stefan Lee Dblpbfixfiaj} [organizer]; Samyak Datta {Samyak Datta Dblpcacxffhd} [organizer]; Li Yi {Li Yi Dblpcgxecdjyb} [organizer]; Hao Su {Hao Su Dblpajxejefyb} [organizer]; Qixing Huang {Qixing Huang Dblpicxceb} [organizer]; Cewu Lu {Cewu Lu Dblpjgxbafhb} [organizer]; Leonidas Guibas {Leonidas Guibas Dblpgxleonidasjguibas} [organizer]

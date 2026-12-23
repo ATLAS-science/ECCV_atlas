@@ -1,0 +1,10 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:jinheon-baek-dblpcgcxgaad,Jinheon Baek,,1,0,0,0,0,0,0,2022,2022,2022,2,0,high,one spelling of the name
+name:jongha-kim-dblpdchxddbj,Jongha Kim,,1,0,0,0,0,0,0,2022,2022,2022,2,0,high,one spelling of the name
+name:sung-ju-hwang-dblpfcxigfd,Sung Ju Hwang,,1,0,0,0,0,0,0,2022,2022,2022,2,0,high,one spelling of the name
+name:hongjing-lu-dblpgjxeiic,Hongjing Lu,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:jiayuan-gu-dblpcbaxcecj,Jiayuan Gu,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:kaichun-mo-dblpbhcxbcid,Kaichun Mo,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:leonidas-guibas-dblpgxleonidasjguibas,Leonidas Guibas,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:shubham-tulsiani-dblpbdfxggcd,Shubham Tulsiani,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:yanchao-yang-dblpiexigdhyb,Yanchao Yang,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

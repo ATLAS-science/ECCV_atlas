@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Modeling and Detection of Wrinkles in Aging Human Faces Using Marked Point Processes,Nazre Batool; Rama Chellappa,,,whatsface2012.txt
+1,2012,paper,How Does Aging Affect Facial Components?,Charles Otto; Hu Han; Anil K. Jain,,,whatsface2012.txt
+1,2012,paper,Spatio-Temporal Multifeature for Facial Analysis,Zahid Riaz; Michael Beetz,,,whatsface2012.txt
+1,2012,paper,The Role of Facial Regions in Evaluating Social Dimensions,David Masip Rodo; Alexander Todorov; Jordi Vitrià Marca,,,whatsface2012.txt
+1,2012,paper,Illumination Normalization Using Self-lighting Ratios for 3D2D Face Recognition,Xi Zhao; Shishir K. Shah; Ioannis A. Kakadiaris,,,whatsface2012.txt
+1,2012,paper,Robust Learning from Normals for 3D Face Recognition,Ioannis Marras; Stefanos Zafeiriou; Georgios Tzimiropoulos,,,whatsface2012.txt
+1,2012,paper,Coupled Marginal Fisher Analysis for Low-Resolution Face Recognition,Stephen Siena; Vishnu Naresh Boddeti; B. V. K. Vijaya Kumar,,,whatsface2012.txt
+1,2012,paper,Exploring Bag of Words Architectures in the Facial Expression Domain,Karan Sikka; Tingfan Wu; Joshua M. Susskind; Marian Stewart Bartlett,,,whatsface2012.txt
+1,2012,paper,Kernel Conditional Ordinal Random Fields for Temporal Segmentation of Facial Action Units,Ognjen Rudovic; Vladimir Pavlovic; Maja Pantic,,,whatsface2012.txt
+1,2012,paper,Exploring the Facial Expression Perception-Production Link Using Real-Time Automated Facial Expression Recognition,David M. Deriso; Joshua M. Susskind; Jim Tanaka; Piotr Winkielman; John D. Herrington; Robert T. Schultz; Marian Stewart Bartlett,,,whatsface2012.txt
+1,2012,paper,Understanding Critical Factors in Appearance-Based Gender Categorization,Enrico Grosso; Andrea Lagorio; Luca Pulina; Massimo Tistarelli,,,whatsface2012.txt
+1,2012,paper,Facial Landmarking: Comparing Automatic Landmarking Methods with Applications in Soft Biometrics,Amrutha Sethuram; Karl Ricanek; Jason M. Saragih; Chris Boehnen,,,whatsface2012.txt
+1,2012,paper,Gender Recognition Using Cognitive Modeling,Jens Fagertun; Tobias Andersen; Rasmus Reinhold Paulsen,,,whatsface2012.txt
+1,2012,paper,Periocular Recognition Using Retinotopic Sampling and Gabor Decomposition,Fernando Alonso-Fernandez; Josef Bigün,,,whatsface2012.txt
+1,2012,paper,Exploiting Perception for Face Analysis: Image Abstraction for Head Pose Estimation,Anant Vidur Puri; Brejesh Lall,,,whatsface2012.txt
+1,2012,paper,Complex Bingham Distribution for Facial Feature Detection,Eslam A. Mostafa; Aly A. Farag,,,whatsface2012.txt
+1,2012,session,Organizers,,,,whatsface2012.txt
+1,2012,talk,Organizing committee,Arun Ross (organizer); Alice O’Toole (organizer); Maja Pantic (organizer); Antitza Dantcheva (organizer); Stefanos Zafeiriou (organizer),Organizers,,whatsface2012.txt

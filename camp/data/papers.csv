@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Organizers,,,,camp2020.txt
+1,2020,talk,Organizing committee,Alec Hodgkinson (organizer); Yusuke Urakami (organizer); Kazuki Kozuka (organizer); Ranjay Krishna (organizer); Olga Russakovsky (organizer); Juan Carlos Niebles (organizer); Jingwei Ji (organizer); Li Fei-Fei (organizer),Organizers,,camp2020.txt
+2,2022,paper,YORO - Lightweight End to End Visual Grounding,Chih-Hui Ho; Srikar Appalaraju; Bhavan Jasani; R. Manmatha; Nuno Vasconcelos,,,camp2022.txt
+2,2022,session,Organizers,,,,camp2022.txt
+2,2022,talk,Organizing committee,Kazuki Kozuka (organizer); Zelun Luo (organizer); Ehsan Adeli (organizer); Ranjay Krishna (organizer); Juan Carlos Niebles (organizer); Li Fei-Fei (organizer),Organizers,,camp2022.txt

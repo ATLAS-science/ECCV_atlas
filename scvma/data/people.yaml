@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-barbu-dblpfjxdgaa, dblp: "59/3600"}
+  - {id: name:anitha-kannan-dblpfixcifi, dblp: "58/2858"}
+  - {id: name:artur-ottlik-dblpdfxeibd, dblp: "35/4813"}
+  - {id: name:benjamin-b-kimia-dblpjaxcjbh, dblp: "90/2917"}
+  - {id: name:brendan-j-frey-dblpbfxbbfj, dblp: "15/1159"}
+  - {id: name:cedric-demonceaux-dblpfixbbg, dblp: "58/116"}
+  - {id: name:changki-min-dblpjgxdahb, dblp: "96/3071"}
+  - {id: name:christian-perwass-dblpfaxegbi, dblp: "50/4618"}
+  - {id: name:dana-cobzas-dblpgaxcgeg, dblp: "60/2646"}
+  - {id: name:djemaa-kachi-akkouche-dblpicxfgh, dblp: "82/567"}
+  - {id: name:gerald-sommer-dblpfhxghje, dblp: "57/6794"}
+  - {id: name:gerard-g-medioni-dblpacxdabg, dblp: "02/3016"}
+  - {id: name:hans-hellmut-nagel-dblpebxhda, dblp: "41/730"}
+  - {id: name:hendrik-dahlkamp-dblpjgxcja, dblp: "96/290"}
+  - {id: name:ivan-laptev-dblpebxbife, dblp: "41/1854"}
+  - {id: name:joseph-l-mundy-dblpdcxfcjh, dblp: "32/5297"}
+  - {id: name:josh-wills-dblpiixbijf, dblp: "88/1895"}
+  - {id: name:kevin-koser-dblpggxgfdi, dblp: "66/6538"}
+  - {id: name:martin-jagersand-dblpjxmartinjagersand, dblp: "j/MartinJagersand"}
+  - {id: name:mircea-nicolescu-dblpihxece, dblp: "87/424"}
+  - {id: name:nebojsa-jojic-dblpcaxbjee, dblp: "20/1944"}
+  - {id: name:patrick-bouthemy-dblpahxegbg, dblp: "07/4616"}
+  - {id: name:serge-j-belongie-dblpbxsjbelongie, dblp: "b/SJBelongie"}
+  - {id: name:song-chun-zhu-dblpbaxbadbd, dblp: "10/10313"}
+  - {id: name:tony-lindeberg-dblpddxbbbj, dblp: "33/1119"}
+  - {id: name:vishal-jain-dblpiixdgjgyd, dblp: "88/3696-3"}
+  - {id: name:w-james-maclean-dblpmxwjamesmaclean, dblp: "m/WJamesMacLean"}

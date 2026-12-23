@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,OCR-IDL: OCR Annotations for Industry Document Library Dataset,Ali Furkan Biten; Rubèn Tito; Lluís Gómez; Ernest Valveny; Dimosthenis Karatzas,,,tie2022.txt
+1,2022,paper,Self-paced Learning to Improve Text Row Detection in Historical Documents with Missing Labels,Mihaela Gaman; Lida Ghadamiyan; Radu Tudor Ionescu; Marius Popescu,,,tie2022.txt
+1,2022,paper,On Calibration of Scene-Text Recognition Models,Ron Slossberg; Oron Anschel; Amir Markovitz; Ron Litman; Aviad Aberdam; Shahar Tsiper; Shai Mazor; Jon Wu; R. Manmatha,,,tie2022.txt
+1,2022,paper,End-to-End Document Recognition and Understanding with Dessurt,Brian L. Davis; Bryan S. Morse; Brian L. Price; Chris Tensmeyer; Curtis Wigington; Vlad I. Morariu,,,tie2022.txt
+1,2022,paper,Task Grouping for Multilingual Text Recognition,Jing Huang; Kevin J. Liang; Rama Kovvuri; Tal Hassner,,,tie2022.txt
+1,2022,paper,Incorporating Self-attention Mechanism and Multi-task Learning into Scene Text Detection,Ning Ding; Liangrui Peng; Changsong Liu; Yuqi Zhang; Ruixue Zhang; Jie Li,,,tie2022.txt
+1,2022,paper,Doc2Graph: A Task Agnostic Document Understanding Framework Based on Graph Neural Networks,Andrea Gemelli; Sanket Biswas; Enrico Civitelli; Josep Lladós; Simone Marinai,,,tie2022.txt
+1,2022,paper,MUST-VQA: MUltilingual Scene-Text VQA,Emanuele Vivoli; Ali Furkan Biten; Andrés Mafla; Dimosthenis Karatzas; Lluís Gómez,,,tie2022.txt
+1,2022,paper,Out-of-Vocabulary Challenge Report,Sergi Garcia-Bordils; Andrés Mafla; Ali Furkan Biten; Oren Nuriel; Aviad Aberdam; Shai Mazor; Ron Litman; Dimosthenis Karatzas,,,tie2022.txt
+1,2022,session,Organizers,,,,tie2022.txt
+1,2022,talk,Organizing committee,Ron Litman (organizer); Aviad Aberdam (organizer); Shai Mazor (organizer); Hadar Averbuch-Elor (organizer); Dimosthenis Karatzas (organizer); R. Manmatha (organizer),Organizers,,tie2022.txt

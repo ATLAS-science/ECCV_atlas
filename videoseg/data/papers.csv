@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,First International Workshop on Video Segmentation - Panel Discussion,Thomas Brox; Fabio Galasso; Fuxin Li; James M. Rehg; Bernt Schiele,,,videoseg2014.txt
+1,2014,session,Organizers,,,,videoseg2014.txt
+1,2014,talk,Organizing committee,Fabio Galasso (organizer); Thomas Brox (organizer); Fuxin Li (organizer); James M. Rehg (organizer); Bernt Schiele (organizer),Organizers,,videoseg2014.txt
+2,2016,paper,Improved Image Boundaries for Better Video Segmentation,Anna Khoreva; Rodrigo Benenson; Fabio Galasso; Matthias Hein; Bernt Schiele,,,videoseg2016.txt
+2,2016,paper,Point-Wise Mutual Information-Based Video Segmentation with High Temporal Consistency,Margret Keuper; Thomas Brox,,,videoseg2016.txt
+2,2016,paper,Can Ground Truth Label Propagation from Video Help Semantic Segmentation?,Siva Karthik Mustikovela; Michael Ying Yang; Carsten Rother,,,videoseg2016.txt
+2,2016,paper,3D Point Cloud Video Segmentation Based on Interaction Analysis,Xiao Lin; Josep R. Casas; Montse Pardàs,,,videoseg2016.txt
+2,2016,paper,Deep Learning Based Fence Segmentation and Removal from an Image Using a Video Sequence,Sankaraganesh Jonna; Krishna K. Nakka; Rajiv R. Sahay,,,videoseg2016.txt
+2,2016,paper,Clockwork Convnets for Video Semantic Segmentation,Evan Shelhamer; Kate Rakelly; Judy Hoffman; Trevor Darrell,,,videoseg2016.txt
+2,2016,session,Organizers,,,,videoseg2016.txt
+2,2016,talk,Organizing committee,Thomas Brox (organizer); Katerina Fragkiadaki (organizer); Fabio Galasso (organizer); Fuxin Li (organizer); James M. Rehg (organizer); Bernt Schiele (organizer); Michael Ying Yang (organizer),Organizers,,videoseg2016.txt
+3,2018,paper,Fast Semantic Segmentation on Video Using Block Motion-Based Feature Interpolation,Samvit Jain; Joseph E. Gonzalez,,,videoseg2018.txt
+3,2018,paper,Video Object Segmentation with Referring Expressions,Anna Khoreva; Anna Rohrbach; Bernt Schiele,,,videoseg2018.txt
+3,2018,session,Organizers,,,,videoseg2018.txt
+3,2018,talk,Organizing committee,Pablo Arbelaez (organizer); Thomas Brox (organizer); Fabio Galasso (organizer); Iasonas Kokkinos (organizer); Fuxin Li (organizer),Organizers,,videoseg2018.txt

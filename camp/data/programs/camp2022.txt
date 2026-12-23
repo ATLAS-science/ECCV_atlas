@@ -1,0 +1,8 @@
+# CAMP 2022, held with ECCV 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25085-9 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+YORO - Lightweight End to End Visual Grounding | Chih-Hui Ho {Chih-Hui Ho Dblpccexdcja}; Srikar Appalaraju {Srikar Appalaraju Dblpcagxhehd}; Bhavan Jasani {Bhavan Jasani Dblpbgbxdebb}; R. Manmatha {R. Manmatha Dblpmxrmanmatha}; Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag}
+@session Organizers |
+@talk Organizing committee | Kazuki Kozuka {Kazuki Kozuka Dblpdfxfagc} [organizer]; Zelun Luo {Zelun Luo Dblpbhhxiijd} [organizer]; Ehsan Adeli {Ehsan Adeli Dblpjdxcjeb} [organizer]; Ranjay Krishna {Ranjay Krishna Dblpbghxdhif} [organizer]; Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh} [organizer]; Li Fei-Fei {Li Fei-Fei Dblphjxcfci} [organizer]

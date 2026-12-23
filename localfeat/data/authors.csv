@@ -1,0 +1,28 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:andrzej-sluzek-dblpbaxdcd,Andrzej Sluzek,,1,0,0,0,0,0,0,2016,2016,2016,0,6,high,one spelling of the name
+name:atsuto-maki-dblpdgxfeda,Atsuto Maki,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:christopher-parker-dblpeaxbhhc,Christopher Parker,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:david-w-jacobs-dblpjxdavidwjacobs,David W. Jacobs,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:gerhard-rigoll-dblphixcidf,Gerhard Rigoll,,1,0,0,0,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:gil-levi-dblpbfhxicgc,Gil Levi,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:hao-zhou-dblpgdxhhiybb,Hao Zhou,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:harald-hanselmann-dblpdjxjfbe,Harald Hanselmann,,1,0,0,0,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
+name:hermann-ney-dblpnxhermannney,Hermann Ney,,1,0,0,0,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
+name:johan-johansson-dblpbhxifbf,Johan Johansson,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:julian-heuser-dblpbjaxcbag,Julian Heuser,,1,0,0,0,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:kareem-omar-dblpbexeccg,Kareem Omar,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:martin-solli-dblpehxgab,Martin Solli,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:matthew-daiter-dblpbigxhjij,Matthew Daiter,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:michael-s-lew-dblpdbxjjc,Michael S. Lew,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:mohammadreza-babaee-dblpbddxcace,Mohammadreza Babaee,,1,0,0,0,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:philipp-tiefenbacher-dblpbbhxicge,Philipp Tiefenbacher,,1,0,0,0,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:song-wu-dblpcdxbajcyd,Song Wu,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:tal-hassner-dblpgcxg,Tal Hassner,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:timo-schulze-dblpefxbbbhe,Timo Schulze,,1,0,0,0,0,0,0,2016,2016,2016,4,1,high,one spelling of the name
+name:torsten-sattler-dblpfbxjafe,Torsten Sattler,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:andrea-vedaldi-dblpjjxcicf,Andrea Vedaldi,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:jiri-matas-dblpmxjirimatas,Jiri Matas,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:karel-lenc-dblphixbbdeb,Karel Lenc,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:krystian-mikolajczyk-dblpjgxedd,Krystian Mikolajczyk,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:tinne-tuytelaars-dblphjxcdic,Tinne Tuytelaars,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:vassileios-balntas-dblpbffxdcji,Vassileios Balntas,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"

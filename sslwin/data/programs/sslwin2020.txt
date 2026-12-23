@@ -1,0 +1,5 @@
+# SSL-WIN 2020, held with ECCV 2020
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: the pages read here name no papers of this workshop, and no book known here has them.
+@session Organizers |
+@talk Organizing committee | Christian Rupprecht {Christian Rupprecht Dblphgxheeyb} [organizer]; Yuki M. Asano {Yuki M. Asano Dblpcdjxiicd} [organizer]; Armand Joulin {Armand Joulin Dblpgixigfd} [organizer]; Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf} [organizer]

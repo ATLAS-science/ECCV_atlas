@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Organizers,,,,sslwin2020.txt
+1,2020,talk,Organizing committee,Christian Rupprecht (organizer); Yuki M. Asano (organizer); Armand Joulin (organizer); Andrea Vedaldi (organizer),Organizers,,sslwin2020.txt
+2,2022,paper,Towards Self-Supervised and Weight-preserving Neural Architecture Search,Zhuowei Li; Yibo Gao; Zhenzhou Zha; Zhiqiang Hu; Qing Xia; Shaoting Zhang; Dimitris N. Metaxas,,,sslwin2022.txt
+2,2022,paper,MoQuad: Motion-focused Quadruple Construction for Video Contrastive Learning,Yuan Liu; Jiacheng Chen; Hao Wu,,,sslwin2022.txt
+2,2022,paper,On the Effectiveness of ViT Features as Local Semantic Descriptors,Shir Amir; Yossi Gandelsman; Shai Bagon; Tali Dekel,,,sslwin2022.txt
+2,2022,paper,Anomaly Detection Requires Better Representations,Tal Reiss; Niv Cohen; Eliahu Horwitz; Ron Abutbul; Yedid Hoshen,,,sslwin2022.txt
+2,2022,paper,Leveraging Self-Supervised Training for Unintentional Action Recognition,Enea Duka; Anna Kukleva; Bernt Schiele,,,sslwin2022.txt
+2,2022,paper,A Study on Self-Supervised Object Detection Pretraining,Trung Dang; Simon Kornblith; Huy Thong Nguyen; Peter Chin; Maryam Khademi,,,sslwin2022.txt
+2,2022,paper,Internet Curiosity: Directed Unsupervised Learning on Uncurated Internet Data,Alexander C. Li; Ellis Brown; Alexei A. Efros; Deepak Pathak,,,sslwin2022.txt
+2,2022,session,Organizers,,,,sslwin2022.txt
+2,2022,talk,Organizing committee,Yuki M. Asano (organizer); Christian Rupprecht (organizer); Diane Larlus (organizer); Andrew Zisserman (organizer),Organizers,,sslwin2022.txt
+3,2024,session,Organizers,,,,sslwin2024.txt
+3,2024,talk,Organizing committee,Michael Dorkenwald (organizer); Mert Bulent Sariyildiz (organizer); Christian Rupprecht (organizer); Hilde Kuehne (organizer); Serge Belongie (organizer),Organizers,,sslwin2024.txt

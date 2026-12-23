@@ -1,0 +1,17 @@
+# VISART 2014, held with ECCV 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+JenAesthetics Subjective Dataset: Analyzing Paintings by Subjective Scores | Seyed Ali Amirshahi {Seyed Ali Amirshahi Dblpbbjxbfef}; Gregor Uwe Hayn-Leichsenring {Gregor Uwe Hayn-Leichsenring Dblpbgaxciba}; Joachim Denzler {Joachim Denzler Dblpdxjoachimdenzler}; Christoph Redies {Christoph Redies Dblphdxjefh}
+Relationship Between Visual Complexity and Aesthetics: Application to Beauty Prediction of Photos | Litian Sun {Litian Sun Dblpbdgxaiif}; Toshihiko Yamasaki {Toshihiko Yamasaki Dblpibxiib}; Kiyoharu Aizawa {Kiyoharu Aizawa Dblphbxfecg}
+Computational Beauty: Aesthetic Judgment at the Intersection of Art and Science | Emily L. Spratt {Emily L. Spratt Dblpbfdxcagj}; Ahmed M. Elgammal {Ahmed Elgammal Dblpexahmedmelgammal}
+In Search of Art | Elliot J. Crowley {Elliot J. Crowley Dblpbfhxdgab}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Classification of Artistic Styles Using Binarized Features Derived from a Deep Neural Network | Yaniv Bar {Yaniv Bar Dblpbfbxiihd}; Noga Levy {Noga Levy Dblpbbjxbfeg}; Lior Wolf {Lior Wolf Dblpidxebad}
+Re-presentations of Art Collections | Joon Son Chung {Joon Son Chung Dblpbgaxcgjc}; Relja Arandjelovic {Relja Arandjelovic Dblpiixijdh}; Giles Bergel {Giles Bergel Dblpbgaxchgc}; Alexandra Franklin {Alexandra Franklin Dblpbgaxchgi}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Detecting People in Cubist Art | Shiry Ginosar {Shiry Ginosar Dblpjaxfgii}; Daniel Haas {Daniel Haas Dblpbdhxdice}; Timothy Brown {Timothy Brown Dblpdfxhccc}; Jitendra Malik {Jitendra Malik Dblpfixcjee}
+Artistic Image Analysis Using the Composition of Human Figures | Qian Chen {Qian Chen Dblpbbxbdje}; Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj}
+Graph-Based Shape Similarity of Petroglyphs | Markus Seidl {Markus Seidl Dblpiaxhdha}; Ewald Wieser {Ewald Wieser Dblpbejxabab}; Matthias Zeppelzauer {Matthias Zeppelzauer Dblpibxeeaf}; Axel Pinz {Axel Pinz Dblpaaxffjf}; Christian Breiteneder {Christian Breiteneder Dblpbxchristianbreiteneder}
+Improving Ancient Roman Coin Recognition with Alignment and Spatial Encoding | Jongpil Kim {Jongpil Kim Dblpefxfddb}; Vladimir Pavlovic {Vladimir Pavlovic Dblpjixcfag}
+@session Organizers |
+@talk Organizing committee | Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj} [organizer]; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh} [organizer]; Joao Paulo Costeira {Joao Paulo Costeira Dblpbaxiih} [organizer]

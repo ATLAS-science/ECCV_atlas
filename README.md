@@ -19,17 +19,26 @@ Type a name or a word of a title in the search box.
 The papers of all 19 conferences, from 1990 to 2026. The exact numbers of the current build are in
 [`data/stats.json`](data/stats.json).
 
+72 workshops that were held only together with ECCV: each has its own organizers, so each has a page of its own. The list
+is in [WORKSHOPS.md](WORKSHOPS.md). The workshops that also met with CVPR, ICCV or other conferences are in
+[CV-Workshops_atlas](https://github.com/ATLAS-science/CV-Workshops_atlas).
+
 ## Where the data come from
 
 - [dblp](https://dblp.org/db/conf/eccv/), the computer science bibliography (dump of 2026-12-23, licence CC0).
   dblp gives every author an id of their own, so two people with the same name stay two circles.
 - [Crossref](https://www.crossref.org/), the register of the publishers' records: every volume was compared with it on
   2026-12-23, and the five papers dblp lacks (1990, 1994, 2004) were added (`data/sources/extra-eccv.tsv`).
+- The books at [Springer](https://link.springer.com/conference/eccv): which paper belongs to which workshop, and the organizers of the
+  workshops (first pages of the books). The books of 2024 do not name the workshop of a paper: there the papers are told
+  apart by their order and topics.
+- [eccv.ecva.net](https://eccv.ecva.net/virtual/2026/events/workshop): the workshops of 2026.
 
 ## What is missing
 
 - The programmes: sessions, session chairs, invited talks and tutorials. They are being added.
-- The workshops held together with ECCV. They are being added too, each as an atlas of its own.
+- The papers of the workshops of 2026 (the books are not out yet) and the invited talks of most workshops.
+- 101 workshops of 2012-2026 of which no papers are known yet (55 of them of 2026) are not shown.
 
 Do you know something that is missing or wrong? Press "Suggestions & corrections" on the page, or open an
 [issue](https://github.com/ATLAS-science/ECCV_atlas/issues).
@@ -43,6 +52,8 @@ Do you know something that is missing or wrong? Press "Suggestions & corrections
 | `data/workshops.yaml` | the list of conferences: number, dates, place |
 | `data/sources/extra-eccv.tsv` | the papers dblp lacks |
 | `tools/import_dblp.py` | writes the programme files |
+| `<workshop>/`, `docs/<workshop>/` | the data and the page of one workshop |
+| `data/sources/workshop-*.tsv`, `tools/import_workshops.py` | the tables of the workshops, and the tool that writes their data |
 | `data/programme/`, `tools/add_programme.py` | the programmes, and the tool that adds them to the programme files |
 | `tools/build_atlas.py`, `tools/check_atlas.py` | build and check the atlas (the same in all [conference atlases](CONFERENCE-ATLAS.md)) |
 

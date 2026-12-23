@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:basura-fernando-dblpabxjffi, dblp: "01/9558"}
+  - {id: name:bo-zhang-dblpdgxccfjyef, dblp: "36/2259-45"}
+  - {id: name:brendan-tran-morris-dblpcbxegeb, dblp: "21/4641"}
+  - {id: name:camille-couprie-dblpgjxigfi, dblp: "69/8658"}
+  - {id: name:chenyou-fan-dblpbiaxfhhj, dblp: "180/5779"}
+  - {id: name:cristian-rodriguez-opazo-dblpcehxfjjj, dblp: "247/5999"}
+  - {id: name:fabio-cuzzolin-dblpgaxcjbj, dblp: "60/2919"}
+  - {id: name:gurkirt-singh-dblpbffxddab, dblp: "155/3301"}
+  - {id: name:hongdong-li-dblpfjxeifj, dblp: "59/4859"}
+  - {id: name:jakob-verbeek-dblpvxjakobjverbeek, dblp: "v/JakobJVerbeek"}
+  - {id: name:jan-van-gemert-dblpcfxdbfd, dblp: "25/3153"}
+  - {id: name:jangwon-lee-dblpfcxejbfyc, dblp: "52/4915-2"}
+  - {id: name:jorge-s-marques-dblpbixdide, dblp: "18/3834"}
+  - {id: name:jose-santos-victor-dblpbbxbcgf, dblp: "11/1265"}
+  - {id: name:juergen-gall-dblpbdxgjca, dblp: "13/6920"}
+  - {id: name:kris-kitani-dblpecxbgd, dblp: "42/163"}
+  - {id: name:michael-arens-dblpgjxfdjb, dblp: "69/5391"}
+  - {id: name:michael-s-ryoo-dblprxmichaelsryoo, dblp: "r/MichaelSRyoo"}
+  - {id: name:mirko-rakovic-dblpcgxhdhj, dblp: "26/7379"}
+  - {id: name:niccolo-bisagno-dblpcahxgcfb, dblp: "207/6251"}
+  - {id: name:nicola-conci-dblpdcxdgfc, dblp: "32/3652"}
+  - {id: name:nishant-nikhil-dblpbiixgbej, dblp: "188/6149"}
+  - {id: name:nuno-ferreira-duarte-dblpcddxjjha, dblp: "233/9970"}
+  - {id: name:pauline-luc-dblpbjaxhcfg, dblp: "190/7256"}
+  - {id: name:prateep-bhattacharjee-dblpcajxbgea, dblp: "209/1640"}
+  - {id: name:ronny-hug-dblpbggxfaec, dblp: "166/5042"}
+  - {id: name:stefan-becker-dblpgcxhajb, dblp: "62/7091"}
+  - {id: name:sukhendu-das-dblpjgxbcei, dblp: "96/1248"}
+  - {id: name:suman-saha-dblpjgxijdyb, dblp: "96/893-1"}
+  - {id: name:wolfgang-hubner-dblpjhxcggiyb, dblp: "97/2668-1"}

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Devon: Deformable Volume Network for Learning Optical Flow,Yao Lu; Jack Valmadre; Heng Wang; Juho Kannala; Mehrtash Harandi; Philip H. S. Torr,,,whatflow2018.txt
+1,2018,paper,Using Phase Instead of Optical Flow for Action Recognition,Omar Hommos; Silvia L. Pintea; Pascal S. M. Mettes; Jan C. van Gemert,,,whatflow2018.txt
+1,2018,paper,Event Extraction Using Transportation of Temporal Optical Flow Fields,Itaru Gotoh; Hiroki Hiraoka; Atsushi Imiya,,,whatflow2018.txt
+1,2018,paper,A Simple and Effective Fusion Approach for Multi-frame Optical Flow Estimation,Zhile Ren; Orazio Gallo; Deqing Sun; Ming-Hsuan Yang; Erik B. Sudderth; Jan Kautz,,,whatflow2018.txt
+1,2018,paper,Unsupervised Event-Based Optical Flow Using Motion Compensation,Alex Zihao Zhu; Liangzhe Yuan; Kenneth Chaney; Kostas Daniilidis,,,whatflow2018.txt
+1,2018,paper,MoA-Net: Self-supervised Motion Segmentation,Pia Bideau; Rakesh R. Menon; Erik G. Learned-Miller,,,whatflow2018.txt
+1,2018,paper,"""What Is Optical Flow For?"": Workshop Results and Summary",Fatma Güney; Laura Sevilla-Lara; Deqing Sun; Jonas Wulff,,,whatflow2018.txt
+1,2018,session,Organizers,,,,whatflow2018.txt
+1,2018,talk,Organizing committee,Fatma Güney (organizer); Laura Sevilla-Lara (organizer); Deqing Sun (organizer); Jonas Wulff (organizer),Organizers,,whatflow2018.txt

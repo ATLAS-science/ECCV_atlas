@@ -1,0 +1,10 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:julian-f-p-kooij-dblpfgxhbfi,Julian F. P. Kooij,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:marco-manfredi-dblpaaxjigj,Marco Manfredi,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:olaf-booij-dblpdcxcaab,Olaf Booij,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:zimin-xia-dblpcdjxhebe,Zimin Xia,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:daniel-cremers-dblpcxdanielcremers,Daniel Cremers,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:nan-yang-dblpfbxbgcjyh,Nan Yang,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:niclas-zeller-dblpbhcxcbed,Niclas Zeller,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:patrick-wenzel-dblpccdxeihd,Patrick Wenzel,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:rui-wang-dblpagxccjdydh,Rui Wang,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

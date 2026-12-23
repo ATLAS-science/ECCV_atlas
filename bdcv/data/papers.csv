@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Recent Advances at the Brain-Driven Computer Vision Workshop 2018,Simone Palazzo; Isaak Kavasidis; Dimitris Kastaniotis; Stavros I. Dimitriadis,,,bdcv2018.txt
+1,2018,paper,CapsuleGAN: Generative Adversarial Capsule Network,Ayush Jaiswal; Wael AbdAlmageed; Yue Wu; Premkumar Natarajan,,,bdcv2018.txt
+1,2018,paper,Navigational Affordance Cortical Responses Explained by Scene-Parsing Model,Kshitij Dwivedi; Gemma Roig,,,bdcv2018.txt
+1,2018,paper,A Context-Aware Capsule Network for Multi-label Classification,Sameera Ramasinghe; C. D. Athuraliya; Salman H. Khan,,,bdcv2018.txt
+1,2018,paper,Brain-Inspired Robust Delineation Operator,Nicola Strisciuglio; George Azzopardi; Nicolai Petkov,,,bdcv2018.txt
+1,2018,paper,Understanding Fake Faces,Ryota Natsume; Kazuki Inoue; Yoshihiro Fukuhara; Shintaro Yamamoto; Shigeo Morishima; Hirokatsu Kataoka,,,bdcv2018.txt
+1,2018,paper,Characterization of Visual Object Representations in Rat Primary Visual Cortex,Sebastiano Vascon; Ylenia Parin; Eis Annavini; Mattia D'Andola; Davide Zoccolan; Marcello Pelillo,,,bdcv2018.txt
+1,2018,paper,Learning Event Representations by Encoding the Temporal Context,Catarina Dias; Mariella Dimiccoli,,,bdcv2018.txt
+1,2018,paper,Decoding Generic Visual Representations from Human Brain Activity Using Machine Learning,Angeliki Papadimitriou; Nikolaos Passalis; Anastasios Tefas,,,bdcv2018.txt
+1,2018,paper,EmoP3D: A Brain Like Pyramidal Deep Neural Network for Emotion Recognition,Emanuel Di Nardo; Alfredo Petrosino; Ihsan Ullah,,,bdcv2018.txt
+1,2018,paper,Subitizing with Variational Autoencoders,Rijnder Wever; Tom F. H. Runia,,,bdcv2018.txt
+1,2018,session,Organizers,,,,bdcv2018.txt
+1,2018,talk,Organizing committee,Simone Palazzo (organizer); Isaak Kavasidis (organizer); Dimitris Kastaniotis (organizer); Stavros I. Dimitriadis (organizer),Organizers,,bdcv2018.txt

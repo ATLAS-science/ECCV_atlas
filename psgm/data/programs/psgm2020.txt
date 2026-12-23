@@ -1,0 +1,10 @@
+# PSGM 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-65414-6 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Toward Continuous-Time Representations of Human Motion | Weiyu Du {Weiyu Du Dblpcicxcaba}; Oleh Rybkin {Oleh Rybkin Dblpcbhxcjeg}; Lingzhi Zhang {Lingzhi Zhang Dblphaxbebd}; Jianbo Shi {Jianbo Shi Dblphbxdihj}
+DisCont: Self-Supervised Visual Attribute Disentanglement Using Context Vectors | Sarthak Bhagat {Sarthak Bhagat Dblpcdgxfbjg}; Vishaal Udandarao {Vishaal Udandarao Dblpcehxegjd}; Shagun Uppal {Shagun Uppal Dblpcdgxfbec}; Saket Anand {Saket Anand Dblpbbxeheh}
+3D Noise and Adversarial Supervision Is All You Need for Multi-modal Semantic Image Synthesis | Vadim Sushko {Vadim Sushko Dblpcibxggdh}; Edgar Schönfeld {Edgar Schönfeld Dblpcdcxcbed}; Dan Zhang {Dan Zhang Dblpcbxiacyd}; Jürgen Gall {Jürgen Gall Dblpbdxgjca}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}; Anna Khoreva {Anna Khoreva Dblpbfcxfaaf}
+@session Organizers |
+@talk Organizing committee | Adam W. Harley {Adam W. Harley Dblpbfjxcahh} [organizer]; Katerina Fragkiadaki {Katerina Fragkiadaki Dblpcbxihia} [organizer]; Shubham Tulsiani {Shubham Tulsiani Dblpbdfxggcd} [organizer]

@@ -1,0 +1,14 @@
+# SSL-WIN 2022, held with ECCV 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25069-9 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-031-25056-9 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Towards Self-Supervised and Weight-preserving Neural Architecture Search | Zhuowei Li {Zhuowei Li Dblpbibxciheyc}; Yibo Gao {Yibo Gao Dblpcjxhiad}; Zhenzhou Zha {Zhenzhou Zha Dblpciixagcf}; Zhiqiang Hu {Zhiqiang Hu Dblpeaxddjg}; Qing Xia {Qing Xia Dblpgcxchcgyc}; Shaoting Zhang {Shaoting Zhang Dblpfdxdije}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+MoQuad: Motion-focused Quadruple Construction for Video Contrastive Learning | Yuan Liu {Yuan Liu Dblpihxcjei}; Jiacheng Chen {Jiacheng Chen Dblpgjxbagjg}; Hao Wu {Hao Wu Dblphcxecfaybb}
+On the Effectiveness of ViT Features as Local Semantic Descriptors | Shir Amir {Shir Amir Dblpcbaxfbef}; Yossi Gandelsman {Yossi Gandelsman Dblpcdcxbhgf}; Shai Bagon {Shai Bagon Dblpghxdiej}; Tali Dekel {Tali Dekel Dblpcdxigfd}
+Anomaly Detection Requires Better Representations | Tal Reiss {Tal Reiss Dblpchgxgbbe}; Niv Cohen {Niv Cohen Dblpcfjxccjb}; Eliahu Horwitz {Eliahu Horwitz Dblpcgixidbi}; Ron Abutbul {Ron Abutbul Dblpdajxgdai}; Yedid Hoshen {Yedid Hoshen Dblpbdgxacia}
+Leveraging Self-Supervised Training for Unintentional Action Recognition | Enea Duka {Enea Duka Dblpcfhxbbea}; Anna Kukleva {Anna Kukleva Dblpcdjxfbic}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+A Study on Self-Supervised Object Detection Pretraining | Trung Dang {Trung Dang Dblpcghxdcdjyc}; Simon Kornblith {Simon Kornblith Dblpccaxeafj}; Huy Thong Nguyen {Huy Thong Nguyen Dblpcbgxdeii}; Peter Chin {Peter Chin Dblpbddxeeje}; Maryam Khademi {Maryam Khademi Dblpbccxgaej}
+Internet Curiosity: Directed Unsupervised Learning on Uncurated Internet Data | Alexander C. Li {Alexander C. Li Dblpcedxddej}; Ellis Brown {Ellis Brown Dblpdeaxeeji}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}; Deepak Pathak {Deepak Pathak Dblpbffxjiga}
+@session Organizers |
+@talk Organizing committee | Yuki M. Asano {Yuki M. Asano Dblpcdjxiicd} [organizer]; Christian Rupprecht {Christian Rupprecht Dblphgxheeyb} [organizer]; Diane Larlus {Diane Larlus Dblpeixeadd} [organizer]; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman} [organizer]

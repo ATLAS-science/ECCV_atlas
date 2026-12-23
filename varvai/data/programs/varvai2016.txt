@@ -1,0 +1,13 @@
+# VARVAI 2016, held with ECCV 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-49409-8 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-46604-0 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Learning Markerless Human Pose Estimation from Multiple Viewpoint Video | Matthew Trumble {Matthew Trumble Dblpbcjxjiih}; Andrew Gilbert {Andrew Gilbert Dblpgdxdcfh}; Adrian Hilton {Adrian Hilton Dblpgdxde}; John P. Collomosse {John P. Collomosse Dblphcxefae}
+Virtual Immortality: Reanimating Characters from TV Shows | James Charles {James Charles Dblpjbxhhaf}; Derek R. Magee {Derek R. Magee Dblpibxefha}; David C. Hogg {David C. Hogg Dblphxdhogg}
+Light Source Estimation in Synthetic Images | Mike Kasper {Mike Kasper Dblpbgbxjdjg}; Nima Keivan {Nima Keivan Dblpbehxeedc}; Gabe Sibley {Gabe Sibley Dblpbbxgahj}; Christoffer R. Heckman {Christoffer R. Heckman Dblpbhaxifgi}
+LEE: A Photorealistic Virtual Environment for Assessing Driver-Vehicle Interactions in Self-driving Mode | Saad Minhas {Saad Minhas Dblpbjaxcbah}; Aura Hernández-Sabaté {Aura Hernández-Sabaté Dblpaaxddaa}; Shoaib Ehsan {Shoaib Ehsan Dblpaexhiaf}; Katerine Díaz-Chito {Katerine Díaz-Chito Dblpigxfghb}; Ales Leonardis {Ales Leonardis Dblplxalesleonardis}; Antonio M. López {Antonio M. López Dblpbbxgaah}; Klaus D. McDonald-Maier {Klaus D. McDonald-Maier Dblphixeedd}
+Enhancing Place Recognition Using Joint Intensity - Depth Analysis and Synthetic Data | Elena Sizikova {Elena Sizikova Dblpbcdxgbad}; Vivek Kumar Singh {Vivek Kumar Singh Dblpaaxgefbye}; Bogdan Georgescu {Bogdan Georgescu Dblpjbxbiia}; Maciej Halber {Maciej Halber Dblpbidxgfgj}; Kai Ma {Kai Ma Dblpigxhbbd}; Terrence Chen {Terrence Chen Dblpfbxecec}
+UnrealCV: Connecting Computer Vision to Unreal Engine | Weichao Qiu {Weichao Qiu Dblpbcgxajbi}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+@session Organizers |
+@talk Organizing committee | Antonio M. López {Antonio M. López Dblpbbxgaah} [organizer]; Adrien Gaidon {Adrien Gaidon Dblpagxhfei} [organizer]; German Ros {German Ros Dblphixjegeyb} [organizer]; Eleonora Vig {Eleonora Vig Dblpcdxieig} [organizer]; David Vázquez {David Vázquez Dblpjexigfd} [organizer]; Hao Su [organizer]; Florent Perronnin {Florent Perronnin Dblpfbxbfdh} [organizer]

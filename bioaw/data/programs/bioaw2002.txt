@@ -1,0 +1,26 @@
+# BioAW 2002, held with ECCV 2002
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-47917-1 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-47917-1 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+An Incremental Learning Algorithm for Face Recognition | Oscar Déniz {Oscar Déniz Dblpdxoscardenizsuarez}; Modesto Castrillón-Santana {Modesto Castrillón-Santana Dblpsxmodestocastrillonsantana}; Javier Lorenzo {Javier Lorenzo Dblplxjavierlorenzonavarro}; Mario Hernández {Mario Hernández Dblphxmariohermandezt}
+Face Recognition Based on ICA Combined with FLD | Juneho Yi {Juneho Yi Dblpgdxbbfe}; Jongsun Kim {Jongsun Kim Dblpfixdhbe}; Jongmoo Choi {Jongmoo Choi Dblpgbxeehg}; JungHyun Han {JungHyun Han Dblpfjxbaifh}; Eunseok Lee {Eunseok Lee Dblpbgxdfjayb}
+Understanding Iconic Image-Based Face Biometrics | Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf}; Andrea Lagorio {Andrea Lagorio Dblpedxdadg}; Enrico Grosso {Enrico Grosso Dblpejxgdei}
+Fusion of LDA and PCA for Face Verification | Gian Luca Marcialis {Gian Luca Marcialis Dblpchxdich}; Fabio Roli {Fabio Roli Dblpcixijg}
+Complex Filters Applied to Fingerprint Images Detecting Prominent Symmetry Points Used for Alignment | Kenneth Nilsson {Kenneth Nilsson Dblpidxecgh}; Josef Bigün {Josef Bigun Dblpigxbfai}
+Fingerprint Matching Using Feature Space Correlation | Arun Ross {Arun Ross Dblprxarunross}; James Reisman {James Reisman Dblphixbbdb}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+Fingerprint Minutiae: A Constructive Definition | Ruud M. Bolle {Ruud M. Bolle Dblpcdxeacd}; Andrew W. Senior {Andrew W. Senior Dblpiixdahb}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}; Sharath Pankanti {Sharath Pankanti Dblpcfxebda}
+Pseudo-entropy Similarity for Human Biometrics | Leonid Kompanets {Leonid Kompanets Dblpiaxgcd}; Janusz Bobulski {Janusz Bobulski Dblpfexfdf}; Roman Wyrzykowski {Roman Wyrzykowski Dblphcxbibc}
+Mental Characteristics of Person as Basic Biometrics | Tetiana Valchuk {Tetiana Valchuk Dblpecxfhgh}; Roman Wyrzykowski {Roman Wyrzykowski Dblphcxbibc}; Leonid Kompanets {Leonid Kompanets Dblpiaxgcd}
+Detection of Frontal Faces in Video Streams | Modesto Castrillón-Santana {Modesto Castrillón-Santana Dblpsxmodestocastrillonsantana}; Javier Lorenzo-Navarro {Javier Lorenzo Dblplxjavierlorenzonavarro}; Jorge Cabrera-Gámez {Jorge Cabrera-Gámez Dblphixgbbf}; Mario Hernández-Tejera {Mario Hernández Dblphxmariohermandezt}; J. Méndez Rodríguez {J. Méndez Rodríguez Dblpfexcgaj}
+Genetic Model Optimization for Hausdorff Distance-Based Face Localization | Klaus J. Kirchberg {Klaus J. Kirchberg Dblpdaxbahb}; Oliver Jesorsky {Oliver Jesorsky Dblpbcxfdgi}; Robert Frischholz {Robert Frischholz Dblpafxbihj}
+Coarse to Fine Face Detection Based on Skin Color Adaption | Hichem Sahbi {Hichem Sahbi Dblpbaxcfc}; Nozha Boujemaa {Nozha Boujemaa Dblpffxejjh}
+Robust Face Recognition Using Dynamic Space Warping | Hichem Sahbi {Hichem Sahbi Dblpbaxcfc}; Nozha Boujemaa {Nozha Boujemaa Dblpffxejjh}
+Subspace Classification for Face Recognition | Raffaele Cappelli {Raffaele Cappelli Dblpdbxbbid}; Dario Maio {Dario Maio Dblpmxdariomaio}; Davide Maltoni {Davide Maltoni Dblpijxgehd}
+Gait Appearance for Recognition | L. Lee {L. Lee Dblpajxdjjd}; W. Eric L. Grimson {W. Eric L. Grimson Dblpgxwericlgrimson}
+View-invariant Estimation of Height and Stride for Gait Recognition | Chiraz BenAbdelkader {Chiraz BenAbdelkader Dblpfgxfeaj}; Ross Cutler {Ross Cutler Dblpjexgcce}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Improvement of On-line Signature Verification System Robust to Intersession Variability | Masato Kawamoto {Masato Kawamoto Dblpdhxhacc}; Takayuki Hamamoto {Takayuki Hamamoto Dblpeaxccch}; Seiichiro Hangai {Seiichiro Hangai Dblphaxfbd}
+Biometric Identification in Forensic Cases According to the Bayesian Approach | Joaquin Gonzalez-Rodriguez {Joaquin Gonzalez-Rodriguez Dblpeexecib}; Julian Fiérrez-Aguilar {Julian Fiérrez-Aguilar Dblpjhxedda}; Javier Ortega-Garcia {Javier Ortega-Garcia Dblpjfxijd}; Jose Juan Lucena-Molina {Jose Juan Lucena-Molina Dblpiexgagi}
+A New Quadratic Classifier Applied to Biometric Recognition | Carlos E. Thomaz {Carlos E. Thomaz Dblpcgxfibc}; Duncan Fyfe Gillies {Duncan Fyfe Gillies Dblpcjxciei}; Raul Queiroz Feitosa {Raul Queiroz Feitosa Dblpchxbdjd}
+@session Organizers |
+@talk Organizing committee | Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf} [organizer]; Josef Bigun {Josef Bigun Dblpigxbfai} [organizer]; Anil K. Jain {Anil K. Jain Dblpjxanilkjain} [organizer]

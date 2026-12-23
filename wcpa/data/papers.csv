@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,PSUMNet: Unified Modality Part Streams Are All You Need for Efficient Pose-Based Action Recognition,Neel Trivedi; Ravi Kiran Sarvadevabhatla,,,wcpa2022.txt
+1,2022,paper,YOLO5Face: Why Reinventing a Face Detector,Delong Qi; Weijun Tan; Qi Yao; Jingfeng Liu,,,wcpa2022.txt
+1,2022,paper,Counterfactual Fairness for Facial Expression Recognition,Jiaee Cheong; Sinan Kalkan; Hatice Gunes,,,wcpa2022.txt
+1,2022,paper,Improved Cross-Dataset Facial Expression Recognition by Handling Data Imbalance and Feature Confusion,Manogna Sreenivas; Sawa Takamuku; Soma Biswas; Aditya Chepuri; Balasubramanian Vengatesan; Naotake Natori,,,wcpa2022.txt
+1,2022,paper,Video-Based Gait Analysis for Spinal Deformity,Himanshu Kumar Suman; Tanmay Tulsidas Verlekar,,,wcpa2022.txt
+1,2022,paper,TSCom-Net: Coarse-to-Fine 3D Textured Shape Completion Network,Ahmet Serdar Karadeniz; Sk Aziz Ali; Anis Kacem; Elona Dupont; Djamila Aouada,,,wcpa2022.txt
+1,2022,paper,Deep Learning-Based Assessment of Facial Periodic Affect in Work-Like Settings,Siyang Song; Yiming Luo; Vincenzo Ronca; Gianluca Borghini; Hesam Sagha; Vera Barbara Rick; Alexander Mertens; Hatice Gunes,,,wcpa2022.txt
+1,2022,paper,Supervision by Landmarks: An Enhanced Facial De-occlusion Network for VR-Based Applications,Surabhi Gupta; Sai Sagar Jinka; Avinash Sharma; Anoop M. Namboodiri,,,wcpa2022.txt
+1,2022,paper,Consistency-Based Self-supervised Learning for Temporal Anomaly Localization,Aniello Panariello; Angelo Porrello; Simone Calderara; Rita Cucchiara,,,wcpa2022.txt
+1,2022,paper,Perspective Reconstruction of Human Faces by Joint Mesh and Landmark Regression,Jia Guo; Jinke Yu; Alexandros Lattas; Jiankang Deng,,,wcpa2022.txt
+1,2022,paper,Pixel2ISDF: Implicit Signed Distance Fields Based Human Body Model from Multi-view and Multi-pose Images,Jianchuan Chen; Wentao Yi; Tiantian Wang; Xing Li; Liqian Ma; Yangyu Fan; Huchuan Lu,,,wcpa2022.txt
+1,2022,paper,UnconFuse: Avatar Reconstruction from Unconstrained Images,Han Huang; Liliang Chen; Xihao Wang,,,wcpa2022.txt
+1,2022,paper,HiFace: Hybrid Task Learning for Face Reconstruction from Single Image,Wei Xu; Zhihong Fu; Zhixing Chen; Qili Deng; Mingtao Fu; Xijin Zhang; Yuan Gao; Daniel K. Du; Min Zheng,,,wcpa2022.txt
+1,2022,paper,Multi-view Canonical Pose 3D Human Body Reconstruction Based on Volumetric TSDF,Xi Li,,,wcpa2022.txt
+1,2022,paper,End to End Face Reconstruction via Differentiable PnP,Yiren Lu; Huawei Wei,,,wcpa2022.txt
+1,2022,session,Organizers,,,,wcpa2022.txt
+1,2022,talk,Organizing committee,Alberto Del Bimbo (organizer); Mohamed Daoudi (organizer); Roberto Vezzani (organizer); Xavier Alameda-Pineda (organizer); Marcella Cornia (organizer); Guido Borghi (organizer); Claudio Ferrari (organizer); Federico Becattini (organizer); Andrea Pilzer (organizer); Zhiwen Chen (organizer); Xiangyu Zhu (organizer); Ye Pan (organizer); Xiaoming Liu (organizer),Organizers,,wcpa2022.txt

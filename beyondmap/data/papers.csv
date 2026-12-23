@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Assessing Box Merging Strategies and Uncertainty Estimation Methods in Multimodel Object Detection,Felippe Schmoeller Roza; Maximilian Henne; Karsten Roscher; Stephan Günnemann,,,beyondmap2020.txt
+1,2020,paper,Implementing Planning KL-Divergence,Jonah Philion; Amlan Kar; Sanja Fidler,,,beyondmap2020.txt
+1,2020,paper,ODIN: An Object Detection and Instance Segmentation Diagnosis Framework,Rocio Nahime Torres; Piero Fraternali; Jesus Romero,,,beyondmap2020.txt
+1,2020,paper,Shift Equivariance in Object Detection,Marco Manfredi; Yu Wang,,,beyondmap2020.txt
+1,2020,paper,Probabilistic Object Detection with an Ensemble of Experts,Dimity Miller,,,beyondmap2020.txt
+1,2020,paper,EPrOD: Evolved Probabilistic Object Detector with Diverse Samples,Jaewoong Choi; Sungwook Lee; Seunghyun Lee; Byung Cheol Song,,,beyondmap2020.txt
+1,2020,paper,Probabilistic Object Detection via Deep Ensembles,Zongyao Lyu; Nolan Gutierrez; Aditya Rajguru; William J. Beksi,,,beyondmap2020.txt
+1,2020,session,Organizers,,,,beyondmap2020.txt
+1,2020,talk,Organizing committee,David Hall (organizer); Niko Sünderhauf (organizer); Feras Dayoub (organizer); Gustavo Carneiro (organizer); Chunhua Shen (organizer),Organizers,,beyondmap2020.txt

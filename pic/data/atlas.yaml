@@ -1,0 +1,23 @@
+# Settings of the PIC atlas. It has no repository of its own: it lives in
+# the folder pic/ of the ECCV atlas, and its page is docs/pic/
+# (build: ATLAS_SUB=pic). Made by tools/import_workshops.py.
+id: pic
+short: "PIC"
+name: "Person in Context Workshop and Challenge"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ECCV_atlas
+site: https://atlas-science.github.io/ECCV_atlas/pic/
+intro: >-
+  Every circle is a person who took part in PIC, the Person in Context Workshop and Challenge.
+  It is about people and what surrounds them in a picture.
+  It was held together with ECCV, the European Conference on Computer Vision (2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,AnoVox: A Benchmark for Multimodal Anomaly Detection in Autonomous Driving,Daniel Bogdoll; Iramm Hamdard; Lukas Namgyu Rößler; Felix Geisler; Muhammed Bayram; Felix Wang; Jan Imhof; Miguel de Campos; Anushervon Tabarov; Yitian Yang; Martin Gontscharow; Hanno Gottschalk; J. Marius Zöllner,,,wcoda2024.txt
+1,2024,paper,On Camera and LiDAR Positions in End-to-End Autonomous Driving,Malte Stelzer; Jan Pirklbauer; Jan Bickerdt; Volker Schomerus; Jan Piewek; Thorsten Bagdonat; Tim Fingscheidt,,,wcoda2024.txt
+1,2024,paper,ProGBA: Prompt Guided Bayesian Augmentation for Zero-Shot Domain Adaptation,Jian Zou; Guanglei Yang; Tao Luo; Chun-Mei Feng; Wangmeng Zuo,,,wcoda2024.txt
+1,2024,paper,ReGentS: Real-World Safety-Critical Driving Scenario Generation Made Stable,Yuan Yin; Pegah Khayatan; Éloi Zablocki; Alexandre Boulch; Matthieu Cord,,,wcoda2024.txt
+1,2024,paper,Loop Mining Large-Scale Unlabeled Data for Corner Case Detection in Autonomous Driving,Jiawei Zhao; Yiting Duan; Jinming Su; Wangwang Yang; Tingyi Guo; Xingyue Chen; Junfeng Luo,,,wcoda2024.txt
+1,2024,paper,HumanSim: Human-Like Multi-agent Novel Driving Simulation for Corner Case Generation,Lingfeng Zhou; Mohan Jiang; Dequan Wang,,,wcoda2024.txt
+1,2024,paper,Talk to Parallel LiDARs: A Human-LiDAR Interaction Method Based on 3D Visual Grounding,Yuhang Liu; Boyi Sun; Yishuo Wang; Jing Yang; Xingxia Wang; Fei-Yue Wang,,,wcoda2024.txt
+1,2024,paper,RoSA Dataset: Road Construct Zone Segmentation for Autonomous Driving,Jinwoo Kim; Kyounghwan An; Donghwan Lee,,,wcoda2024.txt
+1,2024,paper,A Multimodal Hybrid Late-Cascade Fusion Network for Enhanced 3D Object Detection,Carlo Sgaravatti; Roberto Basla; Riccardo Pieroni; Matteo Corno; Sergio M. Savaresi; Luca Magri; Giacomo Boracchi,,,wcoda2024.txt
+1,2024,session,Organizers,,,,wcoda2024.txt
+1,2024,talk,Organizing committee,Kai Chen (organizer); Ruiyuan Gao (organizer); Lanqing Hong (organizer); Hang Xu (organizer); Xu Jia (organizer); Holger Caesar (organizer); Dengxin Dai (organizer); Bingbing Liu (organizer); Dzmitry Tsishkou (organizer); Songcen Xu (organizer); Chunjing Xu (organizer); Qiang Xu (organizer); Huchuan Lu (organizer); Dit-Yan Yeung (organizer),Organizers,,wcoda2024.txt

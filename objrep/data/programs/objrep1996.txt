@@ -1,0 +1,26 @@
+# Object Representation 1996, held with ECCV 1996
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-61750-7 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-61750-7 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Report on the 1996 International Workshop on Object Representation in Computer Vision | Jean Ponce {Jean Ponce Dblppxjeanponce}; Martial Hebert {Martial Hebert Dblphxmartialhebert}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+From an Intensity Image to 3-D Segmented Descriptions | Mourad Zerroug {Mourad Zerroug Dblpchxecjd}; Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}
+Recovering Generalized Cylinders by Monocular Vision | Patrick Sayd {Patrick Sayd Dblpgbxcjad}; Michel Dhome {Michel Dhome Dblpcaxfgja}; Jean-Marc Lavest {Jean-Marc Lavest Dblpcbxgjji}
+Combinatorial Geometry for Shape Representation and Indexing | Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+Representing Objects Using Topology | Charlie Rothwell {Charlie Rothwell Dblpjfxccg}; Joseph L. Mundy {Joseph L. Mundy Dblpdcxfcjh}; Bill Hoffman {Bill Hoffman Dblpbcxeaji}
+Curvature Based Signatures for Object Description and Recognition | Elli Angelopoulou {Elli Angelopoulou Dblpeixfggg}; James P. Williams {James P. Williams Dblpjaxgicbyc}; Lawrence B. Wolff {Lawrence B. Wolff Dblpjixcjce}
+On 3D Shape Synthesis | Heung-Yeung Shum {Heung-Yeung Shum Dblpsxharryshum}; Martial Hebert {Martial Hebert Dblphxmartialhebert}; Katsushi Ikeuchi {Katsushi Ikeuchi Dblpeexehhb}
+Shape Constancy in Pictorial Relief | Jan J. Koenderink {Jan J. Koenderink Dblpeixfbbf}; Andrea J. van Doorn {Andrea J. van Doorn Dblpjdxdchi}; Chris Christou {Chris Christou Dblpiaxefjj}; Joseph S. Lappin {Joseph S. Lappin Dblpcfxejdg}
+Dimensionality of Illumination Manifolds in Appearance Matching | Shree K. Nayar {Shree K. Nayar Dblpnxshreeknayar}; Hiroshi Murase {Hiroshi Murase Dblpjcxeeie}
+Learning Object Representation form Lighting Variations | Russell Epstein {Russell Epstein Dblphbxcej}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}; Peter N. Belhumeur {Peter N. Belhumeur Dblpbcxfffi}
+Learning Appearance Models for Object Recognition | Arthur R. Pope {Arthur R. Pope Dblpjgxcgee}; David G. Lowe {David G. Lowe Dblpeexiec}
+An Image Oriented CAD Approach | Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}; Philippe Bobet {Philippe Bobet Dblphaxcbdb}; Bart Lamiroy {Bart Lamiroy Dblpfexgccd}; Roger Mohr {Roger Mohr Dblpmxrogermohr}
+An Experimental Comparison of Appearance and Geometric Model Based Recognition | Joseph L. Mundy {Joseph L. Mundy Dblpdcxfcjh}; A. Liu {A. Liu Dblpjixgahe}; Nic Pillow {Nic Pillow Dblpbdxedag}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}; S. Abdallah {S. Abdallah Dblpicxfaee}; Sven Utcke {Sven Utcke Dblpjaxhai}; Shree K. Nayar {Shree K. Nayar Dblpnxshreeknayar}; Charlie Rothwell {Charlie Rothwell Dblpjfxccg}
+Virtualized Reality: Being Mobile in a Visual Scene | Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}; P. J. Narayanan {P. J. Narayanan Dblpnxpjnarayanan}; Peter Rander {Peter Rander Dblpcaxdcdc}
+Generic Shape Learning and Recognition | Alexandre R. J. François {Alexandre R. J. François Dblpdcxgahj}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+A Hybrid Approach to 3D Representation | Nigel Ayoung-Chee {Nigel Ayoung-Chee Dblpegxbedi}; Gregory Dudek {Gregory Dudek Dblpdxgregorydudek}; Frank P. Ferrie {Frank P. Ferrie Dblpfhxehab}
+Finding Pictures of Objects in Large Collections of Images | David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}; Jitendra Malik {Jitendra Malik Dblpfixcjee}; Margaret M. Fleck {Margaret M. Fleck Dblpcgxdgbb}; Hayit Greenspan {Hayit Greenspan Dblpfbxdic}; Thomas K. Leung {Thomas K. Leung Dblpdjxcfjd}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}; Chad Carson {Chad Carson Dblpcbxgdcj}; Christoph Bregler {Christoph Bregler Dblpbxchristophbregler}
+Beyond the Hough Transform: Further Properties of the R-theta Mapping and Their Applications | Mark W. Wright {Mark W. Wright Dblpjixfehe}; Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}; Peter J. Giblin {Peter J. Giblin Dblpfjxbidd}; Robert B. Fisher {Robert B. Fisher Dblpfxrobertbfisher}
+Non-Euclidean Object Representations for Calibration-Free Video Overlay | Kiriakos N. Kutulakos {Kiriakos N. Kutulakos Dblpgexeihf}; James R. Vallino {James R. Vallino Dblpvxjamesrvallino}
+@session Organizers |
+@talk Organizing committee | Jean Ponce {Jean Ponce Dblppxjeanponce} [organizer]; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman} [organizer]; Martial Hebert {Martial Hebert Dblphxmartialhebert} [organizer]

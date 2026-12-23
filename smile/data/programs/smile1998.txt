@@ -1,0 +1,28 @@
+# SMILE 1998, held with ECCV 1998
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-49437-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/3-540-49437-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+CUMULI, PANORAMA, and VANGUARD Project Overview | Roger Mohr {Roger Mohr Dblpmxrogermohr}; R. Buschmann {R. Buschmann Dblpgexdade}; Lutz Falkenhagen {Lutz Falkenhagen Dblpeaxedhd}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Reinhard Koch {Reinhard Koch Dblpffxgfhh}
+Dualizing Scene Reconstruction Algorithms | Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; Gilles Debunne {Gilles Debunne Dblpjjxcae}
+Geometry of Multiple Affine Views | Long Quan {Long Quan Dblpaexfhf}; Yuichi Ohta {Yuichi Ohta Dblpfdxgaia}; Roger Mohr {Roger Mohr Dblpmxrogermohr}
+Tensor Embedding of the Fundamental Matrix | Shai Avidan {Shai Avidan Dblpacxgbh}; Amnon Shashua {Amnon Shashua Dblpehxbejc}
+Optimal Estimation of Matching Constraints | Bill Triggs {Bill Triggs Dblpejxbgcc}
+Matching and Reconstruction from Widely Separated Views | Philip Pritchett {Philip Pritchett Dblpghxebih}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Improving Block-Based Disparity Estimation by Considering the Non-uniform Distribution of the Estimation Error | Lutz Falkenhagen {Lutz Falkenhagen Dblpeaxedhd}; Thomas Wedi {Thomas Wedi Dblpjexdfci}
+Beyond the Epipolar Constraint: Integrating 3D Motion and Structure Estimation | Tomás Brodský {Tomás Brodský Dblphhxehhf}; Cornelia Fermüller {Cornelia Fermüller Dblpfxcorneliafermuller}; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+Multi-Camera Acquisitions for High-Accuracy 3D Reconstruction | Federico Pedersini {Federico Pedersini Dblphixbaah}; Augusto Sarti {Augusto Sarti Dblpbbxbdig}; Stefano Tubaro {Stefano Tubaro Dblpfcxdica}
+Metric 3D Surface Reconstruction from Uncalibrated Image Sequences | Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Reinhard Koch {Reinhard Koch Dblpffxgfhh}; Maarten Vergauwen {Maarten Vergauwen Dblpaixdeji}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Automatic 3D Model Construction for Turn-Table Sequences | Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}; Geoffrey Cross {Geoffrey Cross Dblpdcxfhje}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Geometrically Constrained Structure from Motion: Points on Planes | Richard Szeliski {Richard Szeliski Dblpegxcbig}; Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}
+Euclidean and Affine Structure/Motion for Uncalibrated Cameras from Affine Shape and Subsidiary Information | Gunnar Sparr {Gunnar Sparr Dblpjexbbdi}
+From Ordinal to Euclidean Reconstruction with Partial Scene Calibration | Daphna Weinshall {Daphna Weinshall Dblpjdxbfgi}; P. Anandan {P. Anandan Dblpdexgfjyb}; Michal Irani {Michal Irani Dblpaexdbja}
+Imposing Euclidean Constraints During Self-Calibration Processes | Didier Bondyfalat {Didier Bondyfalat Dblpffxebfh}; Sylvain Bougnoux {Sylvain Bougnoux Dblpiexfaf}
+Interactive 3D Modeling from Multiple Images Using Scene Regularities | Heung-Yeung Shum {Heung-Yeung Shum Dblpsxharryshum}; Richard Szeliski {Richard Szeliski Dblpegxcbig}; Simon Baker {Simon Baker Dblpifxcfdj}; Mei Han {Mei Han Dblpcgxefid}; P. Anandan {P. Anandan Dblpdexgfjyb}
+Integration of Multiple Range Maps through Consistency Processing | Philippe Robert {Philippe Robert Dblpjhxhdg}; Damien Minaud {Damien Minaud Dblpcgxgjhi}
+Fitting Geometrical Deformable Models to Registered Range Images | Stefan Großkopf {Stefan Großkopf Dblpcexbfdg}; Peter Johannes Neugebauer {Peter Johannes Neugebauer Dblpibxbcfd}
+The Use of Reality Models in Augmented Reality Applications | Gudrun Klinker {Gudrun Klinker Dblpkxgudrunklinker}; Didier Stricker {Didier Stricker Dblpacxfehi}; Dirk Reiners {Dirk Reiners Dblpicxdgff}
+Applying Augmented Reality Techniques in the Field of Interactive Collaborative Design | Hagen Schumann {Hagen Schumann Dblpaaxebgi}; Silviu Burtescu {Silviu Burtescu Dblpacxdabj}; Frank Siering {Frank Siering Dblpdcxbcdg}
+A Guided Tour Through Multiview Relations | Theo Moons {Theo Moons Dblpfbxbfhi}
+@session Organizers |
+@talk Organizing committee | Reinhard Koch {Reinhard Koch Dblpffxgfhh} [organizer]; Luc Van Gool {Luc Van Gool Dblpgbxfabh} [organizer]

@@ -1,0 +1,32 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ali-youssef-dblpbihxhidjye, dblp: "187/7839-4"}
+  - {id: name:aron-monszpart-dblpbfgxigdi, dblp: "156/8638"}
+  - {id: name:axel-barroso-laguna-dblpdeixjbdj, dblp: "348/9139"}
+  - {id: name:chiara-di-vece-dblpcahxffjb, dblp: "207/5591"}
+  - {id: name:danail-stoyanov-dblpfdxdfed, dblp: "53/3543"}
+  - {id: name:daniel-olmeda-reino-dblpchgxgabc, dblp: "276/6012"}
+  - {id: name:daniyar-turmukhambetov-dblpbgjxejcj, dblp: "169/4929"}
+  - {id: name:eric-brachmann-dblpbbhxjgij, dblp: "117/9689"}
+  - {id: name:fei-xue-dblpdbxbiii, dblp: "31/1888"}
+  - {id: name:filipe-gaspar-dblpjfxigjh, dblp: "95/8697"}
+  - {id: name:francisco-vasconcelos-dblpiaxjiib, dblp: "80/9881"}
+  - {id: name:gabriel-j-brostow-dblpebxcib, dblp: "41/281"}
+  - {id: name:guillermo-garcia-hernando-dblpbgfxbhje, dblp: "165/1794"}
+  - {id: name:ignas-budvytis-dblpaixijdj, dblp: "08/8939"}
+  - {id: name:rema-daher-dblpcfcxffej, dblp: "252/5549"}
+  - {id: name:roberto-cipolla-dblpcxrobertocipolla, dblp: "c/RobertoCipolla"}
+  - {id: name:sierra-bonilla-dblpdhfxbhid, dblp: "375/1783"}
+  - {id: name:sophia-bano-dblpbfjxdicf, dblp: "159/3825"}
+  - {id: name:victor-adrian-prisacariu-dblpdjxigbg, dblp: "39/8616"}
+  - {id: name:xinwei-ju-dblpdchxgehi, dblp: "327/6478"}

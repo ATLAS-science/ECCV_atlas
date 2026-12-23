@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Detect Fake with Fake: Leveraging Synthetic Data-Driven Representation for Synthetic Image Detection,Hina Otake; Yoshihiro Fukuhara; Yoshiki Kubotani; Shigeo Morishima,,,twyn2024.txt
+1,2024,paper,Incremental and Decremental Continual Learning for Privacy-Preserving Video Recognition,Lorenzo Caselli; Simone Magistri; Tommaso Bianconcini; Andrea Benericetti; Douglas Coimbra de Andrade; Andrew D. Bagdanov,,,twyn2024.txt
+1,2024,paper,Exploring Strengths and Weaknesses of Super-Resolution Attack in Deepfake Detection,Davide Alessandro Coccomini; Roberto Caldelli; Fabrizio Falchi; Claudio Gennaro; Giuseppe Amato,,,twyn2024.txt
+1,2024,paper,Are CLIP Features All You Need for Universal Synthetic Image Origin Attribution?,Dario Cioni; Christos Tzelepis; Lorenzo Seidenari; Ioannis Patras,,,twyn2024.txt
+1,2024,paper,GLoFool: Global Enhancements and Local Perturbations to Craft Adversarial Images,Mirko Agarla; Andrea Cavallaro,,,twyn2024.txt
+1,2024,paper,Evolution of Detection Performance Throughout the Online Lifespan of Synthetic Images,Dimitrios Karageorgiou; Quentin Bammey; Valentin Porcellini; Bertrand Goupil; Denis Teyssou; Symeon Papadopoulos,,,twyn2024.txt
+1,2024,paper,Your Diffusion Model is an Implicit Synthetic Image Detector,Xi Wang; Vicky Kalogeiton,,,twyn2024.txt
+1,2024,paper,The Phantom Menace: Unmasking Privacy Leakages in Vision-Language Models,Simone Caldarella; Massimiliano Mancini; Elisa Ricci; Rahaf Aljundi,,,twyn2024.txt
+1,2024,session,Organizers,,,,twyn2024.txt
+1,2024,talk,Organizing committee,Jacopo Bonato (organizer); Luigi Sabetta (organizer); Marco Cotogni (organizer); Lorenzo Baraldi (organizer); Samuele Poppi (organizer); Sara Sarto (organizer),Organizers,,twyn2024.txt

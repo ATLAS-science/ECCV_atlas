@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Hierarchical Late Fusion for Concept Detection in Videos,Sabin Tiberius Strat; Alexandre Benoît; Hervé Bredin; Georges Quénot; Patrick Lambert,,,infofusion2012.txt
+1,2012,paper,Fast and Adaptive Deep Fusion Learning for Detecting Visual Objects,Nikolaos D. Doulamis; Anastasios D. Doulamis,,,infofusion2012.txt
+1,2012,paper,Hybrid Pooling Fusion in the BoW Pipeline,Marc T. Law; Nicolas Thome; Matthieu Cord,,,infofusion2012.txt
+1,2012,paper,Joint Sparsity-Based Robust Multimodal Biometrics Recognition,Sumit Shekhar; Vishal M. Patel; Nasser M. Nasrabadi; Rama Chellappa,,,infofusion2012.txt
+1,2012,paper,GPS-Based Multi-viewpoint Integration for Anticipative Scene Analysis,Kohji Kamejima,,,infofusion2012.txt
+1,2012,paper,"Fusion of Speech, Faces and Text for Person Identification in TV Broadcast",Hervé Bredin; Johann Poignant; Makarand Tapaswi; Guillaume Fortier; Viet Bac Le; Thibault Napoléon; Hua Gao; Claude Barras; Sophie Rosset; Laurent Besacier; Jakob Verbeek; Georges Quénot; Frédéric Jurie; Hazim Kemal Ekenel,,,infofusion2012.txt
+1,2012,paper,Explicit Performance Metric Optimization for Fusion-Based Video Retrieval,Ilseo Kim; Sangmin Oh; Byungki Byun; A. G. Amitha Perera; Chin-Hui Lee,,,infofusion2012.txt
+1,2012,paper,Unsupervised Classemes,Claudio Cusano; Riccardo Satta; Simone Santini,,,infofusion2012.txt
+1,2012,paper,A Benchmarking Campaign for the Multimodal Detection of Violent Scenes in Movies,Claire-Hélène Demarty; Cédric Penet; Guillaume Gravier; Mohammad Soleymani,,,infofusion2012.txt
+1,2012,paper,A Selective Weighted Late Fusion for Visual Concept Recognition,Ningning Liu; Emmanuel Dellandréa; Chao Zhu; Charles-Edmond Bichot; Liming Chen,,,infofusion2012.txt
+1,2012,paper,Fusion of Multiple Visual Cues for Visual Saliency Extraction from Wearable Camera Settings with Strong Motion,Hugo Boujut; Jenny Benois-Pineau; Rémi Mégret,,,infofusion2012.txt
+1,2012,paper,Enhancing Semantic Features with Compositional Analysis for Scene Recognition,Miriam Redi; Bernard Mérialdo,,,infofusion2012.txt
+1,2012,paper,Object Reading: Text Recognition for Object Recognition,Sezer Karaoglu; Jan C. van Gemert; Theo Gevers,,,infofusion2012.txt
+1,2012,paper,Bayesian Multimodal Fusion in Forensic Applications,Virginia Fernandez Arguedas; Qianni Zhang; Ebroul Izquierdo,,,infofusion2012.txt
+1,2012,session,Organizers,,,,infofusion2012.txt
+1,2012,talk,Organizing committee,Jenny Benois-Pineau (organizer); Georges Quénot (organizer); Tomas Piatrik (organizer); Bogdan Ionescu (organizer),Organizers,,infofusion2012.txt

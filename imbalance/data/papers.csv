@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,A Machine Learning Approach to Assess Student Group Collaboration Using Individual Level Behavioral Cues,Anirudh Som; Sujeong Kim; Bladimir Lopez-Prado; Svati Dhamija; Nonye Alozie; Amir Tamrakar,,,imbalance2020.txt
+1,2020,paper,Remix: Rebalanced Mixup,Hsin-Ping Chou; Shih-Chieh Chang; Jia-Yu Pan; Wei Wei; Da-Cheng Juan,,,imbalance2020.txt
+1,2020,paper,Generalized Many-Way Few-Shot Video Classification,Yongqin Xian; Bruno Korbar; Matthijs Douze; Bernt Schiele; Zeynep Akata; Lorenzo Torresani,,,imbalance2020.txt
+1,2020,paper,GAN-Based Anomaly Detection In Imbalance Problems,Junbong Kim; Kwanghee Jeong; Hyomin Choi; Kisung Seo,,,imbalance2020.txt
+1,2020,paper,Active Class Incremental Learning for Imbalanced Datasets,Eden Belouadah; Adrian Popescu; Umang Aggarwal; Léo Saci,,,imbalance2020.txt
+1,2020,paper,Knowledge Distillation for Multi-task Learning,Wei-Hong Li; Hakan Bilen,,,imbalance2020.txt
+1,2020,paper,Mitigating Dataset Imbalance via Joint Generation and Classification,Aadarsh Sahoo; Ankit Singh; Rameswar Panda; Rogério Schmidt Feris; Abir Das,,,imbalance2020.txt
+1,2020,session,Organizers,,,,imbalance2020.txt
+1,2020,talk,Organizing committee,Sinan Kalkan (organizer); Emre Akbas (organizer); Nuno Vasconcelos (organizer); Kemal Oksuz (organizer); Baris Can Cam (organizer),Organizers,,imbalance2020.txt

@@ -1,0 +1,5 @@
+# IALOW 2018, held with ECCV 2018
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: the pages read here name no papers of this workshop, and no book known here has them.
+@session Organizers |
+@talk Organizing committee | Erik Rodner {Erik Rodner Dblpjaxfeci} [organizer]; Alexander Freytag {Alexander Freytag Dblpbbjxbegf} [organizer]; Vittorio Ferrari {Vittorio Ferrari Dblpbgxdgai} [organizer]; Mario Fritz {Mario Fritz Dblpahxfhab} [organizer]; Uwe Franke {Uwe Franke Dblpfgxcaif} [organizer]; Terrance E. Boult {Terrance E. Boult Dblpaixgefi} [organizer]; Juergen Gall {Juergen Gall Dblpbdxgjca} [organizer]; Walter Scheirer {Walter Scheirer Dblpeehxadbg} [organizer]; Angela Yao {Angela Yao Dblpgexieie} [organizer]

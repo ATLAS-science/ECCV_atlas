@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,"Face Recognition from Multiple Stylistic Sketches: Scenarios, Datasets, and Evaluation",Chunlei Peng; Nannan Wang; Xinbo Gao; Jie Li,,,sketches2016.txt
+1,2016,paper,Instance-Level Coupled Subspace Learning for Fine-Grained Sketch-Based Image Retrieval,Peng Xu; Qiyue Yin; Yonggang Qi; Yi-Zhe Song; Zhanyu Ma; Liang Wang; Jun Guo,,,sketches2016.txt
+1,2016,paper,IIIT-CFW: A Benchmark Database of Cartoon Faces in the Wild,Ashutosh Mishra; Shyam Nandan Rai; Anand Mishra; C. V. Jawahar,,,sketches2016.txt
+1,2016,paper,Identifying Emotions Aroused from Paintings,Xin Lu; Neela Sawant; Michelle G. Newman; Reginald B. Adams Jr.; James Z. Wang; Jia Li,,,sketches2016.txt
+1,2016,paper,Fast Face Sketch Synthesis via KD-Tree Search,Yuqian Zhang; Nannan Wang; Shengchuan Zhang; Jie Li; Xinbo Gao,,,sketches2016.txt
+1,2016,session,Organizers,,,,sketches2016.txt
+1,2016,talk,Organizing committee,Yi-Zhe Song (organizer); John Collomosse (organizer); Metin Sezgin (organizer); James Z. Wang (organizer),Organizers,,sketches2016.txt

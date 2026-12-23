@@ -1,0 +1,12 @@
+# Spontaneous Facial Behavior 2014, held with ECCV 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Statistically Learned Deformable Eye Models | Joan Alabort-i-Medina {Joan Alabort-i-Medina Dblpbchxgbbc}; Bingqing Qu {Bingqing Qu Dblpbdcxhgic}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}
+Quantifying Micro-expressions with Constraint Local Model and Local Binary Pattern | Wen-Jing Yan {Wen-Jing Yan Dblpdcxdeab}; Sujing Wang {Sujing Wang Dblpcajxhcbi}; Yu-Hsin Chen {Yu-Hsin Chen Dblpccxejgd}; Guoying Zhao {Guoying Zhao Dblpdfxibe}; Xiaolan Fu {Xiaolan Fu Dblpccxcaja}
+Audiovisual Conflict Detection in Political Debates | Yannis Panagakis {Yannis Panagakis Dblpjjxidah}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Analysing User Visual Implicit Feedback in Enhanced TV Scenarios | Ioan Marius Bilasco {Ioan Marius Bilasco Dblpbxioanmariusbilasco}; Adel Lablack {Adel Lablack Dblpgixfded}; Afifa Dahmane {Afifa Dahmane Dblphfxiieb}; Taner Danisman {Taner Danisman Dblpchxjde}
+Micro-Expression Recognition Using Robust Principal Component Analysis and Local Spatiotemporal Directional Features | Sujing Wang {Sujing Wang Dblpcajxhcbi}; Wen-Jing Yan {Wen-Jing Yan Dblpdcxdeab}; Guoying Zhao {Guoying Zhao Dblpdfxibe}; Xiaolan Fu {Xiaolan Fu Dblpccxcaja}; Chunguang Zhou {Chunguang Zhou Dblpaixcig}
+@session Organizers |
+@talk Organizing committee | Guoying Zhao {Guoying Zhao Dblpdfxibe} [organizer]; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif} [organizer]; Matti Pietikäinen {Matti Pietikäinen Dblpjfxejff} [organizer]; Maja Pantic {Maja Pantic Dblppxmajapantic} [organizer]

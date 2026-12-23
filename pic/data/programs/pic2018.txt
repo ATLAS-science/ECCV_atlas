@@ -1,0 +1,12 @@
+# PIC 2018, held with ECCV 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11012-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Semantically Selective Augmentation for Deep Compact Person Re-Identification | Víctor Ponce-López {Víctor Ponce-López Dblpbdhxiaji}; Tilo Burghardt {Tilo Burghardt Dblpbfhxdgbc}; Sion L. Hannuna {Sion L. Hannuna Dblpefxebdj}; Dima Damen {Dima Damen Dblpjfxdgbi}; Alessandro Masullo {Alessandro Masullo Dblpccaxfehg}; Majid Mirmehdi {Majid Mirmehdi Dblphjxcdhf}
+Recognizing People in Blind Spots Based on Surrounding Behavior | Kensho Hara {Kensho Hara Dblpbeexbdje}; Hirokatsu Kataoka {Hirokatsu Kataoka Dblpbcixhfcc}; Masaki Inaba {Masaki Inaba Dblpbccxgaci}; Kenichi Narioka {Kenichi Narioka Dblpchxbabh}; Yutaka Satoh {Yutaka Satoh Dblpfhxbhgf}
+Visual Relationship Prediction via Label Clustering and Incorporation of Depth Information | Hsuan-Kung Yang {Hsuan-Kung Yang Dblpcbfxdedi}; An-Chieh Cheng {An-Chieh Cheng Dblpcaixahhc}; Kuan-Wei Ho {Kuan-Wei Ho Dblpcchxdbae}; Tsu-Jui Fu {Tsu-Jui Fu Dblpcbixfdgg}; Chun-Yi Lee {Chun-Yi Lee Dblpdgxdggi}
+Human-Centric Visual Relation Segmentation Using Mask R-CNN and VTransE | Fan Yu {Fan Yu Dblpcfxeabbyd}; Xin Tan {Xin Tan Dblpijxgebd}; Tongwei Ren {Tongwei Ren Dblpjgxeafa}; Gangshan Wu {Gangshan Wu Dblphixbbcd}
+Learning Spatiotemporal 3D Convolution with Video Order Self-supervision | Tomoyuki Suzuki {Tomoyuki Suzuki Dblpbcfxiddg}; Takahiro Itazuri {Takahiro Itazuri Dblpcaexeahb}; Kensho Hara {Kensho Hara Dblpbeexbdje}; Hirokatsu Kataoka {Hirokatsu Kataoka Dblpbcixhfcc}
+@session Organizers |
+@talk Organizing committee | Si Liu [organizer]; Jiashi Feng {Jiashi Feng Dblpfgxichi} [organizer]; Jizhong Han {Jizhong Han Dblphcxgidh} [organizer]; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan} [organizer]; Yao Sun {Yao Sun Dblpgcxgiegye} [organizer]; Yue Liao {Yue Liao Dblpcbaxaadd} [organizer]; Lejian Ren {Lejian Ren Dblpbjgxhjhe} [organizer]; Guanghui Ren {Guanghui Ren Dblpecxchah} [organizer]

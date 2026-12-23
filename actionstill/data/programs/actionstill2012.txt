@@ -1,0 +1,10 @@
+# Actions in Still Images 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33885-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Collective Activity Localization with Contextual Spatial Pyramid | Shigeyuki Odashima {Shigeyuki Odashima Dblpgixbaaai}; Masamichi Shimosaka {Masamichi Shimosaka Dblpfexdfeh}; Takuhiro Kaneko {Takuhiro Kaneko Dblpbbjxbgcd}; Rui Fukui {Rui Fukui Dblpcgxhadb}; Tomomasa Sato {Tomomasa Sato Dblpdcxdgee}
+Viewpoint Invariant Collective Activity Recognition with Relative Action Context | Takuhiro Kaneko {Takuhiro Kaneko Dblpbbjxbgcd}; Masamichi Shimosaka {Masamichi Shimosaka Dblpfexdfeh}; Shigeyuki Odashima {Shigeyuki Odashima Dblpgixbaaai}; Rui Fukui {Rui Fukui Dblpcgxhadb}; Tomomasa Sato {Tomomasa Sato Dblpdcxdgee}
+On Recognizing Actions in Still Images via Multiple Features | Fadime Sener {Fadime Sener Dblpbbjxbejh}; Cagdas Bas {Cagdas Bas Dblpbbjxbfjd}; Nazli Ikizler-Cinbis {Nazli Ikizler-Cinbis Dblpagxigbb}
+@session Organizers |
+@talk Organizing committee | Vittorio Ferrari {Vittorio Ferrari Dblpbgxdgai} [organizer]; Ivan Laptev {Ivan Laptev Dblpebxbife} [organizer]; Josef Sivic {Josef Sivic Dblphbxfaag} [organizer]; Bangpeng Yao {Bangpeng Yao Dblpcgxghfb} [organizer]

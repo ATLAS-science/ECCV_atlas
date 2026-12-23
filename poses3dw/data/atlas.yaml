@@ -1,0 +1,23 @@
+# Settings of the 3DPW atlas. It has no repository of its own: it lives in
+# the folder poses3dw/ of the ECCV atlas, and its page is docs/poses3dw/
+# (build: ATLAS_SUB=poses3dw). Made by tools/import_workshops.py.
+id: poses3dw
+short: "3DPW"
+name: "3D Poses in the Wild Challenge Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ECCV_atlas
+site: https://atlas-science.github.io/ECCV_atlas/poses3dw/
+intro: >-
+  Every circle is a person who took part in 3DPW, the 3D Poses in the Wild Challenge Workshop.
+  It is about the 3D pose of people outdoors.
+  It was held together with ECCV, the European Conference on Computer Vision (2020), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

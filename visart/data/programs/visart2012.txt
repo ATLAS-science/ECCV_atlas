@@ -1,0 +1,15 @@
+# VISART 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+PHOG-Derived Aesthetic Measures Applied to Color Photographs of Artworks, Natural Scenes and Objects | Christoph Redies {Christoph Redies Dblphdxjefh}; Seyed Ali Amirshahi {Seyed Ali Amirshahi Dblpbbjxbfef}; Michael Koch {Michael Koch Dblpjjxgfjjyd}; Joachim Denzler {Joachim Denzler Dblpdxjoachimdenzler}
+Wehrli 2.0: An Algorithm for "Tidying up Art" | Nikolai Ufer {Nikolai Ufer Dblpbbjxbefg}; Mohamed Souiai {Mohamed Souiai Dblpbbjxbejg}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+Feature Vector Definition for a Decision Tree Based Craquelure Identification in Old Paintings | Joanna Gancarczyk {Joanna Gancarczyk Dblpdixjdii}
+Computer-Aided Reclamation of Lost Art | Maria Lena Demetriou {Maria Lena Demetriou Dblpbbjxbeja}; Jon Yngve Hardeberg {Jon Yngve Hardeberg Dblpjcxfheb}; Gabriel Adelmann {Gabriel Adelmann Dblpbbjxbeie}
+Evaluation of Digital Inpainting Quality in the Context of Artwork Restoration | Alexandra Ioana Oncu {Alexandra Ioana Oncu Dblpbbjxbfcf}; Ferdinand Deger {Ferdinand Deger Dblpajxjdjg}; Jon Yngve Hardeberg {Jon Yngve Hardeberg Dblpjcxfheb}
+Shaping Art with Art: Morphological Analysis for Investigating Artistic Reproductions | Juan Antonio Monroy Kuhn {Juan Antonio Monroy Kuhn Dblpgcxihea}; Peter Bell {Peter Bell Dblpcfbxedgj}; Björn Ommer {Björn Ommer Dblpbbxeaji}
+Artificial Mosaics with Irregular Tiles Based on Gradient Vector Flow | Sebastiano Battiato {Sebastiano Battiato Dblpbxsbattiato}; Alfredo Milone {Alfredo Milone Dblpbbjxbegd}; Giovanni Puglisi {Giovanni Puglisi Dblpcdxfibd}
+Identification of Illustrators | Fadime Sener {Fadime Sener Dblpbbjxbejh}; Nermin Samet {Nermin Samet Dblpbbjxbeei}; Pinar Duygulu Sahin {Pinar Duygulu Sahin Dblpbgxejad}
+@session Organizers |
+@talk Organizing committee | João Paulo Costeira {Joao Paulo Costeira Dblpbaxiih} [organizer]; Gustavo Carneiro {Gustavo Carneiro Dblpfdxdgaj} [organizer]; Nuno Pinho da Silva {Nuno Pinho da Silva Dblpcjxgdd} [organizer]; Alessio Del Bue {Alessio Del Bue Dblphdxgbbh} [organizer]

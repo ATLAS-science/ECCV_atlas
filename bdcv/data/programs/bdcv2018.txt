@@ -1,0 +1,18 @@
+# Brain-Driven Computer Vision 2018, held with ECCV 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11015-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-11009-3 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Recent Advances at the Brain-Driven Computer Vision Workshop 2018 | Simone Palazzo {Simone Palazzo Dblpegxbbedb}; Isaak Kavasidis {Isaak Kavasidis Dblpeexjiaj}; Dimitris Kastaniotis {Dimitris Kastaniotis Dblpbcdxijha}; Stavros I. Dimitriadis {Stavros Dimitriadis Dblpiaxiddi}
+CapsuleGAN: Generative Adversarial Capsule Network | Ayush Jaiswal {Ayush Jaiswal Dblpbgaxgaca}; Wael AbdAlmageed {Wael AbdAlmageed Dblpjjxccc}; Yue Wu {Yue Wu Dblpebxfjhjyb}; Premkumar Natarajan {Premkumar Natarajan Dblpeaxcdgc}
+Navigational Affordance Cortical Responses Explained by Scene-Parsing Model | Kshitij Dwivedi {Kshitij Dwivedi Dblpcdexaagf}; Gemma Roig {Gemma Roig Dblpfixjgag}
+A Context-Aware Capsule Network for Multi-label Classification | Sameera Ramasinghe {Sameera Ramasinghe Dblpbibxefbe}; C. D. Athuraliya {C. D. Athuraliya Dblpccixhjig}; Salman H. Khan {Salman H. Khan Dblpdcxbbfdfyb}
+Brain-Inspired Robust Delineation Operator | Nicola Strisciuglio {Nicola Strisciuglio Dblpbdgxaccb}; George Azzopardi {George Azzopardi Dblpicxjfbe}; Nicolai Petkov {Nicolai Petkov Dblppxnicolaipetkov}
+Understanding Fake Faces | Ryota Natsume {Ryota Natsume Dblpcbixffcc}; Kazuki Inoue {Kazuki Inoue Dblpedxdifg}; Yoshihiro Fukuhara {Yoshihiro Fukuhara Dblpcaexeaih}; Shintaro Yamamoto {Shintaro Yamamoto Dblpbcgxafge}; Shigeo Morishima {Shigeo Morishima Dblpgaxecfe}; Hirokatsu Kataoka {Hirokatsu Kataoka Dblpbcixhfcc}
+Characterization of Visual Object Representations in Rat Primary Visual Cortex | Sebastiano Vascon {Sebastiano Vascon Dblpbddxjfbd}; Ylenia Parin {Ylenia Parin Dblpccixgiej}; Eis Annavini {Eis Annavini Dblpccixghdh}; Mattia D'Andola {Mattia D'Andola Dblpbffxfiad}; Davide Zoccolan {Davide Zoccolan Dblpbffxcead}; Marcello Pelillo {Marcello Pelillo Dblpecxbhef}
+Learning Event Representations by Encoding the Temporal Context | Catarina Dias {Catarina Dias Dblpccdxdafh}; Mariella Dimiccoli {Mariella Dimiccoli Dblpigxhfjf}
+Decoding Generic Visual Representations from Human Brain Activity Using Machine Learning | Angeliki Papadimitriou {Angeliki Papadimitriou Dblpcdaxdhce}; Nikolaos Passalis {Nikolaos Passalis Dblpbggxfbig}; Anastasios Tefas {Anastasios Tefas Dblpccxgjej}
+EmoP3D: A Brain Like Pyramidal Deep Neural Network for Emotion Recognition | Emanuel Di Nardo {Emanuel Di Nardo Dblpbjixjebc}; Alfredo Petrosino {Alfredo Petrosino Dblpcaxdbef}; Ihsan Ullah {Ihsan Ullah Dblpddxheffyc}
+Subitizing with Variational Autoencoders | Rijnder Wever {Rijnder Wever Dblpccfxefab}; Tom F. H. Runia {Tom F. H. Runia Dblpcbfxffbh}
+@session Organizers |
+@talk Organizing committee | Simone Palazzo {Simone Palazzo Dblpegxbbedb} [organizer]; Isaak Kavasidis {Isaak Kavasidis Dblpeexjiaj} [organizer]; Dimitris Kastaniotis {Dimitris Kastaniotis Dblpbcdxijha} [organizer]; Stavros Dimitriadis {Stavros Dimitriadis Dblpiaxiddi} [organizer]

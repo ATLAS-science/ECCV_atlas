@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Towards Multimodal In-context Learning for Vision and Language Models,Sivan Doveh; Shaked Perek; Muhammad Jehanzeb Mirza; Wei Lin; Amit Alfassy; Assaf Arbelle; Shimon Ullman; Leonid Karlinsky,,,mmagents2024.txt
+1,2024,session,Organizers,,,,mmagents2024.txt
+1,2024,talk,Organizing committee,Zane Durante (organizer); Ehsan Adeli (organizer); Juan Carlos Niebles (organizer); Naoki Wake (organizer); Bidipta Sarkar (organizer); Ran Gong (organizer); Jae Sung Park (organizer); Yejin Choi (organizer); Fei-Fei Li (organizer); Qiuyuan Huang (organizer),Organizers,,mmagents2024.txt
+2,2026,session,Organizers,,,,mmagents2026.txt
+2,2026,talk,Organizing committee,Piper Wolters (organizer),Organizers,,mmagents2026.txt

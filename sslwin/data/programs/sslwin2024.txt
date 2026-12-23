@@ -1,0 +1,5 @@
+# SSL-WIN 2024, held with ECCV 2024
+# source: https://link.springer.com/book/10.1007/978-3-031-91569-7 (read 2026-12-23)
+# GAP: the pages read here name no papers of this workshop, and no book known here has them.
+@session Organizers |
+@talk Organizing committee | Michael Dorkenwald {Michael Dorkenwald Dblpchcxajfb} [organizer]; Mert Bulent Sariyildiz {Mert Bulent Sariyildiz Dblpcehxjdgc} [organizer]; Christian Rupprecht {Christian Rupprecht Dblphgxheeyb} [organizer]; Hilde Kuehne {Hilde Kuehne Dblpefxejgd} [organizer]; Serge Belongie {Serge Belongie Dblpbxsjbelongie} [organizer]

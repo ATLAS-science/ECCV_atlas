@@ -1,0 +1,54 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,paper,An Incremental Learning Algorithm for Face Recognition,Oscar Déniz; Modesto Castrillón-Santana; Javier Lorenzo-Navarro; Mario Hernández-Tejera,,,bioaw2002.txt
+1,2002,paper,Face Recognition Based on ICA Combined with FLD,Juneho Yi; Jongsun Kim; Jongmoo Choi; JungHyun Han; Eunseok Lee,,,bioaw2002.txt
+1,2002,paper,Understanding Iconic Image-Based Face Biometrics,Massimo Tistarelli; Andrea Lagorio; Enrico Grosso,,,bioaw2002.txt
+1,2002,paper,Fusion of LDA and PCA for Face Verification,Gian Luca Marcialis; Fabio Roli,,,bioaw2002.txt
+1,2002,paper,Complex Filters Applied to Fingerprint Images Detecting Prominent Symmetry Points Used for Alignment,Kenneth Nilsson; Josef Bigun,,,bioaw2002.txt
+1,2002,paper,Fingerprint Matching Using Feature Space Correlation,Arun Ross; James Reisman; Anil K. Jain,,,bioaw2002.txt
+1,2002,paper,Fingerprint Minutiae: A Constructive Definition,Ruud M. Bolle; Andrew W. Senior; Nalini K. Ratha; Sharath Pankanti,,,bioaw2002.txt
+1,2002,paper,Pseudo-entropy Similarity for Human Biometrics,Leonid Kompanets; Janusz Bobulski; Roman Wyrzykowski,,,bioaw2002.txt
+1,2002,paper,Mental Characteristics of Person as Basic Biometrics,Tetiana Valchuk; Roman Wyrzykowski; Leonid Kompanets,,,bioaw2002.txt
+1,2002,paper,Detection of Frontal Faces in Video Streams,Modesto Castrillón-Santana; Javier Lorenzo-Navarro; Jorge Cabrera-Gámez; Mario Hernández-Tejera; J. Méndez Rodríguez,,,bioaw2002.txt
+1,2002,paper,Genetic Model Optimization for Hausdorff Distance-Based Face Localization,Klaus J. Kirchberg; Oliver Jesorsky; Robert Frischholz,,,bioaw2002.txt
+1,2002,paper,Coarse to Fine Face Detection Based on Skin Color Adaption,Hichem Sahbi; Nozha Boujemaa,,,bioaw2002.txt
+1,2002,paper,Robust Face Recognition Using Dynamic Space Warping,Hichem Sahbi; Nozha Boujemaa,,,bioaw2002.txt
+1,2002,paper,Subspace Classification for Face Recognition,Raffaele Cappelli; Dario Maio; Davide Maltoni,,,bioaw2002.txt
+1,2002,paper,Gait Appearance for Recognition,L. Lee; W. Eric L. Grimson,,,bioaw2002.txt
+1,2002,paper,View-invariant Estimation of Height and Stride for Gait Recognition,Chiraz BenAbdelkader; Ross Cutler; Larry S. Davis,,,bioaw2002.txt
+1,2002,paper,Improvement of On-line Signature Verification System Robust to Intersession Variability,Masato Kawamoto; Takayuki Hamamoto; Seiichiro Hangai,,,bioaw2002.txt
+1,2002,paper,Biometric Identification in Forensic Cases According to the Bayesian Approach,Joaquin Gonzalez-Rodriguez; Julian Fiérrez-Aguilar; Javier Ortega-Garcia; Jose Juan Lucena-Molina,,,bioaw2002.txt
+1,2002,paper,A New Quadratic Classifier Applied to Biometric Recognition,Carlos E. Thomaz; Duncan Fyfe Gillies; Raul Queiroz Feitosa,,,bioaw2002.txt
+1,2002,session,Organizers,,,,bioaw2002.txt
+1,2002,talk,Organizing committee,Massimo Tistarelli (organizer); Josef Bigun (organizer); Anil K. Jain (organizer),Organizers,,bioaw2002.txt
+2,2004,paper,Face Recognition Based on Locally Salient ICA Information,Jongsun Kim; Jongmoo Choi; Juneho Yi,,,bioaw2004.txt
+2,2004,paper,Pose Invariant Face Recognition Under Arbitrary Unknown Lighting Using Spherical Harmonics,Lei Zhang; Dimitris Samaras,,,bioaw2004.txt
+2,2004,paper,Biometric Face Authentication Using Pixel-Based Weak Classifiers,Sébastien Marcel; Yann Rodriguez,,,bioaw2004.txt
+2,2004,paper,Null Space Approach of Fisher Discriminant Analysis for Face Recognition,Wei Liu; Yunhong Wang; Stan Z. Li; Tieniu Tan,,,bioaw2004.txt
+2,2004,paper,Statistical Learning of Evaluation Function for ASM/AAM Image Alignment,Xiangsheng Huang; Stan Z. Li; Yangsheng Wang,,,bioaw2004.txt
+2,2004,paper,Towards a Robust Face Detector,Loris Nanni; Annalisa Franco; Raffaele Cappelli,,,bioaw2004.txt
+2,2004,paper,Automatic Detection of the Optimal Acceptance Threshold in a Face Verification System,Raquel Montes Diez; Cristina Conde; Enrique Cabello,,,bioaw2004.txt
+2,2004,paper,Registration and Modeling of Elastic Deformations of Fingerprints,Sergey Novikov; Oleg Ushmaev,,,bioaw2004.txt
+2,2004,paper,Benchmarking of Fingerprint Sensors,Wei-Yun Yau; Tai Pang Chen; Peter Morguet,,,bioaw2004.txt
+2,2004,paper,Detecting Liveness in Fingerprint Scanners Using Wavelets: Results of the Test Dataset,Stephanie A. C. Schuckers; Aditya Abhyankar,,,bioaw2004.txt
+2,2004,paper,Fingerprint Distortion Measurement,Henning Lorch; Peter Morguet; Hartmut Schröder,,,bioaw2004.txt
+2,2004,paper,Study of the Distinctiveness of Level 2 and Level 3 Features in Fragmentary Fingerprint Comparison,Krzysztof Kryszczuk; Patrice Morier; Andrzej Drygajlo,,,bioaw2004.txt
+2,2004,paper,Biometric Sensor Interoperability: A Case Study in Fingerprints,Arun Ross; Anil K. Jain,,,bioaw2004.txt
+2,2004,paper,Efficient Fingerprint Image Enhancement for Mobile Embedded Systems,Jiansheng Chen; Yiu Sang Moon; K. F. Fong,,,bioaw2004.txt
+2,2004,paper,Capacity and Examples of Template-Protecting Biometric Authentication Systems,Pim Tuyls; Jasper Goseling,,,bioaw2004.txt
+2,2004,paper,Toward Ubiquitous Acceptance of Biometric Authentication: Template Protection Techniques,Madalina Baltatu; Rosalia D'Alessandro; Roberta D'Amico,,,bioaw2004.txt
+2,2004,paper,Approximate Confidence Intervals for Estimation of Matching Error Rates of Biometric Identification Devices,Travis J. Atkinson; Michael E. Schuckers,,,bioaw2004.txt
+2,2004,paper,Architectures for Biometric Match-on-Token Solutions,Raul Sánchez-Reillo; Judith Liu-Jimenez; Luis Entrena,,,bioaw2004.txt
+2,2004,paper,A Secure Protocol for Data Hiding in Compressed Fingerprint Images,Nalini K. Ratha; Miguel A. Figueroa-Villanueva; Jonathan H. Connell; Ruud M. Bolle,,,bioaw2004.txt
+2,2004,paper,Palmprint Authentication System for Civil Applications,David Zhang; Guangming Lu; Adams Wai-Kin Kong; Michael Wong,,,bioaw2004.txt
+2,2004,paper,Writer Identification Using Finger-Bend in Writing Signature,Seiichiro Hangai; Takeshi Higuchi,,,bioaw2004.txt
+2,2004,paper,3D Finger Biometrics,Damon L. Woodard; Patrick J. Flynn,,,bioaw2004.txt
+2,2004,paper,Eye Movements in Biometrics,Pawel Kasprowski; Józef Ober,,,bioaw2004.txt
+2,2004,paper,"Integrating Faces, Fingerprints, and Soft Biometric Traits for User Recognition",Anil K. Jain; Karthik Nandakumar; Xiaoguang Lu; Unsang Park,,,bioaw2004.txt
+2,2004,paper,Robust Encoding of Local Ordinal Measures: A General Framework of Iris Recognition,Zhenan Sun; Tieniu Tan; Yunhong Wang,,,bioaw2004.txt
+2,2004,paper,A Novel Digitizing Pen for the Analysis of Pen Pressure and Inclination in Handwriting Biometrics,Christian Hook; Jürgen Kempf; Georg Scharfenberg,,,bioaw2004.txt
+2,2004,paper,An Off-line Signature Verification System Based on Fusion of Local and Global Information,Julian Fiérrez-Aguilar; N. Alonso-Hermira; G. Moreno-Marquez; Javier Ortega-Garcia,,,bioaw2004.txt
+2,2004,paper,Fingerprint Verification by Decision-Level Fusion of Optical and Capacitive Sensors,Gian Luca Marcialis; Fabio Roli,,,bioaw2004.txt
+2,2004,paper,Fusion of HMM's Likelihood and Viterbi Path for On-line Signature Verification,Van-Bao Ly; Sonia Garcia-Salicetti; Bernadette Dorizzi,,,bioaw2004.txt
+2,2004,paper,A New Approach on Multimodal Biometrics Based on Combining Neural Networks Using AdaBoost,Keivan Maghooli; Mohammad Shahram Moin,,,bioaw2004.txt
+2,2004,session,Organizers,,,,bioaw2004.txt
+2,2004,talk,Organizing committee,Davide Maltoni (organizer); Anil K. Jain (organizer),Organizers,,bioaw2004.txt

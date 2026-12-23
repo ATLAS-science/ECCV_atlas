@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adarsh-kowdle-dblpcfxibah, dblp: "25/8107"}
+  - {id: name:alexei-a-efros-dblpeaxgbfi, dblp: "40/6158"}
+  - {id: name:andreas-e-savakis-dblpgexebgj, dblp: "64/4169"}
+  - {id: name:andrew-zisserman-dblpzxandrewzisserman, dblp: "z/AndrewZisserman"}
+  - {id: name:ashutosh-saxena-dblpicxgbij, dblp: "82/6189"}
+  - {id: name:bernt-schiele-dblpsxberntschiele, dblp: "s/BerntSchiele"}
+  - {id: name:christoph-h-lampert-dblpghxcbdg, dblp: "67/2136"}
+  - {id: name:congcong-li-dblpicxigf, dblp: "82/865"}
+  - {id: name:david-forsyth-dblpfxdavidaforsyth, dblp: "f/DavidAForsyth"}
+  - {id: name:frederic-jurie-dblpdexeich, dblp: "34/4827"}
+  - {id: name:grigorios-tsagkatakis-dblpiaxfhbi, dblp: "80/5718"}
+  - {id: name:gyorgy-szarvas-dblpdjxgicc, dblp: "39/6822"}
+  - {id: name:hao-su-dblpajxejefyb, dblp: "09/4945-1"}
+  - {id: name:iasonas-kokkinos-dblpcbxejcc, dblp: "21/4922"}
+  - {id: name:ivan-laptev-dblpebxbife, dblp: "41/1854"}
+  - {id: name:josef-sivic-dblphbxfaag, dblp: "71/5006"}
+  - {id: name:li-fei-fei-dblphjxcfci, dblp: "79/2528"}
+  - {id: name:li-jia-li-dblpdbxcbih, dblp: "31/2187"}
+  - {id: name:marcus-rohrbach-dblpgfxhchb, dblp: "65/7271"}
+  - {id: name:martial-hebert-dblphxmartialhebert, dblp: "h/MartialHebert"}
+  - {id: name:michael-stark-dblpigxeajgyd, dblp: "86/4096-3"}
+  - {id: name:nazli-ikizler-cinbis-dblpagxigbb, dblp: "06/8611"}
+  - {id: name:neva-cherniavsky-dblphjxcjgj, dblp: "79/2969"}
+  - {id: name:olga-russakovsky-dblpfcxgiid, dblp: "52/6883"}
+  - {id: name:rogerio-s-feris-dblpfxrogerioschmidtferis, dblp: "f/RogerioSchmidtFeris"}
+  - {id: name:santosh-kumar-divvala-dblpidxhgfi, dblp: "83/7658"}
+  - {id: name:shugao-ma-dblphaxebi, dblp: "70/418"}
+  - {id: name:stan-sclaroff-dblpsxstansclaroff, dblp: "s/StanSclaroff"}
+  - {id: name:subhransu-maji-dblpjcxgfji, dblp: "92/6598"}
+  - {id: name:tiberio-caetano-dblpfixgigh, dblp: "58/6867"}
+  - {id: name:tsuhan-chen-dblpcxtsuhanchen, dblp: "c/TsuhanChen"}
+  - {id: name:yongwhan-lim-dblpahxigfd, dblp: "07/8653"}
+  - {id: name:yu-su-dblpdixbahayd, dblp: "38/1070-3"}

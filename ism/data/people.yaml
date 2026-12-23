@@ -1,0 +1,32 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alper-kayabasi-dblpdcixfbfc, dblp: "328/5152"}
+  - {id: name:carolina-pinto-dblpcigxeeda, dblp: "286/4430"}
+  - {id: name:cedric-demonceaux-dblpfixbbg, dblp: "58/116"}
+  - {id: name:christer-ahlstrom-dblpbbfxibeh, dblp: "115/8147"}
+  - {id: name:emmanuel-arnoux-dblpdeaxffdf, dblp: "340/5535"}
+  - {id: name:erdem-akagunduz-dblpcgxfacf, dblp: "26/5025"}
+  - {id: name:fan-yang-dblpcjxdaibybj, dblp: "29/3081-19"}
+  - {id: name:gulin-tufekci-dblpdcixefeg, dblp: "328/4546"}
+  - {id: name:houda-rafi-dblpdeaxfece, dblp: "340/5424"}
+  - {id: name:ilkay-ulusoy-dblpgexegif, dblp: "64/4685"}
+  - {id: name:jaime-s-cardoso-dblpgfxfcdg, dblp: "65/5236"}
+  - {id: name:joao-ribeiro-pinto-dblpcbaxbbbb, dblp: "210/1111"}
+  - {id: name:juan-diego-ortega-dblpbdgxihgh, dblp: "136/8767"}
+  - {id: name:marcos-nieto-dblpjixefba, dblp: "98/4510"}
+  - {id: name:paola-natalia-canas-dblpdcaxefef, dblp: "320/4545"}
+  - {id: name:paula-viana-dblpddxfaga, dblp: "33/5060"}
+  - {id: name:pedro-m-carvalho-dblpbecxiaej, dblp: "142/8049"}
+  - {id: name:philippe-reynaud-dblpdeaxfedc, dblp: "340/5432"}
+  - {id: name:teun-urselmann-dblpdeaxfcic, dblp: "340/5282"}
+  - {id: name:yannick-benezeth-dblpcdxedh, dblp: "23/437"}

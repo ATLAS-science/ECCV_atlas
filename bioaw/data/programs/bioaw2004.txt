@@ -1,0 +1,37 @@
+# BioAW 2004, held with ECCV 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/b99174 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/b99174 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Face Recognition Based on Locally Salient ICA Information | Jongsun Kim {Jongsun Kim Dblpfixdhbe}; Jongmoo Choi {Jongmoo Choi Dblpgbxeehg}; Juneho Yi {Juneho Yi Dblpgdxbbfe}
+Pose Invariant Face Recognition Under Arbitrary Unknown Lighting Using Spherical Harmonics | Lei Zhang {Lei Zhang Dblpzxleizhangc}; Dimitris Samaras {Dimitris Samaras Dblpsxdimitrissamaras}
+Biometric Face Authentication Using Pixel-Based Weak Classifiers | Sébastien Marcel {Sébastien Marcel Dblpdbxfaeg}; Yann Rodriguez {Yann Rodriguez Dblpddxbaga}
+Null Space Approach of Fisher Discriminant Analysis for Face Recognition | Wei Liu {Wei Liu Dblpejxdcidydf}; Yunhong Wang {Yunhong Wang Dblpjfxgcfb}; Stan Z. Li {Stan Z. Li Dblplxstanzli}; Tieniu Tan {Tieniu Tan Dblptxtieniutan}
+Statistical Learning of Evaluation Function for ASM/AAM Image Alignment | Xiangsheng Huang {Xiangsheng Huang Dblpadxdcaf}; Stan Z. Li {Stan Z. Li Dblplxstanzli}; Yangsheng Wang {Yangsheng Wang Dblpbexeacc}
+Towards a Robust Face Detector | Loris Nanni {Loris Nanni Dblpiexghff}; Annalisa Franco {Annalisa Franco Dblpejxebaf}; Raffaele Cappelli {Raffaele Cappelli Dblpdbxbbid}
+Automatic Detection of the Optimal Acceptance Threshold in a Face Verification System | Raquel Montes Diez {Raquel Montes Diez Dblpbdxgjgh}; Cristina Conde {Cristina Conde Dblpcaxbaai}; Enrique Cabello {Enrique Cabello Dblpfaxfhcj}
+Registration and Modeling of Elastic Deformations of Fingerprints | Sergey Novikov {Sergey Novikov Dblpbgxcdif}; Oleg Ushmaev {Oleg Ushmaev Dblpejxgaij}
+Benchmarking of Fingerprint Sensors | Wei-Yun Yau {Wei-Yun Yau Dblpbfxgibj}; Tai Pang Chen {Tai Pang Chen Dblpdixcfee}; Peter Morguet {Peter Morguet Dblpjaxfija}
+Detecting Liveness in Fingerprint Scanners Using Wavelets: Results of the Test Dataset | Stephanie A. C. Schuckers {Stephanie A. C. Schuckers Dblpsxstephanieacschuckers}; Aditya Abhyankar {Aditya Abhyankar Dblpfaxghie}
+Fingerprint Distortion Measurement | Henning Lorch {Henning Lorch Dblphjxfiii}; Peter Morguet {Peter Morguet Dblpjaxfija}; Hartmut Schröder {Hartmut Schröder Dblpfjxfjbe}
+Study of the Distinctiveness of Level 2 and Level 3 Features in Fragmentary Fingerprint Comparison | Krzysztof Kryszczuk {Krzysztof Kryszczuk Dblpfgxddhe}; Patrice Morier {Patrice Morier Dblpjcxfhag}; Andrzej Drygajlo {Andrzej Drygajlo Dblpcjxcecj}
+Biometric Sensor Interoperability: A Case Study in Fingerprints | Arun Ross {Arun Ross Dblprxarunross}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+Efficient Fingerprint Image Enhancement for Mobile Embedded Systems | Jiansheng Chen {Jiansheng Chen Dblpihxcheyb}; Yiu Sang Moon {Yiu Sang Moon Dblpghxieb}; K. F. Fong {K. F. Fong Dblpcexbihf}
+Capacity and Examples of Template-Protecting Biometric Authentication Systems | Pim Tuyls {Pim Tuyls Dblptxpimtuyls}; Jasper Goseling {Jasper Goseling Dblpgdxdegj}
+Toward Ubiquitous Acceptance of Biometric Authentication: Template Protection Techniques | Madalina Baltatu {Madalina Baltatu Dblpjfxfbhf}; Rosalia D'Alessandro {Rosalia D'Alessandro Dblpecxfejj}; Roberta D'Amico {Roberta D'Amico Dblpejxdfhd}
+Approximate Confidence Intervals for Estimation of Matching Error Rates of Biometric Identification Devices | Travis J. Atkinson {Travis J. Atkinson Dblpfgxibd}; Michael E. Schuckers {Michael E. Schuckers Dblphixbcge}
+Architectures for Biometric Match-on-Token Solutions | Raul Sánchez-Reillo {Raul Sánchez-Reillo Dblpfgxfiia}; Judith Liu-Jimenez {Judith Liu-Jimenez Dblpaaxfedi}; Luis Entrena {Luis Entrena Dblpexluisentrena}
+A Secure Protocol for Data Hiding in Compressed Fingerprint Images | Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}; Miguel A. Figueroa-Villanueva {Miguel A. Figueroa-Villanueva Dblpajxbagd}; Jonathan H. Connell {Jonathan H. Connell Dblpcxjonathanhconnell}; Ruud M. Bolle {Ruud M. Bolle Dblpcdxeacd}
+Palmprint Authentication System for Civil Applications | David Zhang {David Zhang Dblpzxdavidzhang}; Guangming Lu {Guangming Lu Dblphixehifyc}; Adams Wai-Kin Kong {Adams Wai-Kin Kong Dblpbgxdhjc}; Michael Wong {Michael Wong Dblpggxbeaj}
+Writer Identification Using Finger-Bend in Writing Signature | Seiichiro Hangai {Seiichiro Hangai Dblphaxfbd}; Takeshi Higuchi {Takeshi Higuchi Dblphdxfifi}
+3D Finger Biometrics | Damon L. Woodard {Damon L. Woodard Dblpdfxghbh}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}
+Eye Movements in Biometrics | Pawel Kasprowski {Pawel Kasprowski Dblpjbxhje}; Józef Ober {Józef Ober Dblpidxbbde}
+Integrating Faces, Fingerprints, and Soft Biometric Traits for User Recognition | Anil K. Jain {Anil K. Jain Dblpjxanilkjain}; Karthik Nandakumar {Karthik Nandakumar Dblpidxdihe}; Xiaoguang Lu {Xiaoguang Lu Dblpdaxbfei}; Unsang Park {Unsang Park Dblpihxbcij}
+Robust Encoding of Local Ordinal Measures: A General Framework of Iris Recognition | Zhenan Sun {Zhenan Sun Dblpbdxfjbg}; Tieniu Tan {Tieniu Tan Dblptxtieniutan}; Yunhong Wang {Yunhong Wang Dblpjfxgcfb}
+A Novel Digitizing Pen for the Analysis of Pen Pressure and Inclination in Handwriting Biometrics | Christian Hook {Christian Hook Dblphdxedha}; Jürgen Kempf {Jürgen Kempf Dblpfbxhecc}; Georg Scharfenberg {Georg Scharfenberg Dblpcixffdi}
+An Off-line Signature Verification System Based on Fusion of Local and Global Information | Julian Fiérrez-Aguilar {Julian Fiérrez-Aguilar Dblpjhxedda}; N. Alonso-Hermira {N. Alonso-Hermira Dblpfcxddbi}; G. Moreno-Marquez {G. Moreno-Marquez Dblpbjxbf}; Javier Ortega-Garcia {Javier Ortega-Garcia Dblpjfxijd}
+Fingerprint Verification by Decision-Level Fusion of Optical and Capacitive Sensors | Gian Luca Marcialis {Gian Luca Marcialis Dblpchxdich}; Fabio Roli {Fabio Roli Dblpcixijg}
+Fusion of HMM's Likelihood and Viterbi Path for On-line Signature Verification | Van-Bao Ly {Van-Bao Ly Dblphbxfjij}; Sonia Garcia-Salicetti {Sonia Garcia-Salicetti Dblphcxecag}; Bernadette Dorizzi {Bernadette Dorizzi Dblpcjxebci}
+A New Approach on Multimodal Biometrics Based on Combining Neural Networks Using AdaBoost | Keivan Maghooli {Keivan Maghooli Dblpbbfxfhae}; Mohammad Shahram Moin {Mohammad Shahram Moin Dblpegxffag}
+@session Organizers |
+@talk Organizing committee | Davide Maltoni {Davide Maltoni Dblpijxgehd} [organizer]; Anil K. Jain {Anil K. Jain Dblpjxanilkjain} [organizer]

@@ -1,0 +1,20 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alvaro-velasquez-dblpbfbxgchf,Alvaro Velasquez,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:dimitri-von-rutte-dblpdbcxgbie,Dimitri von Rütte,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:elisabetta-fedele-dblpdfaxbahg,Elisabetta Fedele,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:fei-wen-dblpcbxidfayd,Fei Wen,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:hanning-chen-dblpjgxjij,Hanning Chen,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:hugo-latapie-dblpbicxbjdf,Hugo Latapie,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:jonathan-thomm-dblpdfcxfdha,Jonathan Thomm,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:lukas-wolf-dblpdafxhebc,Lukas Wolf,,1,0,0,0,0,0,0,2024,2024,2024,3,1,high,one spelling of the name
+name:mohsen-imani-dblpbdjxijge,Mohsen Imani,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:sanggeon-yun-dblpdeixhfcf,Sanggeon Yun,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:wenjun-huang-dblpagxhhieyb,Wenjun Huang,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:yang-ni-dblphaxhhgyb,Yang Ni,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:yezi-liu-dblpbjhxfeai,Yezi Liu,,1,0,0,0,0,0,0,2024,2024,2024,8,0,high,one spelling of the name
+name:antonio-alliegro-dblpcgdxcgba,Antonio Alliegro,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:biplab-banerjee-dblpihxjfhb,Biplab Banerjee,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:francesca-pistilli-dblpcgjxjefe,Francesca Pistilli,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:gabriela-csurka-dblpcxgabrielacsurka,Gabriela Csurka,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:giuseppe-averta-dblpcadxefjh,Giuseppe Averta,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:songyou-peng-dblpcafxcdbg,Songyou Peng,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"

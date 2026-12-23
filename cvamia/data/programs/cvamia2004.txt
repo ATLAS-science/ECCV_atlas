@@ -1,0 +1,49 @@
+# CVAMIA 2004, held with ECCV 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/b98995 (read 2026-12-23)
+# Held jointly with the workshop MMBIA.
+# source: https://link.springer.com/book/10.1007/b98995 (read 2026-12-23)
+# GAP: no sessions of papers and no session chairs.
+Ultrasound Stimulated Vibro-acoustography | James F. Greenleaf {James F. Greenleaf Dblpibxebcc}; Mostafa Fatemi {Mostafa Fatemi Dblpifxebic}; Marek Belohlavek {Marek Belohlavek Dblpjdxeije}
+CT from an Unmodified Standard Fluoroscopy Machine Using a Non-reproducible Path | Chris L. Baker {Chris L. Baker Dblpbchxaeid}; Chris Debrunner {Chris Debrunner Dblpbhixhccj}; Mohamed Mahfouz {Mohamed Mahfouz Dblpbjixjbii}; William A. Hoff {William A. Hoff Dblpcgxejgj}; Jamon Bowen {Jamon Bowen Dblpbgxcgfg}
+Three-Dimensional Object Reconstruction from Compton Scattered Gamma-Ray Data | Maï K. Nguyen {Maï K. Nguyen Dblpeexbagjj}; Tuong T. Truong {Tuong T. Truong Dblpihxiiee}; Jean-Luc Delarbre {Jean-Luc Delarbre Dblpfcxeabd}; N. Kitanine {N. Kitanine Dblpaaxbjgi}
+Cone-Beam Image Reconstruction by Moving Frames | Xiaochun Yang {Xiaochun Yang Dblpghxeicf}; Berthold K. P. Horn {Berthold K. P. Horn Dblphxbertholdkphorn}
+AQUATICS Reconstruction Software: The Design of a Diagnostic Tool Based on Computer Vision Algorithms | Andrea Giachetti {Andrea Giachetti Dblpeaxejfeyb}; Gianluigi Zanetti {Gianluigi Zanetti Dblpcaxgjde}
+Towards Automatic Selection of the Regularization Parameters in Emission Tomgraphy by Fourier Synthesis | P. Maréchal {P. Maréchal Dblpcbxddhe}; Denis Mariano-Goulart {Denis Mariano-Goulart Dblpahxcbcf}; Luc Giraud {Luc Giraud Dblpbaxcaeg}; Serge Gratton {Serge Gratton Dblphbxdgdd}
+Extraction of Myocardial Contractility Patterns from Short-Axes MR Images Using Independent Component Analysis | Avan Suinesiaputra {Avan Suinesiaputra Dblpdcxgehi}; Alejandro F. Frangi {Alejandro F. Frangi Dblpbgxejic}; Mehmet Üzümcü {Mehmet Üzümcü Dblpdixcfci}; Johan H. C. Reiber {Johan H. C. Reiber Dblpagxdegh}; Boudewijn P. F. Lelieveldt {Boudewijn P. F. Lelieveldt Dblpfhxcebi}
+Principal Geodesic Analysis on Symmetric Spaces: Statistics of Diffusion Tensors | P. Thomas Fletcher {P. Thomas Fletcher Dblpcaxfeg}; Sarang C. Joshi {Sarang C. Joshi Dblpbfxcgfa}
+Symmetric Geodesic Shape Averaging and Shape Interpolation | Brian B. Avants {Brian B. Avants Dblpaexghdj}; James C. Gee {James C. Gee Dblpdaxgjae}
+Smoothing Impulsive Noise Using Nonlinear Diffusion Filtering | Omer Demirkaya {Omer Demirkaya Dblpajxdbcf}
+Level Set and Region Based Surface Propagation for Diffusion Tensor MRI Segmentation | Mikaël Rousson {Mikaël Rousson Dblprxmikaelrousson}; Christophe Lenglet {Christophe Lenglet Dblpgcxbgej}; Rachid Deriche {Rachid Deriche Dblpahxecie}
+The Beltrami Flow over Triangulated Manifolds | Lucero Lopez Perez {Lucero Lopez Perez Dblpaixbjcb}; Rachid Deriche {Rachid Deriche Dblpahxecie}; Nir A. Sochen {Nir A. Sochen Dblpsxnirasochen}
+Hierarchical Analysis of Low-Contrast Temporal Images with Linear Scale Space | Tomoya Sakai {Tomoya Sakai Dblphfxehdeyc}; Atsushi Imiya {Atsushi Imiya Dblpfdxbabb}
+Segmentation of Medical Images with a Shape and Motion Model: A Bayesian Perspective | Julien Sénégas {Julien Sénégas Dblpecxgaa}; Thomas Netsch {Thomas Netsch Dblpjgxffge}; Chris A. Cocosco {Chris A. Cocosco Dblpfjxigd}; Gunnar Lund {Gunnar Lund Dblpaexfcg}; Alexander Stork {Alexander Stork Dblpagxg}
+A Multi-scale Geometric Flow for Segmenting Vasculature in MRI | Maxime Descoteaux {Maxime Descoteaux Dblpabxeegb}; D. Louis Collins {D. Louis Collins Dblpcxdlouiscollins}; Kaleem Siddiqi {Kaleem Siddiqi Dblpsxkaleemsiddiqi}
+A 2D Fourier Approach to Deformable Model Segmentation of 3D Medical Images | Eric Berg {Eric Berg Dblpiaxebji}; Mohamed Mahfouz {Mohamed Mahfouz Dblpbjixjbii}; Christian Debrunner {Christian Debrunner Dblpifxdbbd}; William A. Hoff {William A. Hoff Dblpcgxejgj}
+Automatic Rib Segmentation in CT Data | Joes Staal {Joes Staal Dblpacxgafi}; Bram van Ginneken {Bram van Ginneken Dblpafxff}; Max A. Viergever {Max A. Viergever Dblphhxcabb}
+Efficient Initialization for Constrained Active Surfaces, Applications in 3D Medical Images | Roberto Ardon {Roberto Ardon Dblphjxghd}; Laurent D. Cohen {Laurent D. Cohen Dblpcxlaurentdcohen}
+An Information Fusion Method for the Automatic Delineation of the Bone-Soft Tissues Interface in Ultrasound Images | Vincent Daanen {Vincent Daanen Dblpcixfhhe}; Jerome Tonetti {Jerome Tonetti Dblpghxbejd}; Jocelyne Troccaz {Jocelyne Troccaz Dblpcexdgib}
+Multi-label Image Segmentation for Medical Applications Based on Graph-Theoretic Electrical Potentials | Leo J. Grady {Leo J. Grady Dblpjaxgeed}; Gareth Funka-Lea {Gareth Funka-Lea Dblpjfxfdci}
+Three-Dimensional Mass Reconstruction in Mammography | Ling Shao {Ling Shao Dblphfxbcib}; Michael Brady {Michael Brady Dblpbxmichaelbrady}
+Segmentation of Abdominal Aortic Aneurysms with a Non-parametric Appearance Model | Sílvia Delgado Olabarriaga {Sílvia Delgado Olabarriaga Dblpoxsilviadelgadoolabarriaga}; Marcel Breeuwer {Marcel Breeuwer Dblpggxeehb}; Wiro J. Niessen {Wiro J. Niessen Dblpjdxgfgb}
+Probabilistic Spatial-Temporal Segmentation of Multiple Sclerosis Lesions | Allon Shahar {Allon Shahar Dblpjaxjab}; Hayit Greenspan {Hayit Greenspan Dblpfbxdic}
+Segmenting Cell Images: A Deterministic Relaxation Approach | Chee Sun Won {Chee Sun Won Dblpgdxcacf}; Jae Yeal Nam {Jae Yeal Nam Dblpicxcgeb}; Yoonsik Choe {Yoonsik Choe Dblpcdxggfe}
+TIGER - A New Model for Spatio-temporal Realignment of FMRI Data | Peter R. Bannister {Peter R. Bannister Dblpfhxgead}; Michael Brady {Michael Brady Dblpbxmichaelbrady}; Mark Jenkinson {Mark Jenkinson Dblpghxce}
+Robust Registration of 3-D Ultrasound Images Based on Gabor Filter and Mean-Shift Method | Feng Cen {Feng Cen Dblpecxbdbd}; Yifeng Jiang {Yifeng Jiang Dblpeaxdebdyb}; Zhijun Zhang {Zhijun Zhang Dblpefxbfgbyb}; Hung-Tat Tsui {Hung-Tat Tsui Dblphcxfhid}; Tze Kin Lau {Tze Kin Lau Dblpicxgeha}; Hongning Xie {Hongning Xie Dblpjfxfidj}
+Deformable Image Registration by Adaptive Gaussian Forces | Vladimir Pekar {Vladimir Pekar Dblpfbxcbch}; Evgeny Gladilin {Evgeny Gladilin Dblpccxbiha}
+Statistical Imaging for Modeling and Identification of Bacterial Types | Sigal Trattner {Sigal Trattner Dblpdaxcffg}; Hayit Greenspan {Hayit Greenspan Dblpfbxdic}; Gabi Tepper {Gabi Tepper Dblpcfxdahj}; Shimon Abboud {Shimon Abboud Dblpjaxggch}
+Assessment of Intrathoracic Airway Trees: Methods and In Vivo Validation | Kálmán Palágyi {Kálmán Palágyi Dblpbhxcbga}; Juerg Tschirren {Juerg Tschirren Dblphgxghfb}; Eric A. Hoffman {Eric A. Hoffman Dblpaexdfjg}; Milan Sonka {Milan Sonka Dblpbjxbaad}
+Computer-Aided Measurement of Solid Breast Tumor Features on Ultrasound Images | Miguel Alemán-Flores {Miguel Alemán-Flores Dblpajxdedf}; Patricia Alemán-Flores {Patricia Alemán-Flores Dblpjaxehb}; Luis Álvarez-León {Luis Álvarez-León Dblpchxgeeyb}; José Manuel Santana-Montesdeoca {José Manuel Santana-Montesdeoca Dblpigxidb}; Rafael Fuentes-Pavón {Rafael Fuentes-Pavón Dblpdbxdded}; Agustín Trujillo-Pino {Agustín Trujillo-Pino Dblpegxgiej}
+Can a Continuity Heuristic Be Used to Resolve the Inclination Ambiguity of Polarized Light Imaging? | Luiza Larsen {Luiza Larsen Dblpjdxdjbc}; Lewis D. Griffin {Lewis D. Griffin Dblpjdxjba}
+Applications of Image Registration in Human Genome Research | Petr Matula {Petr Matula Dblpfbxdcag}; Michal Kozubek {Michal Kozubek Dblpgbxbcci}; Pavel Matula {Pavel Matula Dblpjdxcagg}
+Fast Marching 3D Reconstruction of Interphase Chromosomes | Pavel Matula {Pavel Matula Dblpjdxcagg}; Jan Hubený {Jan Hubený Dblpdcxbdbh}; Michal Kozubek {Michal Kozubek Dblpgbxbcci}
+Robust Extraction of the Optic Nerve Head in Optical Coherence Tomography | Artemas Herzog {Artemas Herzog Dblpgfxbjjf}; Kim L. Boyer {Kim L. Boyer Dblpgdxdbbh}; Cynthia Roberts {Cynthia Roberts Dblpbaxdhfc}
+Scale-Space Diagnostic Criterion for Microscopic Image Analysis | Igor B. Gurevich {Igor B. Gurevich Dblpfbxgbie}; Dmitry Murashov {Dmitry Murashov Dblpifxcfhj}
+Image Registration Neural System for the Analysis of Fundus Topology | Viktor K. Salakhutdinov {Viktor K. Salakhutdinov Dblpfgxjibb}; Yuri G. Smetanin {Yuri G. Smetanin Dblpahxfaef}; Dmitry Murashov {Dmitry Murashov Dblpifxcfhj}; V. A. Gandurin {V. A. Gandurin Dblpghxcbih}
+Robust Identification of Object Elasticity | Huafeng Liu {Huafeng Liu Dblpeixejfayd}; Pengcheng Shi {Pengcheng Shi Dblpafxhhd}
+@session Talks and panels |
+@keynote Progress in Quantitative Cardiovascular Imaging | Johan H. C. Reiber {Johan H. C. Reiber Dblpagxdegh}
+@invited Wavelets, Fractals and Medical Image Analysis | Michael Unser {Michael Unser Dblpuxmichaelunser}
+@invited Inverse Consistent Medical Image Registration | Gary E. Christensen {Gary E. Christensen Dblpibxebg}
+@session Organizers |
+@talk Organizing committee | Milan Sonka {Milan Sonka Dblpbjxbaad} [organizer]; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii} [organizer]; Jan Kybic {Jan Kybic Dblpejxeafa} [organizer]

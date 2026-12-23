@@ -1,0 +1,13 @@
+# Higher-Order Models 2012, held with ECCV 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33885-4 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-642-33863-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Tighter Relaxations for Higher-Order Models Based on Generalized Roof Duality | Johan Fredriksson {Johan Fredriksson Dblpfbxcefa}; Carl Olsson {Carl Olsson Dblpghxfeij}; Petter Strandmark {Petter Strandmark Dblphexhbgh}; Fredrik Kahl {Fredrik Kahl Dblpabxhabd}
+Approximate Envelope Minimization for Curvature Regularity | Stefan Heber {Stefan Heber Dblpbbjxbfih}; René Ranftl {René Ranftl Dblpbbjxbgaa}; Thomas Pock {Thomas Pock Dblpeixgeah}
+Relating Things and Stuff by High-Order Potential Modeling | Byung-soo Kim {Byung-soo Kim Dblpeexcajc}; Min Sun {Min Sun Dblpgcxchfayb}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}
+Submodular Relaxation for MRFs with High-Order Potentials | Anton Osokin {Anton Osokin Dblpaixidee}; Dmitry P. Vetrov {Dmitry P. Vetrov Dblpijxddei}
+Adjacency Matrix Construction Using Sparse Coding for Label Propagation | Haixia Zheng {Haixia Zheng Dblpbbjxbfif}; Horace H. S. Ip {Horace H. S. Ip Dblpbdxehbj}; Liang Tao {Liang Tao Dblpbdxeajd}
+Climbing: A Unified Approach for Global Constraints on Hierarchical Segmentation | Bangalore Ravi Kiran {Bangalore Ravi Kiran Dblpgbxbbcgf}; Jean Serra {Jean Serra Dblpagxjhe}; Jean Cousty {Jean Cousty Dblpjhxgiha}
+@session Organizers |
+@talk Organizing committee | Karteek Alahari {Karteek Alahari Dblpaxkarteekalahari} [organizer]; Dhruv Batra {Dhruv Batra Dblpghxgfig} [organizer]; Srikumar Ramalingam {Srikumar Ramalingam Dblpbhxecbg} [organizer]; Nikos Paragios {Nikos Paragios Dblppxnikosparagios} [organizer]; Rich Zemel {Rich Zemel Dblpbgxgdgg} [organizer]

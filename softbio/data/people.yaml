@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdenour-hadid-dblpcjxchgf, dblp: "29/2765"}
+  - {id: name:ajita-rattani-dblpecxdidc, dblp: "42/3832"}
+  - {id: name:andrea-prati-dblppxandreaprati, dblp: "p/AndreaPrati"}
+  - {id: name:andreas-lanitis-dblpajxdide, dblp: "09/3834"}
+  - {id: name:aniruddha-sinha-dblpdfxbacec, dblp: "35/10242"}
+  - {id: name:arun-ross-dblprxarunross, dblp: "r/ArunRoss"}
+  - {id: name:asem-a-othman-dblpiaxjeib, dblp: "80/9481"}
+  - {id: name:aythami-morales-dblpjbxhecb, dblp: "91/7421"}
+  - {id: name:baiqiang-xia-dblpbdexbijb, dblp: "134/1891"}
+  - {id: name:boulbaba-ben-amor-dblpbgxfif, dblp: "16/585"}
+  - {id: name:carles-fernandez-dblpdbxcfc, dblp: "31/252"}
+  - {id: name:claudio-a-perez-dblpibxbecf, dblp: "81/1425"}
+  - {id: name:cunjian-chen-dblphdxchea, dblp: "73/2740"}
+  - {id: name:domingo-mery-dblpddxgaea, dblp: "33/6040"}
+  - {id: name:elhocine-boutellaa-dblpbccxcghf, dblp: "122/2675"}
+  - {id: name:felix-juefei-xu-dblpdfxbbbad, dblp: "35/11103"}
+  - {id: name:gabriel-panis-dblphdxbadgj, dblp: "73/10369"}
+  - {id: name:haibin-yan-dblpchxjjge, dblp: "27/9964"}
+  - {id: name:ivan-huerta-dblpafxbgga, dblp: "05/1660"}
+  - {id: name:javier-ortega-garcia-dblpjfxijd, dblp: "95/893"}
+  - {id: name:jiwen-lu-dblpajxgdfa, dblp: "09/6350"}
+  - {id: name:juan-e-tapia-dblpbchxbhha, dblp: "127/1770"}
+  - {id: name:julian-fierrez-dblpjhxedda, dblp: "97/4330"}
+  - {id: name:kevin-w-bowyer-dblpbxkevinwbowyer, dblp: "b/KevinWBowyer"}
+  - {id: name:kingshuk-chakravarty-dblpbdexaije, dblp: "134/0894"}
+  - {id: name:marios-savvides-dblpbdxdhjd, dblp: "13/3793"}
+  - {id: name:messaoud-bengherabi-dblpaixhdah, dblp: "08/7307"}
+  - {id: name:mohamed-daoudi-dblphdxcebh, dblp: "73/2417"}
+  - {id: name:paulo-lobato-correia-dblpiaxbicj, dblp: "80/1829"}
+  - {id: name:samy-ait-aoudia-dblpjcxbbec, dblp: "92/1142"}
+  - {id: name:thomas-moeslund-dblpbcxghib, dblp: "12/6781"}
+  - {id: name:vempada-ramu-reddy-dblpbbhxjijb, dblp: "117/9891"}
+  - {id: name:xiuzhuang-zhou-dblpifxhghe, dblp: "85/7674"}

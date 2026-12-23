@@ -1,0 +1,23 @@
+# Settings of the AHB atlas. It has no repository of its own: it lives in
+# the folder ahb/ of the ECCV atlas, and its page is docs/ahb/
+# (build: ATLAS_SUB=ahb). Made by tools/import_workshops.py.
+id: ahb
+short: "AHB"
+name: "Workshop on Anticipating Human Behavior"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ECCV_atlas
+site: https://atlas-science.github.io/ECCV_atlas/ahb/
+intro: >-
+  Every circle is a person who took part in AHB, the Workshop on Anticipating Human Behavior.
+  It is about guessing what a person will do next.
+  It was held together with ECCV, the European Conference on Computer Vision (2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of the workshops (sessions, session chairs, and for many years the invited talks).
+talks_note: >-
+  Invited talks, organizers, demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

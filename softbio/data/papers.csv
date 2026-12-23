@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Facial Age Estimation Through the Fusion of Texture and Local Appearance Descriptors,Iván Huerta; Carles Fernández; Andrea Prati,,,softbio2014.txt
+1,2014,paper,Privacy of Facial Soft Biometrics: Suppressing Gender But Retaining Identity,Asem A. Othman; Arun Ross,,,softbio2014.txt
+1,2014,paper,Exploring the Magnitude of Human Sexual Dimorphism in 3D Face Gender Classification,Baiqiang Xia; Boulbaba Ben Amor; Mohamed Daoudi,,,softbio2014.txt
+1,2014,paper,Towards Predicting Good Users for Biometric Recognition Based on Keystroke Dynamics,Aythami Morales; Julian Fiérrez; Javier Ortega-Garcia,,,softbio2014.txt
+1,2014,paper,"How Much Information Kinect Facial Depth Data Can Reveal About Identity, Gender and Ethnicity?",Elhocine Boutellaa; Messaoud Bengherabi; Samy Ait-Aoudia; Abdenour Hadid,,,softbio2014.txt
+1,2014,paper,An Overview of Research Activities in Facial Age Estimation Using the FG-NET Aging Database,Gabriel Panis; Andreas Lanitis,,,softbio2014.txt
+1,2014,paper,Gender Classification from Iris Images Using Fusion of Uniform Local Binary Patterns,Juan E. Tapia; Claudio A. Perez; Kevin W. Bowyer,,,softbio2014.txt
+1,2014,paper,Evaluation of Texture Descriptors for Automated Gender Estimation from Fingerprints,Ajita Rattani; Cunjian Chen; Arun Ross,,,softbio2014.txt
+1,2014,paper,Recognition of Facial Attributes Using Adaptive Sparse Representations of Random Patches,Domingo Mery; Kevin W. Bowyer,,,softbio2014.txt
+1,2014,paper,Person Identification in Natural Static Postures Using Kinect,Vempada Ramu Reddy; Kingshuk Chakravarty; Aniruddha Sinha,,,softbio2014.txt
+1,2014,paper,Activity-Based Person Identification Using Discriminative Sparse Projections and Orthogonal Ensemble Metric Learning,Haibin Yan; Jiwen Lu; Xiuzhuang Zhou,,,softbio2014.txt
+1,2014,paper,Facial Ethnic Appearance Synthesis,Felix Juefei-Xu; Marios Savvides,,,softbio2014.txt
+1,2014,session,Organizers,,,,softbio2014.txt
+1,2014,talk,Organizing committee,Abdenour Hadid (organizer); Paulo Lobato Correia (organizer); Thomas Moeslund (organizer),Organizers,,softbio2014.txt

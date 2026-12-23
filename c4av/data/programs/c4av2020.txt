@@ -1,0 +1,13 @@
+# C4AV 2020, held with ECCV 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66096-3 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-030-66415-2 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Commands 4 Autonomous Vehicles (C4AV) Workshop Summary | Thierry Deruyttere {Thierry Deruyttere Dblpcejxfdch}; Simon Vandenhende {Simon Vandenhende Dblpcdhxjjjd}; Dusan Grujicic {Dusan Grujicic Dblpcejxfddf}; Yu Liu {Yu Liu Dblpjhxccheybc}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Matthew B. Blaschko {Matthew B. Blaschko Dblpbcxfcdd}; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic}; Marie-Francine Moens {Marie-Francine Moens Dblpmxmariefrancinemoens}
+Commands for Autonomous Vehicles by Progressively Stacking Visual-Linguistic Representations | Hang Dai {Hang Dai Dblpbbgxjigh}; Shujie Luo {Shujie Luo Dblpcgcxgdfj}; Yong Ding {Yong Ding Dblpefxefajyd}; Ling Shao {Ling Shao Dblphfxbcib}
+C4AV: Learning Cross-Modal Representations from Transformers | Shujie Luo {Shujie Luo Dblpcgcxgdfj}; Hang Dai {Hang Dai Dblpbbgxjigh}; Ling Shao {Ling Shao Dblphfxbcib}; Yong Ding {Yong Ding Dblpefxefajyd}
+Cosine Meets Softmax: A Tough-to-beat Baseline for Visual Grounding | Nivedita Rufus {Nivedita Rufus Dblpceexcabe}; Unni Krishnan R. Nair {Unni Krishnan R. Nair Dblpceexcbij}; K. Madhava Krishna {K. Madhava Krishna Dblpjaxeiee}; Vineet Gandhi {Vineet Gandhi Dblpbbhxcacb}
+Attention Enhanced Single Stage Multimodal Reasoner | Jie Ou {Jie Ou Dblpdhxdgcc}; Xinying Zhang {Xinying Zhang Dblpccxfehc}
+AttnGrounder: Talking to Cars with Attention | Vivek Mittal {Vivek Mittal Dblpchexcbda}
+@session Organizers |
+@talk Organizing committee | Thierry Deruyttere {Thierry Deruyttere Dblpcejxfdch} [organizer]; Simon Vandenhende {Simon Vandenhende Dblpcdhxjjjd} [organizer]; Luc Van Gool {Luc Van Gool Dblpgbxfabh} [organizer]; Matthew Blaschko {Matthew B. Blaschko Dblpbcxfcdd} [organizer]; Tinne Tuytelaars {Tinne Tuytelaars Dblphjxcdic} [organizer]; Marie-Francine Moens {Marie-Francine Moens Dblpmxmariefrancinemoens} [organizer]; Yu Liu {Yu Liu Dblpjhxccheybc} [organizer]; Dusan Grujicic {Dusan Grujicic Dblpcejxfddf} [organizer]

@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Multi-agent Collaborative Perception for Robotic Fleet: A Systematic Review,Apoorv Singh; Gaurav Raut; Alka Choudhary,,,maasfm2024.txt
+1,2024,paper,RP3D: A Roadside Perception Framework for 3D Object Detection via Multi-view Sensor Fusion,Shaowu Zheng; Ruyi Huang; Yuan Ji; Ming Ye; Weihua Li,,,maasfm2024.txt
+1,2024,paper,StreamLTS: Query-Based Temporal-Spatial LiDAR Fusion for Cooperative Object Detection,Yunshuang Yuan; Monika Sester,,,maasfm2024.txt
+1,2024,paper,GPT4RoI: Instruction Tuning Large Language Model on Region-of-Interest,Shilong Zhang; Peize Sun; Shoufa Chen; Min Xiao; Wenqi Shao; Wenwei Zhang; Yu Liu; Kai Chen; Ping Luo,,,maasfm2024.txt
+1,2024,paper,SC-Track: State Transition and Constrained Non-negative Matrix Factorization for Multi-camera Multi-target Tracking,Xiaolong Yang; Xuting Duan; Jianshan Zhou; Chunmian Lin; Xu Han,,,maasfm2024.txt
+1,2024,paper,Gen-Swarms: Adapting Deep Generative Models to Swarms of Drones,Carlos Plou; Pablo Pueyo; Ruben Martinez-Cantin; Mac Schwager; Ana C. Murillo; Eduardo Montijano,,,maasfm2024.txt
+1,2024,paper,VICooper: A Practical Vehicle-Infrastructure Cooperative Perception Framework for Autonomous Driving,Shaowu Zheng; Ming Ye; Yuan Ji; Ruyi Huang; Weihua Li,,,maasfm2024.txt
+1,2024,paper,MEDCO: Medical Education Copilots Based on a Multi-agent Framework,Hao Wei; Jianing Qiu; Haibao Yu; Wu Yuan,,,maasfm2024.txt
+1,2024,paper,V2X-Based Decentralized Singular Value Decomposition in Dynamic Vehicular Environment,Jianxin Zhao; Min-Bin Lin; Alexey Vinel,,,maasfm2024.txt
+1,2024,paper,LLaMAPed: Multi-modal Pedestrian Crossing Intention Prediction,Je-Seok Ham; Sunghun Kim; Jia Huang; Peng Jiang; Jinyoung Moon; Srikanth Saripalli; Changick Kim,,,maasfm2024.txt
+1,2024,paper,Optimization of Layer Skipping and Frequency Scaling for Convolutional Neural Networks Under Latency Constraint,Minh David Thao Chan; Ruoyu Zhao; Yukuan Jia; Ruiqing Mao; Sheng Zhou,,,maasfm2024.txt
+1,2024,paper,An Infrastructure-Based Localization Method for Articulated Vehicles,Alberto Justo; Iker Pacho; Javier Araluce; Jesús Murgoitio Larrauri; Luis Miguel Bergasa,,,maasfm2024.txt
+1,2024,paper,HEAD: A Bandwidth-Efficient Cooperative Perception Approach for Heterogeneous Connected and Autonomous Vehicles,Deyuan Qu; Qi Chen; Yongqi Zhu; Yihao Zhu; Sergei S. Avedisov; Song Fu; Qing Yang,,,maasfm2024.txt
+1,2024,paper,Rethinking the Role of Infrastructure in Collaborative Perception,Hyunchul Bae; Minhee Kang; Minwoo Song; Heejin Ahn,,,maasfm2024.txt
+1,2024,paper,Empowering Autonomous Shuttles with Next-Generation Infrastructure,Sven Ochs; Melih Yazgan; Rupert Polley; Albert Schotschneider; Stefan Orf; Marc Uecker; Maximilian Zipfl; Julian Burger; Abhishek Vivekanandan; Jennifer Amritzer; Marc René Zofka; J. Marius Zöllner,,,maasfm2024.txt
+1,2024,paper,MAPPO-PIS: A Multi-agent Proximal Policy Optimization Method with Prior Intent Sharing for CAVs' Cooperative Decision-Making,Yicheng Guo; Jiaqi Liu; Rongjie Yu; Peng Hang; Jian Sun,,,maasfm2024.txt
+1,2024,paper,RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins (Early Version),Yao Mu; Tianxing Chen; Shijia Peng; Zanxin Chen; Zeyu Gao; Yude Zou; Lunkai Lin; Zhiqiang Xie; Ping Luo,,,maasfm2024.txt
+1,2024,paper,iIPPC-V2X: Multi-modality Fusion Perception System for Cooperative Vehicle Infrastructure System with Self-Supervised Learning,Guoyu Zhang; Rongjie Yu; Jian Sun; Peng Hang,,,maasfm2024.txt
+1,2024,paper,Non-verbal Interaction and Interface with a Quadruped Robot Using Body and Hand Gestures: Design and User Experience Evaluation,Soohyun Shin; Trevor Evetts; Hunter Saylor; Hyunji Kim; Soojin Woo; Wonhwha Rhee; Seong-Woo Kim,,,maasfm2024.txt
+1,2024,paper,Transfer Learning from Simulated to Real Scenes for Monocular 3D Object Detection,Sondos Mohamed; Walter Zimmer; Ross Greer; Ahmed Alaaeldin Ghita; Modesto Castrillón-Santana; Mohan M. Trivedi; Alois Knoll; Salvatore M. Carta; Mirko Marras,,,maasfm2024.txt
+1,2024,session,Organizers,,,,maasfm2024.txt
+1,2024,talk,Organizing committee,Haibao Yu (organizer); Jianing Qiu (organizer); Yao Mu (organizer); Jiankai Sun (organizer); Li Chen (organizer); Walter Zimmer (organizer); Jiaru Zhong (organizer); Dandan Zhang (organizer); Fei Gao (organizer); Shanghang Zhang (organizer); Mac Schwager (organizer); Ping Luo (organizer); Zaiqing Nie (organizer),Organizers,,maasfm2024.txt

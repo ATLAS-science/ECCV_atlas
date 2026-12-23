@@ -1,0 +1,19 @@
+# Soft Biometrics 2014, held with ECCV 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16181-5 (which papers belong to the workshop; read 2026-12-23)
+# source: https://link.springer.com/book/10.1007/978-3-319-16178-5 (read 2026-12-23)
+# GAP: no sessions, session chairs or invited talks yet.
+Facial Age Estimation Through the Fusion of Texture and Local Appearance Descriptors | Iván Huerta {Iván Huerta Dblpafxbgga}; Carles Fernández {Carles Fernández Dblpdbxcfc}; Andrea Prati {Andrea Prati Dblppxandreaprati}
+Privacy of Facial Soft Biometrics: Suppressing Gender But Retaining Identity | Asem A. Othman {Asem A. Othman Dblpiaxjeib}; Arun Ross {Arun Ross Dblprxarunross}
+Exploring the Magnitude of Human Sexual Dimorphism in 3D Face Gender Classification | Baiqiang Xia {Baiqiang Xia Dblpbdexbijb}; Boulbaba Ben Amor {Boulbaba Ben Amor Dblpbgxfif}; Mohamed Daoudi {Mohamed Daoudi Dblphdxcebh}
+Towards Predicting Good Users for Biometric Recognition Based on Keystroke Dynamics | Aythami Morales {Aythami Morales Dblpjbxhecb}; Julian Fiérrez {Julian Fiérrez Dblpjhxedda}; Javier Ortega-Garcia {Javier Ortega-Garcia Dblpjfxijd}
+How Much Information Kinect Facial Depth Data Can Reveal About Identity, Gender and Ethnicity? | Elhocine Boutellaa {Elhocine Boutellaa Dblpbccxcghf}; Messaoud Bengherabi {Messaoud Bengherabi Dblpaixhdah}; Samy Ait-Aoudia {Samy Ait-Aoudia Dblpjcxbbec}; Abdenour Hadid {Abdenour Hadid Dblpcjxchgf}
+An Overview of Research Activities in Facial Age Estimation Using the FG-NET Aging Database | Gabriel Panis {Gabriel Panis Dblphdxbadgj}; Andreas Lanitis {Andreas Lanitis Dblpajxdide}
+Gender Classification from Iris Images Using Fusion of Uniform Local Binary Patterns | Juan E. Tapia {Juan E. Tapia Dblpbchxbhha}; Claudio A. Perez {Claudio A. Perez Dblpibxbecf}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+Evaluation of Texture Descriptors for Automated Gender Estimation from Fingerprints | Ajita Rattani {Ajita Rattani Dblpecxdidc}; Cunjian Chen {Cunjian Chen Dblphdxchea}; Arun Ross {Arun Ross Dblprxarunross}
+Recognition of Facial Attributes Using Adaptive Sparse Representations of Random Patches | Domingo Mery {Domingo Mery Dblpddxgaea}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+Person Identification in Natural Static Postures Using Kinect | Vempada Ramu Reddy {Vempada Ramu Reddy Dblpbbhxjijb}; Kingshuk Chakravarty {Kingshuk Chakravarty Dblpbdexaije}; Aniruddha Sinha {Aniruddha Sinha Dblpdfxbacec}
+Activity-Based Person Identification Using Discriminative Sparse Projections and Orthogonal Ensemble Metric Learning | Haibin Yan {Haibin Yan Dblpchxjjge}; Jiwen Lu {Jiwen Lu Dblpajxgdfa}; Xiuzhuang Zhou {Xiuzhuang Zhou Dblpifxhghe}
+Facial Ethnic Appearance Synthesis | Felix Juefei-Xu {Felix Juefei-Xu Dblpdfxbbbad}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+@session Organizers |
+@talk Organizing committee | Abdenour Hadid {Abdenour Hadid Dblpcjxchgf} [organizer]; Paulo Lobato Correia {Paulo Lobato Correia Dblpiaxbicj} [organizer]; Thomas Moeslund {Thomas Moeslund Dblpbcxghib} [organizer]
