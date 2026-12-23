@@ -1,0 +1,24 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: eccv                       # short id, lower case; ids of papers start with it ("eccv2024:004")
+short: ECCV
+name: European Conference on Computer Vision
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ECCV_atlas
+site: https://atlas-science.github.io/ECCV_atlas/
+intro: >-
+  Every circle is a person who took part in ECCV (the European Conference on Computer Vision), held every second year since
+  1990: how a computer can understand pictures and video. For example, a program finds every person in a photo, or builds
+  a 3D model of a church from a hundred tourist photos.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ECCV.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the programmes (sessions, session chairs, invited talks, tutorials). They are being added.
+talks_note: >-
+  Invited talks, tutorials, panels and session chairs are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.

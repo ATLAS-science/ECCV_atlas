@@ -1,0 +1,119 @@
+# ECCV 1994
+# source: https://dblp.org/db/conf/eccv/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# source: https://www.crossref.org/ (read 2026-12-23): 1 papers that dblp lacks (data/sources/extra-eccv.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Evolutionary Fronts for Topology-Independent Shape Modeling and Recoveery | Ravi Malladi {Ravi Malladi Dblpjixfaea}; James A. Sethian {James A. Sethian Dblpdbxgebb}; Baba C. Vemuri {Baba C. Vemuri Dblpjdxbieh}
+Epipolar Fields on Surfaces | Peter J. Giblin {Peter J. Giblin Dblpfjxbidd}; Richard S. Weiss {Richard S. Weiss Dblpeexfeji}
+Stability and Likelihood of Views of Three Dimensional Objects | Daphna Weinshall {Daphna Weinshall Dblpjdxbfgi}; Michael Werman {Michael Werman Dblpcexghdi}; Naftali Tishby {Naftali Tishby Dblpadxcbhg}
+Topological Reconstruction of a Smooth Manifold-Solid from its Occluding Contour | Lance R. Williams {Lance R. Williams Dblpeexbgcf}
+Optical Flow Estimation: Advances and Comparisons | Michael Otte {Michael Otte Dblpbexfggj}; Hans-Hellmut Nagel {Hans-Hellmut Nagel Dblpebxhda}
+Multiple Constraints for Optical Flow | Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf}
+Motion Field of Curves: Applications | Théodore Papadopoulo {Théodore Papadopoulo Dblpgfxcbad}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}
+Sufficient Image Structure for 3-D Motion and Shape Estimation | Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+A Comparison Between the Standard Hough Transform and the Mahalanobis Distance Hough Transform | Chengping Xu {Chengping Xu Dblpdaxcjjd}; Sergio A. Velastin {Sergio A. Velastin Dblpiexfhgd}
+Junction classification by multiple orientation detection | Markus Michaelis {Markus Michaelis Dblpgixbcad}; Gerald Sommer {Gerald Sommer Dblpfhxghje}
+Following Corners on Curves and Surfaces in the Scale Space | Bruno Vasselle {Bruno Vasselle Dblpgbxeeaj}; Gérard Giraudon {Gérard Giraudon Dblpeexiai}; Marc Berthod {Marc Berthod Dblpcdxeabg}
+Scale-space Properties of Quadratic Edge Detectors | Paul Kube {Paul Kube Dblpehxfbcj}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+A Scalar Function Formulation for Optical Flow | Amir A. Amini {Amir A. Amini Dblphjxebid}
+First Order Optic Flow from Log-Polar Sampled Images | Hilary Tunley {Hilary Tunley Dblpdjxgjei}; David S. Young {David S. Young Dblphaxcgad}
+Recursive Non-Linear Estimation of Discontinuous Flow Fields | Michael J. Black {Michael J. Black Dblpbxmichaeljblack}
+The use of optical flow for the autonomous navigation | Andrea Giachetti {Andrea Giachetti Dblpeaxejfeyb}; Marco Campani {Marco Campani Dblpgaxghgb}; Vincent Torre {Vincent Torre Dblpihxdeef}
+An image motion estimation technique based on a combined statistical test and spatiotemporal generalised likelihood ratio approach | Florence Germain {Florence Germain Dblpchxbjda}; Thomas Skordas {Thomas Skordas Dblpbgxceia}
+Independent motion segmentation and collision prediction for road vehicles | David Sinclair {David Sinclair Dblpcixgejg}; Boubakeur Boufama {Boubakeur Boufama Dblpbxboubakeurboufama}
+An MRF Based Motion Detection Algorithm Implemented on Analog Resistive Network | Franck Luthon {Franck Luthon Dblpjdxba}; George V. Popescu {George V. Popescu Dblpacxgadj}; Alice Caplier {Alice Caplier Dblpeexghai}
+Occlusion ambiguities in motion | Davi Geiger {Davi Geiger Dblphgxbbef}; Kostas I. Diamantaras {Kostas I. Diamantaras Dblphexecca}
+A Robust Tracking of 3D Motion | A. Borri {A. Borri Dblpbexfghj}; Giacomo Bucci {Giacomo Bucci Dblpeaxgbjh}; Paolo Nesi {Paolo Nesi Dblphaxfaci}
+Robust Multiple Car Tracking with Occlusion Reasoning | Dieter Koller {Dieter Koller Dblpbixebij}; Joseph Weber {Joseph Weber Dblpijxfaia}; Jitendra Malik {Jitendra Malik Dblpfixcjee}
+Shape from motion algorithms: a comparative analysis of scaled orthography and perspective | Boubakeur Boufama {Boubakeur Boufama Dblpbxboubakeurboufama}; Daphna Weinshall {Daphna Weinshall Dblpjdxbfgi}; Michael Werman {Michael Werman Dblpcexghdi}
+Robust Egomotion Estimation from Affine Motion Parallax | Jonathan M. Lawn {Jonathan M. Lawn Dblpfbxccge}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Integrated 3D Analysis of Flight Image Sequences | Sanghoon Sull {Sanghoon Sull Dblpfixbjgf}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}
+Recursive Affine Structure and Motion from Image Sequences | Philip F. McLauchlan {Philip F. McLauchlan Dblpegxedah}; Ian D. Reid {Ian D. Reid Dblprxiandreidb}; David William Murray {David William Murray Dblpgaxfjdjyb}
+Shape Models from Image Sequences | Xinquan Shen {Xinquan Shen Dblpbjxgdg}; David C. Hogg {David C. Hogg Dblphxdhogg}
+Vibration Modes for Nonrigid Motion Analysis in 3D Images | Chahab Nastar {Chahab Nastar Dblpiaxeahd}
+Applying VC-dimension Analysis To Object Recognition | Michael Lindenbaum {Michael Lindenbaum Dblpdfxgbic}; Shai Ben-David {Shai Ben-David Dblpbfxgdbj}
+Extraction Of Groups For Recognition | Parag Havaldar {Parag Havaldar Dblpiexcfdf}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}; Fridtjof Stein {Fridtjof Stein Dblpihxcghc}
+Model Based Pose Estimation of Articulated and Constrained Objects | Yacov Hel-Or {Yacov Hel-Or Dblphxyacovhelor}; Michael Werman {Michael Werman Dblpcexghdi}
+Seeing Behind Occlusions | Dana H. Ballard {Dana H. Ballard Dblpgixgecj}; Rajesh P. N. Rao {Rajesh P. N. Rao Dblprxrajeshpnrao}
+Face Recognition: the Problem of Compensating for Changes in Illumination Direction | Yael Moses {Yael Moses Dblphhxehde}; Yael Adini {Yael Adini Dblpbgxhaec}; Shimon Ullman {Shimon Ullman Dblpjdxcbfi}
+Learning Flexible Models from Image Sequences | Adam Baumberg {Adam Baumberg Dblpadxgfjg}; David C. Hogg {David C. Hogg Dblphxdhogg}
+A Direct Recovery of Superquadric Models in Range Images Using Recover-and-Select Paradigm | Ales Leonardis {Ales Leonardis Dblplxalesleonardis}; Franc Solina {Franc Solina Dblpiexbhgi}; Alenka Macerl {Alenka Macerl Dblphixcaeh}
+Segmentation and Recovery of SHGCs from a Real Intensity Image | Mourad Zerroug {Mourad Zerroug Dblpchxecjd}; Ramakant Nevatia {Ram Nevatia Dblpnxramakantnevatia}
+Recognizing Hand Gestures | James W. Davis {James W. Davis Dblphcxfghj}; Mubarak Shah {Mubarak Shah Dblpsxmubarakshah}
+Pose refinement of active models using forces in 3D | Anthony D. Worrall {Anthony D. Worrall Dblpbixdiei}; Geoffrey D. Sullivan {Geoffrey D. Sullivan Dblpbexjig}; Keith D. Baker {Keith D. Baker Dblpbixdjhc}
+Recovering Surface Curvature and Orientation From Texture Distortion: A Least Squares Algorithm and Sensitivity Analysis | Jitendra Malik {Jitendra Malik Dblpfixcjee}; Ruth Rosenholtz {Ruth Rosenholtz Dblpibxfcia}
+Direct Estimation of Local Surface Shape in a Fixating Binocular Vision System | Jonas Gårding {Jonas Gårding Dblpidxgijj}; Tony Lindeberg {Tony Lindeberg Dblpddxbbbj}
+Deriving Orientation Cues from Stereo Images | Luc Robert {Luc Robert Dblphhxeifj}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Shape-Adapted Smoothing in Estimation of 3-D Depth Cues from Affine Distortions of Local 2-D Brightness Structure | Tony Lindeberg {Tony Lindeberg Dblpddxbbbj}; Jonas Gårding {Jonas Gårding Dblpidxgijj}
+Utilizing symmetry in the reconstruction of three-dimensional shape from noisy images | Hagit Zabrodsky {Hagit Zabrodsky Dblphxhagithelor}; Daphna Weinshall {Daphna Weinshall Dblpjdxbfgi}
+Consistency and Correction of Line-Drawings, Obtained by Projections of Piecewise Planar Objects | Anders Heyden {Anders Heyden Dblpifxhbh}
+On the Enumerative Geometry of Aspect Graphs | Sylvain Petitjean {Sylvain Petitjean Dblpbdxbjf}
+Geometry-Driven Curve Evolution | Peter Fiddelaers {Peter Fiddelaers Dblpjexdfhg}; Eric J. Pauwels {Eric J. Pauwels Dblpdaxdcie}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Quantitative Measurement of Manufactured Diamond Shape | Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; J. Alison Noble {J. Alison Noble Dblpnxjalisonnoble}; James Grande {James Grande Dblpacxcfjd}; Jane Liu {Jane Liu Dblphhxbaff}
+Hierarchical Shape Representation Using Locally Adaptive Finite Elements | Eunyoung Koh {Eunyoung Koh Dblpidxdhib}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}; Norman I. Badler {Norman I. Badler Dblpbxnibadler}
+Camera Calibration From Spheres Images | Nadine Daucher {Nadine Daucher Dblpfbxgeff}; Michel Dhome {Michel Dhome Dblpcaxfgja}; Jean-Thierry Lapresté {Jean-Thierry Lapresté Dblpdixffag}
+Self Calibration of a Stereo Head Mounted onto a Robot Arm | Radu Horaud {Radu Horaud Dblpfjxcajh}; Fadi Dornaika {Fadi Dornaika Dblpidxecia}; Boubakeur Boufama {Boubakeur Boufama Dblpbxboubakeurboufama}; Roger Mohr {Roger Mohr Dblpmxrogermohr}
+Analytical Methods for Uncalibrated Stereo and Motion Reconstruction | Jean Ponce {Jean Ponce Dblppxjeanponce}; David H. Marimont {David H. Marimont Dblpjdxcdba}; Todd A. Cass {Todd A. Cass Dblphaxbed}
+Self-Calibration from Multiple Views with a Rotating Camera | Richard I. Hartley {Richard I. Hartley Dblphxrihartley}
+Trilinearity in Visual Recognition by Alignment | Amnon Shashua {Amnon Shashua Dblpehxbejc}
+What can two images tell us about a third one? | Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}; Luc Robert {Luc Robert Dblphhxeifj}
+A robust method for road sign detection and recognition | Giulia Piccioli {Giulia Piccioli Dblphixejfc}; Enrico De Micheli {Enrico De Micheli Dblpebxfhad}; Marco Campani {Marco Campani Dblpgaxghgb}
+Pose Determination and Recognition of Vehicles in Traffic Scenes | T. N. Tan {Tieniu Tan Dblptxtieniutan}; Geoffrey D. Sullivan {Geoffrey D. Sullivan Dblpbexjig}; Keith D. Baker {Keith D. Baker Dblpbixdjhc}
+Performance Comparison of Ten Variations on the Interpretation-Tree Matching Algorithm | Robert B. Fisher {Robert B. Fisher Dblpfxrobertbfisher}
+Recognition of Human Facial Expressions Without Feature Extraction | Katsuhiro Matsuno {Katsuhiro Matsuno Dblpggxefdb}; Chil-Woo Lee {Chil-Woo Lee Dblpfixfjj}; Saburo Tsuji {Saburo Tsuji Dblpffxgbgc}
+Pulsed neural networks and perceptive grouping | Dominique Derou {Dominique Derou Dblpfcxegfh}; Laurent Hérault {Laurent Hérault Dblpcbxebjf}
+Projective Invariants for Planar Contour Recognition | Marc Van Diest {Marc Van Diest Dblpfhxjji}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Theo Moons {Theo Moons Dblpfbxbfhi}; Eric J. Pauwels {Eric J. Pauwels Dblpdaxdcie}
+Divided We Fall: Resolving Occlusions using Causal Reasoning | Paul R. Cooper {Paul R. Cooper Dblpfgxdbaj}; Lawrence Birnbaum {Lawrence Birnbaum Dblpbxlawrencebirnbaum}; Daniel Halabe {Daniel Halabe Dblpijxfgaa}; Matthew Brand {Matthew Brand Dblpejxdicj}; Peter N. Prokopowicz {Peter N. Prokopowicz Dblpgixefhj}
+Camera Calibration of a Head-Eye System for Active Vision | Mengxiang Li {Mengxiang Li Dblphaxfbaj}
+Linear Pushbroom Cameras | Richard I. Hartley {Richard I. Hartley Dblphxrihartley}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivguptayc}
+Robust Recovery of the Epipolar Geometry for an Uncalibrated Stereo Rig | Rachid Deriche {Rachid Deriche Dblpahxecie}; Zhengyou Zhang {Zhengyou Zhang Dblphdxfaed}; Quang-Tuan Luong {Quang-Tuan Luong Dblpfdxchef}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}
+A Stability Analysis of the Fundamental Matrix | Quang-Tuan Luong {Quang-Tuan Luong Dblpfdxchef}; Olivier D. Faugeras {Olivier D. Faugeras Dblpeixebed}
+Canonic Representations for the Geometries of Multiple Projective Views | Quang-Tuan Luong {Quang-Tuan Luong Dblpfdxchef}; Thierry Viéville {Thierry Viéville Dblppxthierryvieville}
+Active Object Recognition Integrating Attention and Viewpoint Control | Sven J. Dickinson {Sven J. Dickinson Dblpdxsvenjdickinson}; Henrik I. Christensen {Henrik I. Christensen Dblpcxhichristensen}; John K. Tsotsos {John K. Tsotsos Dblptxjohnktsotsos}; Göran Olofsson {Göran Olofsson Dblpgcxbfga}
+Active 3D Object Recognition using 3D Affine Invariants | Sven Vinther {Sven Vinther Dblpcbxbdeb}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Grasping the Apparent Contour | Michael J. Taylor {Michael J. Taylor Dblptxmichaeljtaylor}; Andrew Blake {Andrew Blake Dblpbxandrewblakeyb}
+Visual Tracking of High DOF Articulated Structures: an Application to Human Hand Tracking | James M. Rehg {James M. Rehg Dblprxjmrehg}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Integration and Control of Reactive Visual Processes | James L. Crowley {James L. Crowley Dblpfaxdcij}; Jean Marc Bedrune {Jean Marc Bedrune Dblphcxejgd}; Morten Bekker {Morten Bekker Dblpcgxbdge}; Michael Schneider {Michael Schneider Dblpcfxdjfd}
+Motion Estimation on the Essential Manifold | Stefano Soatto {Stefano Soatto Dblpaixbcgc}; Ruggero Frezza {Ruggero Frezza Dblpcixfih}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+Motion From Point Matches Using Affine Epipolar Geometry | Larry S. Shapiro {Larry S. Shapiro Dblpcexfbib}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}; Michael Brady {Michael Brady Dblpbxmichaelbrady}
+Navigation using Affine Structure from Motion | Paul A. Beardsley {Paul A. Beardsley Dblpefxbfec}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}; David William Murray {David William Murray Dblpgaxfjdjyb}
+A Paraperspective Factorization Method for Shape and Motion Recovery | Conrad J. Poelman {Conrad J. Poelman Dblpihxgcja}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Active Camera Self-orientation using Dynamic Image Parameters | Venkataraman Sundareswaran {Venkataraman Sundareswaran Dblpigxgfff}; Patrick Bouthemy {Patrick Bouthemy Dblpahxegbg}; François Chaumette {François Chaumette Dblphcxeidi}
+Planning the Optimal Set of Views Using the Max-Min Principle | Jasna Maver {Jasna Maver Dblpaixcgja}; Ales Leonardis {Ales Leonardis Dblplxalesleonardis}; Franc Solina {Franc Solina Dblpiexbhgi}
+On Perceptual Advantages of Eye-Head Active Control | Enrico Grosso {Enrico Grosso Dblpejxgdei}
+Improving Registration of 3-D Medical Images Using a Mechanical Based Method | Grégoire Malandain {Grégoire Malandain Dblpbixfaa}; Sara Fernández-Vidal {Sara Fernández-Vidal Dblphgxggec}; Jean-Marie Rocchisani {Jean-Marie Rocchisani Dblpcixchac}
+Non-Iterative Contextual Correspondence Matching | William J. Christmas {William J. Christmas Dblpbjxffbf}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}; Maria Petrou {Maria Petrou Dblpiaxghfj}
+A registration method for rigid objects without point matching | Yasuyo Kita {Yasuyo Kita Dblpggxfffg}
+Non-parametric Local Transforms for Computing Visual Correspondence | Ramin Zabih {Ramin Zabih Dblpzxraminzabih}; John Woodfill {John Woodfill Dblpebxgbfd}
+Measuring the Affine Transform Using Gaussian Filters | R. Manmatha {R. Manmatha Dblpmxrmanmatha}
+Extracting the Affine Transformation from Texture Moments | Jun Sato {Jun Sato Dblpidxcece}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Lack-of-fit Detection using the Run-distribution Test | Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}; Robert B. Fisher {Robert B. Fisher Dblpfxrobertbfisher}
+Disparity-Space Images and Large Occlusion Stereo | Stephen S. Intille {Stephen S. Intille Dblpjgxchef}; Aaron F. Bobick {Aaron F. Bobick Dblpbxaaronfbobick}
+Registration of a Curve on a Surface Using Differential Properties | Alexis Gourdon {Alexis Gourdon Dblpejxfagc}; Nicholas Ayache {Nicholas Ayache Dblpaxnicholasayache}
+Genetic Algorithms applied to Binocular Stereovision | Régis Vaillant {Régis Vaillant Dblpdgxddca}; Laurent Guéguen {Laurent Guéguen Dblpfbxfjdb}
+Segmentation of echocardiographic images with Markov random fields | Isabelle Herlin {Isabelle Herlin Dblpbhxfcdj}; Dominique Béréziat {Dominique Béréziat Dblpebxefcd}; Gérard Giraudon {Gérard Giraudon Dblpeexiai}; C. Nguyen {C. Nguyen Dblpdgxbjde}; Christine Graffigne {Christine Graffigne Dblpgxchristinegraffigne}
+Unsupervised Regions Segmentation: Real Time Control of an Upkeep Machine of Natural Spaces | Mustapha Derras {Mustapha Derras Dblpbgbxddac}; Christophe Debain {Christophe Debain Dblpgcxdh}; Michel Berducat {Michel Berducat Dblphbxgcce}; Pierre Bonton {Pierre Bonton Dblpcixchcb}; Jean Gallice {Jean Gallice Dblpgexghac}
+Synchronous Image restoration | Laurent Younes {Laurent Younes Dblpeixfegj}
+Parameterfree Information-Preserving Surface Restoration | Uwe Weidner {Uwe Weidner Dblpaixfgii}
+Spatially Varying Illumination: A Computational Model of Converging and Diverging Sources | Michael S. Langer {Michael S. Langer Dblplxmichaelslanger}; Steven W. Zucker {Steven W. Zucker Dblpeaxbaeb}
+Recovery of Illuminant and Surface Colors from Images Based on the CIE Daylight | Yuichi Ohta {Yuichi Ohta Dblpfdxgaia}; Yasuhiro Hayashi {Yasuhiro Hayashi Dblpccxegib}
+3-D Stereo Using Photometric Ratios | Lawrence B. Wolff {Lawrence B. Wolff Dblpjixcjce}; Elli Angelopoulou {Elli Angelopoulou Dblpeixfggg}
+Shape from Shading: Provably Convergent Algorithms and Uniqueness Results | Paul Dupuis {Paul Dupuis Dblpcjxgadj}; John Oliensis {John Oliensis Dblpjjxfahg}
+Seeing Beyond Lambert's Law | Michael Oren {Michael Oren Dblpgexbedh}; Shree K. Nayar {Shree K. Nayar Dblpnxshreeknayar}
+Using 3-Dimensional Meshes To Combine Image-Based and Geometry-Based Constraints | Pascal Fua {Pascal Fua Dblpfxpfua}; Yvan G. Leclerc {Yvan G. Leclerc Dblpgcxgfbd}
+Determination of Optical Flow and its Discontinuities using Non-Linear Diffusion | Marc Proesmans {Marc Proesmans Dblpebxdabh}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Eric J. Pauwels {Eric J. Pauwels Dblpdaxdcie}; André Oosterlinck {André Oosterlinck Dblpbaxgfch}
+Motion Boundary Detection in Image Sequences by Local Stochastic Tests | Hans-Hellmut Nagel {Hans-Hellmut Nagel Dblpebxhda}; Gudrun Socher {Gudrun Socher Dblpfgxgjbd}; Henner Kollnig {Henner Kollnig Dblpiixcbda}; Michael Otte {Michael Otte Dblpbexfggj}
+Segmentation of moving objects by robust motion parameter estimation over multiple frames | Serge Ayer {Serge Ayer Dblpecxgabd}; Philippe Schroeter {Philippe Schroeter Dblpabxfdhf}; Josef Bigün {Josef Bigün Dblpigxbfai}
+Stochastic Motion Clustering | Philip H. S. Torr {Philip H. S. Torr Dblptxphiliphstorr}; David William Murray {David William Murray Dblpgaxfjdjyb}
+Association of Motion Verbs with Vehicle Movements Extracted from Dense Optical Flow Fields | Henner Kollnig {Henner Kollnig Dblpiixcbda}; Hans-Hellmut Nagel {Hans-Hellmut Nagel Dblpebxhda}; Michael Otte {Michael Otte Dblpbexfggj}
+Comparisons of Probabilistic and Non-probabilistic Hough Transforms | Heikki Kälviäinen {Heikki Kälviäinen Dblpadxgbad}; Petri Hirvonen {Petri Hirvonen Dblpiaxeebb}; Lei Xu {Lei Xu Dblpbjxdgayb}; Erkki Oja {Erkki Oja Dblpibxcbhi}
+Markov Random Field Models in Computer Vision | Stan Z. Li {Stan Z. Li Dblplxstanzli}
+The Role of Key-Points in Finding Contours | Olof Henricsson {Olof Henricsson Dblpejxdgbe}; Friedrich Heitger {Friedrich Heitger Dblpfaxgdf}
+A Framework for Low Level Feature Extraction | Wolfgang Förstner {Wolfgang Förstner Dblpajxbcdi}
+Rigid and Affine Registration of Smooth Surfaces using Differential Properties | Jacques Feldmar {Jacques Feldmar Dblpjfxfchh}; Nicholas Ayache {Nicholas Ayache Dblpaxnicholasayache}
+The Quadric Reference Surface: Applications in Registering Views of Complex 3D Objects | Amnon Shashua {Amnon Shashua Dblpehxbejc}; Sebastian Tölg {Sebastian Tölg Dblpjexbffc}
+Relative 3D Regularized B-spline Surface Reconstruction Through Image Sequences | Changsheng Zhao {Changsheng Zhao Dblpbeixdaacyb}; Roger Mohr {Roger Mohr Dblpmxrogermohr}
+Intrinsic Stabilizers of Planar Curves | Herve Delingette {Herve Delingette Dblpdxhervedelingette}
+Affine and Projective Normalization of Planar Curves and Regions | Kalle Åström {Kalle Åström Dblpefxcajh}
+Area and Lenght Preserving Geometric Invariant Scale-Spaces | Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}; Allen R. Tannenbaum {Allen R. Tannenbaum Dblptxallentannenbaum}
+Invariants of 6 Points from 3 Uncalibrated Images | Long Quan {Long Quan Dblpaexfhf}
+A Common Framework for Kinetic Depth, Reconstruction and Motion for Deformable Objects | Gunnar Sparr {Gunnar Sparr Dblpjexbbdi}
